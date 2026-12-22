@@ -1,0 +1,11 @@
+import KroneckerAlgebraic.AlgebraicRadius
+
+#print axioms KroneckerAlgebraic.exists_irreducible_annihilator
+#print axioms KroneckerAlgebraic.irreducible_specialization_separable
+#print axioms KroneckerAlgebraic.analytic_root_continuation
+#print axioms KroneckerAlgebraic.SeriesEvaluates.annihilator
+#print axioms KroneckerAlgebraic.realCurve_simple_of_transcendental
+#print axioms KroneckerAlgebraic.realCurve_roots_eventually_bounded
+#print axioms KroneckerAlgebraic.realSeriesSum_finite_left_limit
+#print axioms KroneckerAlgebraic.algebraic_radius_proved
+#check KroneckerAlgebraic.algebraic_radius_proved

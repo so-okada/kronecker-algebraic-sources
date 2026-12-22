@@ -1,0 +1,4232 @@
+import KroneckerPrecursorHeight
+import KroneckerBLMMRFlagStarEmbedding
+import KroneckerBLMMRPrimitiveChecks
+import KroneckerRWApplication
+import KroneckerRWEulerLocalization
+import KroneckerRWGrassmann
+import KroneckerRWPositiveTits
+import KroneckerRWStabilityCriterion
+import KroneckerBLMMRInterfaceCheck
+import KroneckerAlgebraicStableOpen
+import KroneckerAlgebraicDeckPoints
+import KroneckerAlgebraicDeck
+import KroneckerManuscriptBinaryEditClaims
+import KroneckerSplitThreePropositions
+import KroneckerSplitFrameResults
+import KroneckerExchangeEuler
+import KroneckerCanonicalReflectionEuler
+import KroneckerManuscriptReconstruction
+import KroneckerAnalyticMain
+import KroneckerReinekeInputComparison
+import Mathlib.NumberTheory.DiophantineApproximation.Basic
+import KroneckerCitedGeometry
+import KroneckerRepairInterior
+import KroneckerManuscriptRunEditList
+import KroneckerManuscriptGluingStability
+import KroneckerManuscriptBipartiteStability
+import KroneckerManuscriptGraphHom
+import KroneckerSlopeSymmetry
+import KroneckerBranchClassFiniteness
+import KroneckerBipartiteZeroSum
+import KroneckerBranchWeightTransport
+import KroneckerChainSupportRealization
+import KroneckerDimensionedQuiverTransport
+import KroneckerGluedRepresentation
+import KroneckerIncidencePresentation
+import KroneckerBranchParentDeletion
+import KroneckerZeroSumTransport
+import KroneckerDeckModuliTransport
+import KroneckerMarkedRepresentationClasses
+import KroneckerChainClaimTransport
+import KroneckerCanonicalClaimDetails
+import KroneckerGeometricWitnessClaims
+import KroneckerGeometricNodeClaims
+import KroneckerGeometricEditClaims
+import KroneckerProjectedTraversal
+import KroneckerGeometricShellClaims
+import KroneckerGraphClaimTransport
+import KroneckerGeometricExampleClaims
+import KroneckerAmbientNodeClaims
+import KroneckerGeometricRestrictionClaims
+import KroneckerFiniteStableChainFamily
+import KroneckerManuscriptClaimSpecializations
+import KroneckerLatestPDFClaims
+import KroneckerExplicitShellGrading
+import KroneckerManuscriptProofDetails
+import KroneckerManuscriptRepresentativeLocalization
+import KroneckerActiveNodeParents
+import KroneckerArbitraryCoverConnectedClasses
+import KroneckerArbitraryCoverDimensionEquivalence
+import KroneckerArbitraryCoverEmbeddingFull
+import KroneckerArbitraryCoverPointedIso
+import KroneckerArbitraryCoverStabilityWeight
+import KroneckerArbitraryCoverTreeEmbedding
+import KroneckerArbitraryCoverWeightedSupport
+import KroneckerExactReductionLimits
+import KroneckerIntegerSeries
+import KroneckerIntegerSymmetries
+import KroneckerManuscriptWalkConnectivity
+import KroneckerArbitraryCoverLocalization
+import KroneckerUniversalCoverOrbitTransport
+import KroneckerSharpRationalEuler
+import KroneckerUniversalCoverWordIso
+import KroneckerManuscriptCurrentExamples
+import KroneckerManuscriptMarkedClasses
+import KroneckerManuscriptCoverClasses
+import KroneckerManuscriptRationalCounts
+import KroneckerNaturalPathGradings
+import KroneckerRealReflectionIterates
+import KroneckerSplitCoverLemmas
+
+/-! Kernel axiom audit of the manuscript notation, examples, explicit marked-class
+maps, free-group component coverings, and cover-dependent dimension classes. -/
+#check KroneckerManuscriptCurrentNotation.FibBound
+#print axioms KroneckerManuscriptCurrentNotation.FibBound
+
+#check KroneckerManuscriptCurrentNotation.FibBound_formula
+#print axioms KroneckerManuscriptCurrentNotation.FibBound_formula
+
+#check KroneckerManuscriptCurrentNotation.FibBound_zero
+#print axioms KroneckerManuscriptCurrentNotation.FibBound_zero
+
+#check KroneckerManuscriptCurrentNotation.Loss
+#print axioms KroneckerManuscriptCurrentNotation.Loss
+
+#check KroneckerManuscriptCurrentNotation.logarithmic_fiber_bound
+#print axioms KroneckerManuscriptCurrentNotation.logarithmic_fiber_bound
+
+#check KroneckerManuscriptCurrentNotation.MechRunLen
+#print axioms KroneckerManuscriptCurrentNotation.MechRunLen
+
+#check KroneckerManuscriptCurrentNotation.MechRunLen_formula
+#print axioms KroneckerManuscriptCurrentNotation.MechRunLen_formula
+
+#check KroneckerManuscriptCurrentNotation.RatRunLen_eq_MechRunLen
+#print axioms KroneckerManuscriptCurrentNotation.RatRunLen_eq_MechRunLen
+
+#check KroneckerManuscriptCurrentNotation.RatRunLen
+#print axioms KroneckerManuscriptCurrentNotation.RatRunLen
+
+#check KroneckerManuscriptCurrentNotation.RatRunLen_succ
+#print axioms KroneckerManuscriptCurrentNotation.RatRunLen_succ
+
+#check KroneckerManuscriptCurrentNotation.RatRunLen_five_three
+#print axioms KroneckerManuscriptCurrentNotation.RatRunLen_five_three
+
+#check KroneckerManuscriptCurrentNotation.ChainFlow
+#print axioms KroneckerManuscriptCurrentNotation.ChainFlow
+
+#check KroneckerManuscriptCurrentNotation.LeftFlow
+#print axioms KroneckerManuscriptCurrentNotation.LeftFlow
+
+#check KroneckerManuscriptCurrentNotation.MidFlow
+#print axioms KroneckerManuscriptCurrentNotation.MidFlow
+
+#check KroneckerManuscriptCurrentNotation.RightFlow
+#print axioms KroneckerManuscriptCurrentNotation.RightFlow
+
+#check KroneckerManuscriptCurrentNotation.flow_coordinates
+#print axioms KroneckerManuscriptCurrentNotation.flow_coordinates
+
+#check KroneckerManuscriptCurrentNotation.MarkedChain
+#print axioms KroneckerManuscriptCurrentNotation.MarkedChain
+
+#check KroneckerManuscriptCurrentNotation.RepairIdx
+#print axioms KroneckerManuscriptCurrentNotation.RepairIdx
+
+#check KroneckerManuscriptCurrentNotation.GradeDrop
+#print axioms KroneckerManuscriptCurrentNotation.GradeDrop
+
+#check KroneckerManuscriptCurrentNotation.RepairGr
+#print axioms KroneckerManuscriptCurrentNotation.RepairGr
+
+#check KroneckerManuscriptCurrentNotation.RepairLevel
+#print axioms KroneckerManuscriptCurrentNotation.RepairLevel
+
+#check KroneckerManuscriptCurrentNotation.RepairData
+#print axioms KroneckerManuscriptCurrentNotation.RepairData
+
+#check KroneckerManuscriptCurrentNotation.RepairData_formula
+#print axioms KroneckerManuscriptCurrentNotation.RepairData_formula
+
+#check KroneckerManuscriptCurrentNotation.RepairGr_connected_bound
+#print axioms KroneckerManuscriptCurrentNotation.RepairGr_connected_bound
+
+#check KroneckerManuscriptCurrentNotation.CovClass
+#print axioms KroneckerManuscriptCurrentNotation.CovClass
+
+#check KroneckerManuscriptCurrentNotation.StCovClass
+#print axioms KroneckerManuscriptCurrentNotation.StCovClass
+
+#check KroneckerManuscriptCurrentNotation.StCovClass_subset
+#print axioms KroneckerManuscriptCurrentNotation.StCovClass_subset
+
+#check KroneckerManuscriptCurrentNotation.StCovClass_eq_index
+#print axioms KroneckerManuscriptCurrentNotation.StCovClass_eq_index
+
+#check KroneckerManuscriptCurrentExamples.frame_two_five
+#print axioms KroneckerManuscriptCurrentExamples.frame_two_five
+
+#check KroneckerManuscriptCurrentExamples.frame_rows_connected
+#print axioms KroneckerManuscriptCurrentExamples.frame_rows_connected
+
+#check KroneckerManuscriptCurrentExamples.shellInput
+#print axioms KroneckerManuscriptCurrentExamples.shellInput
+
+#check KroneckerManuscriptCurrentExamples.shell_input_connected
+#print axioms KroneckerManuscriptCurrentExamples.shell_input_connected
+
+#check KroneckerManuscriptCurrentExamples.shell_input_balances
+#print axioms KroneckerManuscriptCurrentExamples.shell_input_balances
+
+#check KroneckerManuscriptCurrentExamples.shell_grades
+#print axioms KroneckerManuscriptCurrentExamples.shell_grades
+
+#check KroneckerManuscriptCurrentExamples.shell_preserving_connected
+#print axioms KroneckerManuscriptCurrentExamples.shell_preserving_connected
+
+#check KroneckerManuscriptCurrentExamples.shell_draining_connected
+#print axioms KroneckerManuscriptCurrentExamples.shell_draining_connected
+
+#check KroneckerManuscriptCurrentExamples.rational_intercept_table
+#print axioms KroneckerManuscriptCurrentExamples.rational_intercept_table
+
+#check KroneckerManuscriptCurrentExamples.zero_sum_coordinates
+#print axioms KroneckerManuscriptCurrentExamples.zero_sum_coordinates
+
+#check KroneckerManuscriptCurrentExamples.binaryZ
+#print axioms KroneckerManuscriptCurrentExamples.binaryZ
+
+#check KroneckerManuscriptCurrentExamples.binaryZ₁
+#print axioms KroneckerManuscriptCurrentExamples.binaryZ₁
+
+#check KroneckerManuscriptCurrentExamples.binaryY
+#print axioms KroneckerManuscriptCurrentExamples.binaryY
+
+#check KroneckerManuscriptCurrentExamples.binary_run_words
+#print axioms KroneckerManuscriptCurrentExamples.binary_run_words
+
+#check KroneckerManuscriptCurrentExamples.binary_prefix_discrepancies
+#print axioms KroneckerManuscriptCurrentExamples.binary_prefix_discrepancies
+
+#check KroneckerManuscriptCurrentExamples.binary_prefix_areas
+#print axioms KroneckerManuscriptCurrentExamples.binary_prefix_areas
+
+#check KroneckerManuscriptCurrentExamples.binary_two_exchanges
+#print axioms KroneckerManuscriptCurrentExamples.binary_two_exchanges
+
+#check KroneckerManuscriptCurrentExamples.binary_endpoints
+#print axioms KroneckerManuscriptCurrentExamples.binary_endpoints
+
+#check KroneckerManuscriptExamples.example_boundary_balances
+#print axioms KroneckerManuscriptExamples.example_boundary_balances
+
+#check KroneckerManuscriptExamples.example_edge_balances
+#print axioms KroneckerManuscriptExamples.example_edge_balances
+
+#check KroneckerManuscriptExamples.example_predecessor_values
+#print axioms KroneckerManuscriptExamples.example_predecessor_values
+
+#check KroneckerExample25.grading_classification
+#print axioms KroneckerExample25.grading_classification
+
+#check KroneckerExample25.count
+#print axioms KroneckerExample25.count
+
+#check KroneckerExample25.three_arrow_count
+#print axioms KroneckerExample25.three_arrow_count
+
+#check KroneckerExample25.euler
+#print axioms KroneckerExample25.euler
+
+#check KroneckerManuscriptCurrentNotation.ChainFlow_mem_iff
+#print axioms KroneckerManuscriptCurrentNotation.ChainFlow_mem_iff
+
+#check KroneckerManuscriptCurrentNotation.shell_vertical_count
+#print axioms KroneckerManuscriptCurrentNotation.shell_vertical_count
+
+#check KroneckerManuscriptCurrentNotation.RepairIdx_bounds
+#print axioms KroneckerManuscriptCurrentNotation.RepairIdx_bounds
+
+#check KroneckerManuscriptCurrentNotation.GradeDrop_bounds
+#print axioms KroneckerManuscriptCurrentNotation.GradeDrop_bounds
+
+#check KroneckerManuscriptCurrentNotation.RepairData_mem
+#print axioms KroneckerManuscriptCurrentNotation.RepairData_mem
+
+#check KroneckerManuscriptCurrentNotation.ExchangeGrade
+#print axioms KroneckerManuscriptCurrentNotation.ExchangeGrade
+
+#check KroneckerManuscriptCurrentNotation.RepairCandidates
+#print axioms KroneckerManuscriptCurrentNotation.RepairCandidates
+
+#check KroneckerManuscriptCurrentNotation.RepairIdx_pdf
+#print axioms KroneckerManuscriptCurrentNotation.RepairIdx_pdf
+
+#check KroneckerManuscriptCurrentNotation.RepairCandidates_isLeast
+#print axioms KroneckerManuscriptCurrentNotation.RepairCandidates_isLeast
+
+#check KroneckerManuscriptCurrentNotation.RepairIdx_eq_pdf
+#print axioms KroneckerManuscriptCurrentNotation.RepairIdx_eq_pdf
+
+
+/-! Explicit Section 7 correspondences. -/
+
+#check KroneckerFreeGroupWordGraph.step_involution
+#print axioms KroneckerFreeGroupWordGraph.step_involution
+
+#check KroneckerFreeGroupWordGraph.step_color_injective
+#print axioms KroneckerFreeGroupWordGraph.step_color_injective
+
+#check KroneckerFreeGroupWordGraph.signed_reduced
+#print axioms KroneckerFreeGroupWordGraph.signed_reduced
+
+#check KroneckerFreeGroupWordGraph.walk_coordinate
+#print axioms KroneckerFreeGroupWordGraph.walk_coordinate
+
+#check KroneckerFreeGroupWordGraph.graph_acyclic
+#print axioms KroneckerFreeGroupWordGraph.graph_acyclic
+
+#check KroneckerManuscriptMarkedClasses.leafColorEquiv
+#print axioms KroneckerManuscriptMarkedClasses.leafColorEquiv
+
+#check KroneckerManuscriptMarkedClasses.recolor_leaf_relation
+#print axioms KroneckerManuscriptMarkedClasses.recolor_leaf_relation
+
+#check KroneckerManuscriptMarkedClasses.slotObjectEquiv
+#print axioms KroneckerManuscriptMarkedClasses.slotObjectEquiv
+
+#check KroneckerManuscriptMarkedClasses.slot_relation_iff
+#print axioms KroneckerManuscriptMarkedClasses.slot_relation_iff
+
+#check KroneckerManuscriptMarkedClasses.slotClassEquiv
+#print axioms KroneckerManuscriptMarkedClasses.slotClassEquiv
+
+#check KroneckerManuscriptMarkedClasses.slotClassColorEquiv
+#print axioms KroneckerManuscriptMarkedClasses.slotClassColorEquiv
+
+#check KroneckerManuscriptMarkedClasses.oneClassEquiv
+#print axioms KroneckerManuscriptMarkedClasses.oneClassEquiv
+
+#check KroneckerManuscriptMarkedClasses.twoClassEquiv
+#print axioms KroneckerManuscriptMarkedClasses.twoClassEquiv
+
+#check KroneckerManuscriptMarkedClasses.slotClassFinite
+#print axioms KroneckerManuscriptMarkedClasses.slotClassFinite
+
+#check KroneckerManuscriptMarkedCounts.MarkClass
+#print axioms KroneckerManuscriptMarkedCounts.MarkClass
+
+#check KroneckerManuscriptMarkedCounts.MarkCount
+#print axioms KroneckerManuscriptMarkedCounts.MarkCount
+
+#check KroneckerManuscriptMarkedCounts.Phi
+#print axioms KroneckerManuscriptMarkedCounts.Phi
+
+#check KroneckerManuscriptMarkedCounts.Phi_left_inverse
+#print axioms KroneckerManuscriptMarkedCounts.Phi_left_inverse
+
+#check KroneckerManuscriptMarkedCounts.Phi_right_inverse
+#print axioms KroneckerManuscriptMarkedCounts.Phi_right_inverse
+
+#check KroneckerManuscriptMarkedCounts.MarkCount_relabel
+#print axioms KroneckerManuscriptMarkedCounts.MarkCount_relabel
+
+#check KroneckerManuscriptMarkedCounts.MarkCount_one_eq_P
+#print axioms KroneckerManuscriptMarkedCounts.MarkCount_one_eq_P
+
+#check KroneckerManuscriptMarkedCounts.MarkCount_two_eq_Qne
+#print axioms KroneckerManuscriptMarkedCounts.MarkCount_two_eq_Qne
+
+#check KroneckerManuscriptMarkedCounts.MarkCount_two_eq_Qeq
+#print axioms KroneckerManuscriptMarkedCounts.MarkCount_two_eq_Qeq
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Connected
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Connected
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.IsTree
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.IsTree
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.IsComponent
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.IsComponent
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.connectedComponent
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.connectedComponent
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.fullSubquiver_simple
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.fullSubquiver_simple
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.fullSubquiver_simpleGraph
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.fullSubquiver_simpleGraph
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Covering
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Covering
+
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Covering.IsUniversal
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Covering.IsUniversal
+
+-- Definition 7.69 (`def:word-cover-projection`, p. 153). Word quiver and component projections.
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.K3
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.K3
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.baseIso
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.baseIso
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.WordQuiv3
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.WordQuiv3
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.word_source
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.word_source
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.word_target
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.word_target
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.word_simple
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.word_simple
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.word_simpleGraph
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.word_simpleGraph
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.componentQuiver
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.componentQuiver
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.component_isComponent
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.component_isComponent
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.componentVertices_eq_supp
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.componentVertices_eq_supp
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.isComponent_iff
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.isComponent_iff
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.component_tree
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.component_tree
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj_vertex
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj_vertex
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj_arrow
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj_arrow
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.source_bijective
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.source_bijective
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.target_bijective
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.target_bijective
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.projection_surjective
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.projection_surjective
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProjCovering
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProjCovering
+
+#check KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj_universal
+#print axioms KroneckerManuscriptQuiverDefinitions.WordQuiver.CovProj_universal
+
+#check KroneckerManuscriptCoverClasses.bipartition
+#print axioms KroneckerManuscriptCoverClasses.bipartition
+
+#check KroneckerManuscriptCoverClasses.source_part
+#print axioms KroneckerManuscriptCoverClasses.source_part
+
+#check KroneckerManuscriptCoverClasses.sink_part
+#print axioms KroneckerManuscriptCoverClasses.sink_part
+
+#check KroneckerManuscriptCoverClasses.CovDim
+#print axioms KroneckerManuscriptCoverClasses.CovDim
+
+#check KroneckerManuscriptCoverClasses.theta
+#print axioms KroneckerManuscriptCoverClasses.theta
+
+#check KroneckerManuscriptCoverClasses.theta_zero
+#print axioms KroneckerManuscriptCoverClasses.theta_zero
+
+#check KroneckerManuscriptCoverClasses.HasStableRepresentation
+#print axioms KroneckerManuscriptCoverClasses.HasStableRepresentation
+
+#check KroneckerManuscriptCoverClasses.CovClass
+#print axioms KroneckerManuscriptCoverClasses.CovClass
+
+#check KroneckerManuscriptCoverClasses.StCovClass
+#print axioms KroneckerManuscriptCoverClasses.StCovClass
+
+#check KroneckerManuscriptCoverClasses.StCovClass_subset
+#print axioms KroneckerManuscriptCoverClasses.StCovClass_subset
+
+#check KroneckerManuscriptCoverClasses.deckAction
+#print axioms KroneckerManuscriptCoverClasses.deckAction
+
+#check KroneckerManuscriptCoverClasses.deck_preserves_parts
+#print axioms KroneckerManuscriptCoverClasses.deck_preserves_parts
+
+#check KroneckerManuscriptCoverClasses.deckAction_mem_class
+#print axioms KroneckerManuscriptCoverClasses.deckAction_mem_class
+
+#check KroneckerManuscriptMarkedClasses.slotClassColorEquiv_mk
+#print axioms KroneckerManuscriptMarkedClasses.slotClassColorEquiv_mk
+
+/-! Correspondence with the revised definitions and extracted lemmas. -/
+
+#check KroneckerCurrentMechanicalNotation.Mrun_le_sub_one
+#print axioms KroneckerCurrentMechanicalNotation.Mrun_le_sub_one
+
+#check KroneckerPaperPaths.realizedAmbientEquiv
+#print axioms KroneckerPaperPaths.realizedAmbientEquiv
+
+#check KroneckerPaperPaths.realizationEdgeEquiv_index
+#print axioms KroneckerPaperPaths.realizationEdgeEquiv_index
+
+#check KroneckerPaperPathGradings.NEReal_grade_realization
+#print axioms KroneckerPaperPathGradings.NEReal_grade_realization
+
+#check KroneckerPaperPathGradings.NEReal_color_realization
+#print axioms KroneckerPaperPathGradings.NEReal_color_realization
+
+#check KroneckerNaturalPathGradings.NEReal_grade_realization
+#print axioms KroneckerNaturalPathGradings.NEReal_grade_realization
+
+#check KroneckerRealReflectionIterates.orbit_zero
+#print axioms KroneckerRealReflectionIterates.orbit_zero
+
+#check KroneckerRealReflectionIterates.orbit_succ
+#print axioms KroneckerRealReflectionIterates.orbit_succ
+
+#check KroneckerManuscriptRationalCounts.badWordWindows_le_append
+#print axioms KroneckerManuscriptRationalCounts.badWordWindows_le_append
+
+#check KroneckerManuscriptRationalCounts.lower_count
+#print axioms KroneckerManuscriptRationalCounts.lower_count
+
+#check KroneckerSplitCoverLemmas.cover_weights
+#print axioms KroneckerSplitCoverLemmas.cover_weights
+
+#check KroneckerSplitCoverLemmas.connected_support
+#print axioms KroneckerSplitCoverLemmas.connected_support
+
+#check KroneckerSplitCoverLemmas.stableCoverFintype
+#print axioms KroneckerSplitCoverLemmas.stableCoverFintype
+
+#check KroneckerSplitCoverLemmas.localization_sum
+#print axioms KroneckerSplitCoverLemmas.localization_sum
+
+#check KroneckerSplitCoverLemmas.cover_euler_ge_one
+#print axioms KroneckerSplitCoverLemmas.cover_euler_ge_one
+
+#check KroneckerManuscriptRationalCounts.lower_euler
+#print axioms KroneckerManuscriptRationalCounts.lower_euler
+
+-- Exact finite constants and arbitrary-cover isomorphism.
+#check KroneckerSharpPiecesCompletion.pieces_completion
+#print axioms KroneckerSharpPiecesCompletion.pieces_completion
+#check KroneckerSharpPeriodicUpper.exact_split_upper
+#print axioms KroneckerSharpPeriodicUpper.exact_split_upper
+#check KroneckerSharpMechanicalUpper.exact_frame_upper
+#print axioms KroneckerSharpMechanicalUpper.exact_frame_upper
+#check KroneckerManuscriptRationalCounts.upper_count
+#print axioms KroneckerManuscriptRationalCounts.upper_count
+#check KroneckerManuscriptRationalCounts.upper_euler
+#print axioms KroneckerManuscriptRationalCounts.upper_euler
+#check KroneckerManuscriptTreeReduced.reducedForest
+#print axioms KroneckerManuscriptTreeReduced.reducedForest
+#check KroneckerTreeWordEvaluation.evaluationIso
+#print axioms KroneckerTreeWordEvaluation.evaluationIso
+#check KroneckerUniversalCoverWordIso.wordIso
+#print axioms KroneckerUniversalCoverWordIso.wordIso
+#check KroneckerUniversalCoverWordIso.wordIso_color
+#print axioms KroneckerUniversalCoverWordIso.wordIso_color
+#check KroneckerSharpRationalEuler.upper_euler
+
+#print axioms KroneckerUniversalCoverWordIso.wordIso_stable_iff
+#print axioms KroneckerUniversalCoverOrbitTransport.orbitHomeomorph
+
+-- Arbitrary-cover classes and actual moduli-space transport.
+#check KroneckerManuscriptFiniteCoordinateStability.stable_iff_coordinates
+#print axioms KroneckerManuscriptFiniteCoordinateStability.stable_iff_coordinates
+#check KroneckerManuscriptCoverStableCoordinates.hasStable_iff
+#print axioms KroneckerManuscriptCoverStableCoordinates.hasStable_iff
+#check KroneckerUniversalCoverDeckTransport.relation_iff
+#print axioms KroneckerUniversalCoverDeckTransport.relation_iff
+#check KroneckerManuscriptDeckClassRelation.class_eq_iff
+#print axioms KroneckerManuscriptDeckClassRelation.class_eq_iff
+#check KroneckerUniversalCoverStableIndex.stable_iff
+#print axioms KroneckerUniversalCoverStableIndex.stable_iff
+#check KroneckerUniversalCoverStableIndex.indexEquiv
+#print axioms KroneckerUniversalCoverStableIndex.indexEquiv
+#check KroneckerUniversalCoverStableIndex.stableClasses_finite
+#print axioms KroneckerUniversalCoverStableIndex.stableClasses_finite
+#check KroneckerUniversalCoverOrbitTransport.supportHomeomorph
+#print axioms KroneckerUniversalCoverOrbitTransport.supportHomeomorph
+#check KroneckerArbitraryCoverLocalization.representativeHomeomorph
+#print axioms KroneckerArbitraryCoverLocalization.representativeHomeomorph
+#check KroneckerArbitraryCoverLocalization.class_euler_eq
+#print axioms KroneckerArbitraryCoverLocalization.class_euler_eq
+#check KroneckerArbitraryCoverLocalization.localization_sum
+#print axioms KroneckerArbitraryCoverLocalization.localization_sum
+#check KroneckerArbitraryCoverLocalization.cover_euler_ge_one
+#print axioms KroneckerArbitraryCoverLocalization.cover_euler_ge_one
+#check KroneckerArbitraryCoverLocalization.stableClassFintype
+#print axioms KroneckerArbitraryCoverLocalization.stableClassFintype
+#check KroneckerArbitraryCoverLocalization.fixed_localization_sum
+#check KroneckerArbitraryCoverLocalization.fixed_cover_euler_ge_one
+
+-- Statement omissions: exact witnesses, domains and arbitrary covers.
+#check KroneckerIntegerSymmetries.coprime_symmetries
+#print axioms KroneckerIntegerSymmetries.coprime_symmetries
+#check KroneckerIntegerSymmetries.exchange_quadratic
+#print axioms KroneckerIntegerSymmetries.exchange_quadratic
+#check KroneckerIntegerSymmetries.reflection_quadratic
+#print axioms KroneckerIntegerSymmetries.reflection_quadratic
+#check KroneckerActiveNodeParents.consecutive_active_parent
+#print axioms KroneckerActiveNodeParents.consecutive_active_parent
+-- Definition 7.46 (`def:branch-series`, p. 128): integer-polynomial series.
+#check KroneckerIntegerSeries.source_cast
+#print axioms KroneckerIntegerSeries.source_cast
+#check KroneckerIntegerSeries.sink_cast
+#print axioms KroneckerIntegerSeries.sink_cast
+#check KroneckerIntegerSeries.tree_cast
+#print axioms KroneckerIntegerSeries.tree_cast
+#check KroneckerIntegerSeries.integral_series
+#print axioms KroneckerIntegerSeries.integral_series
+#check KroneckerArbitraryCoverTreeEmbedding.unique_embedding
+#print axioms KroneckerArbitraryCoverTreeEmbedding.unique_embedding
+#check KroneckerArbitraryCoverPointedIso.pointed_isomorphism
+#print axioms KroneckerArbitraryCoverPointedIso.pointed_isomorphism
+#check KroneckerArbitraryCoverPointedIso.unique_deck
+#print axioms KroneckerArbitraryCoverPointedIso.unique_deck
+#check KroneckerArbitraryCoverDimensionEquivalence.dimension_classes_iff
+#print axioms KroneckerArbitraryCoverDimensionEquivalence.dimension_classes_iff
+#check KroneckerArbitraryCoverConnectedClasses.connected_classes_finite
+#print axioms KroneckerArbitraryCoverConnectedClasses.connected_classes_finite
+#check KroneckerArbitraryCoverStabilityWeight.theta_representation
+#print axioms KroneckerArbitraryCoverStabilityWeight.theta_representation
+#check KroneckerArbitraryCoverStabilityWeight.stable_iff_theta
+#print axioms KroneckerArbitraryCoverStabilityWeight.stable_iff_theta
+#check KroneckerArbitraryCoverConnectedClasses.stable_support_connected
+#print axioms KroneckerArbitraryCoverConnectedClasses.stable_support_connected
+#check KroneckerReductionWordHelpers.specified_reduces_exact
+#print axioms KroneckerReductionWordHelpers.specified_reduces_exact
+#check KroneckerReductionWordHelpers.approaching_dimension_reduction_exact
+#print axioms KroneckerReductionWordHelpers.approaching_dimension_reduction_exact
+
+-- Proposition 7.67 (`prop:cover-count`, p. 151): every representative family and the exact a,k parameters.
+#check KroneckerManuscriptCountedRepresentatives.supportClass_eq
+#print axioms KroneckerManuscriptCountedRepresentatives.supportClass_eq
+#check KroneckerManuscriptCountedRepresentatives.supportClasses_eq
+#print axioms KroneckerManuscriptCountedRepresentatives.supportClasses_eq
+#check KroneckerManuscriptCountedRepresentatives.supportClasses_independent
+#print axioms KroneckerManuscriptCountedRepresentatives.supportClasses_independent
+#check KroneckerManuscriptCountedRepresentatives.cover_count
+#print axioms KroneckerManuscriptCountedRepresentatives.cover_count
+#check KroneckerManuscriptCountedRepresentatives.cover_count_manuscript
+#print axioms KroneckerManuscriptCountedRepresentatives.cover_count_manuscript
+
+-- Lemma 7.81 (`lem:cover-localization`, p. 165): its fixed-family axiom profiles are in FixedAxiomAudit.
+#check KroneckerManuscriptRepresentativeLocalization.representative_localization
+#check KroneckerManuscriptRepresentativeLocalization.cover_localization_manuscript
+
+/-! Internal coefficient, approximation, and normalized-bound proofs. -/
+/- Lemma 6.6 (`lem:irrational-approximation`, p. 91). The threshold follows by excluding bounded denominators. -/
+#check KroneckerManuscriptApproximation.irrational_approximation
+#print axioms KroneckerManuscriptApproximation.irrational_approximation
+#check Real.infinite_rat_abs_sub_lt_one_div_den_sq_of_irrational
+#print axioms Real.infinite_rat_abs_sub_lt_one_div_den_sq_of_irrational
+
+-- Proposition 2.35, Claim 2 (proof on p. 36). Incoming polynomials and the coefficient of t.
+#check KroneckerPublishedEnumerationApplication.incoming_coefficient
+#print axioms KroneckerPublishedEnumerationApplication.incoming_coefficient
+#check KroneckerPublishedEnumerationApplication.incoming_constant
+#print axioms KroneckerPublishedEnumerationApplication.incoming_constant
+#check KroneckerPublishedEnumerationApplication.incoming_degree_cutoff
+#print axioms KroneckerPublishedEnumerationApplication.incoming_degree_cutoff
+#check KroneckerManuscriptFrameDetails.incoming_specialization
+#print axioms KroneckerManuscriptFrameDetails.incoming_specialization
+#check KroneckerManuscriptFrameDetails.frame_conditions
+#print axioms KroneckerManuscriptFrameDetails.frame_conditions
+#check KroneckerPublishedEnumerationApplication.incoming_partition_enumeration
+#print axioms KroneckerPublishedEnumerationApplication.incoming_partition_enumeration
+#check KroneckerManuscriptFrameDetails.weighted_wall_coefficient
+#print axioms KroneckerManuscriptFrameDetails.weighted_wall_coefficient
+#check KroneckerManuscriptFrameDetails.empty_case_quadratic
+#print axioms KroneckerManuscriptFrameDetails.empty_case_quadratic
+#check KroneckerManuscriptInteriorDetails.principal_approximation
+#print axioms KroneckerManuscriptInteriorDetails.principal_approximation
+#check KroneckerManuscriptInteriorDetails.principal_sequence
+#print axioms KroneckerManuscriptInteriorDetails.principal_sequence
+#check KroneckerManuscriptInteriorDetails.principal_quadratic
+#print axioms KroneckerManuscriptInteriorDetails.principal_quadratic
+#check KroneckerManuscriptInteriorDetails.finite_euler_log_lower
+#print axioms KroneckerManuscriptInteriorDetails.finite_euler_log_lower
+#check KroneckerManuscriptInteriorDetails.half_density_limit
+#print axioms KroneckerManuscriptInteriorDetails.half_density_limit
+#check KroneckerManuscriptGrowthValues.RunSlopeDomain
+#print axioms KroneckerManuscriptGrowthValues.RunSlopeDomain
+#check KroneckerManuscriptGrowthValues.runSlopeDomain_interior
+#print axioms KroneckerManuscriptGrowthValues.runSlopeDomain_interior
+#check KroneckerManuscriptGrowthValues.NormBinomLogBd
+#print axioms KroneckerManuscriptGrowthValues.NormBinomLogBd
+#check KroneckerManuscriptGrowthValues.normBinomLogBd_formula
+#print axioms KroneckerManuscriptGrowthValues.normBinomLogBd_formula
+#check KroneckerManuscriptGrowthValues.normalized_arguments
+#print axioms KroneckerManuscriptGrowthValues.normalized_arguments
+#check KroneckerManuscriptGrowthValues.NormTwoBinomLogBd
+#print axioms KroneckerManuscriptGrowthValues.NormTwoBinomLogBd
+#check KroneckerManuscriptGrowthValues.normTwoBinomLogBd_eq
+#print axioms KroneckerManuscriptGrowthValues.normTwoBinomLogBd_eq
+
+-- Exact exponent normalization and canonical manuscript frame dimensions.
+#check KroneckerRootCrossRatioOrbit.root_ratio_power
+#print axioms KroneckerRootCrossRatioOrbit.root_ratio_power
+
+#check KroneckerRootCrossRatioOrbit.slope_formula_manuscript
+#print axioms KroneckerRootCrossRatioOrbit.slope_formula_manuscript
+
+#check KroneckerManuscriptCanonicalFrame.inverse_exists
+#print axioms KroneckerManuscriptCanonicalFrame.inverse_exists
+
+#check KroneckerManuscriptCanonicalFrame.inverseResidue
+#print axioms KroneckerManuscriptCanonicalFrame.inverseResidue
+
+#check KroneckerManuscriptCanonicalFrame.inverseResidue_spec
+#print axioms KroneckerManuscriptCanonicalFrame.inverseResidue_spec
+
+#check KroneckerManuscriptCanonicalFrame.inverseResidue_unique
+#print axioms KroneckerManuscriptCanonicalFrame.inverseResidue_unique
+
+#check KroneckerManuscriptCanonicalFrame.FrameWidth
+#print axioms KroneckerManuscriptCanonicalFrame.FrameWidth
+
+#check KroneckerManuscriptCanonicalFrame.FrameHeight
+#print axioms KroneckerManuscriptCanonicalFrame.FrameHeight
+
+#check KroneckerManuscriptCanonicalFrame.frameWidth_formula
+#print axioms KroneckerManuscriptCanonicalFrame.frameWidth_formula
+
+#check KroneckerManuscriptCanonicalFrame.dimensions
+#print axioms KroneckerManuscriptCanonicalFrame.dimensions
+
+#check KroneckerManuscriptCanonicalFrame.frameHeight_formula
+#print axioms KroneckerManuscriptCanonicalFrame.frameHeight_formula
+
+#check KroneckerManuscriptCanonicalFrame.frame_conditions
+#print axioms KroneckerManuscriptCanonicalFrame.frame_conditions
+
+#check KroneckerManuscriptCanonicalFrame.FrameSlope
+#print axioms KroneckerManuscriptCanonicalFrame.FrameSlope
+
+#check KroneckerManuscriptCanonicalFrame.frameSlope_formula
+#print axioms KroneckerManuscriptCanonicalFrame.frameSlope_formula
+
+#check KroneckerManuscriptCanonicalFrame.frameSlope_eq_general
+#print axioms KroneckerManuscriptCanonicalFrame.frameSlope_eq_general
+
+#check KroneckerManuscriptCanonicalFrame.FrameRun
+#print axioms KroneckerManuscriptCanonicalFrame.FrameRun
+
+#check KroneckerManuscriptCanonicalFrame.frameRun_formula
+#print axioms KroneckerManuscriptCanonicalFrame.frameRun_formula
+
+#check KroneckerManuscriptCanonicalFrame.parameters
+#print axioms KroneckerManuscriptCanonicalFrame.parameters
+
+#check KroneckerManuscriptCanonicalFrame.frame_grading_equiv
+#print axioms KroneckerManuscriptCanonicalFrame.frame_grading_equiv
+
+-- Additional standard-axiom checks for Sections 3, 5, 7, 9 and 10.
+#check KroneckerManuscriptCountedRepresentatives.SuppClassMap
+#print axioms KroneckerManuscriptCountedRepresentatives.SuppClassMap
+#check KroneckerManuscriptCountedRepresentatives.SuppClassMap_independent
+#print axioms KroneckerManuscriptCountedRepresentatives.SuppClassMap_independent
+#check KroneckerManuscriptRationalCounts.RatRun
+#print axioms KroneckerManuscriptRationalCounts.RatRun
+#check KroneckerManuscriptRationalCounts.RatCtdColCount
+#print axioms KroneckerManuscriptRationalCounts.RatCtdColCount
+#check KroneckerManuscriptRationalCounts.RatRunGrowthRate
+#print axioms KroneckerManuscriptRationalCounts.RatRunGrowthRate
+#check KroneckerManuscriptShell.PathOutLenDrainSurp
+#print axioms KroneckerManuscriptShell.PathOutLenDrainSurp
+#check KroneckerManuscriptShell.recolor_input
+#print axioms KroneckerManuscriptShell.recolor_input
+#check KroneckerManuscriptShell.ShellRecolMap
+#print axioms KroneckerManuscriptShell.ShellRecolMap
+#check KroneckerManuscriptShell.ShellRecolMap_injective
+#print axioms KroneckerManuscriptShell.ShellRecolMap_injective
+#check KroneckerBalanceTraceCorrespondence.boundaryState
+#print axioms KroneckerBalanceTraceCorrespondence.boundaryState
+#check KroneckerBalanceTraceCorrespondence.boundary_horizontal
+#print axioms KroneckerBalanceTraceCorrespondence.boundary_horizontal
+#check KroneckerBalanceTraceCorrespondence.boundary_vertical
+#print axioms KroneckerBalanceTraceCorrespondence.boundary_vertical
+#check KroneckerRepairCounterInvariant.protected_prefix_last
+#print axioms KroneckerRepairCounterInvariant.protected_prefix_last
+#check KroneckerShellTraceClaims.interior_debts
+#print axioms KroneckerShellTraceClaims.interior_debts
+#check KroneckerManuscriptCorollaries.scale_quadratic
+#print axioms KroneckerManuscriptCorollaries.scale_quadratic
+#check KroneckerArbitraryCoverEmbeddingFull.embedding_full
+#print axioms KroneckerArbitraryCoverEmbeddingFull.embedding_full
+
+-- Geometric statements in Sections 2, 3, 5, 7 and 9.
+#check KroneckerArbitraryCoverEmbeddingFull.inducedColoring
+#print axioms KroneckerArbitraryCoverEmbeddingFull.inducedColoring
+#check KroneckerArbitraryCoverEmbeddingFull.embedding_edge_image
+#print axioms KroneckerArbitraryCoverEmbeddingFull.embedding_edge_image
+#check KroneckerManuscriptShell.ComponentGradings
+#print axioms KroneckerManuscriptShell.ComponentGradings
+#check KroneckerManuscriptShell.componentSteps
+#print axioms KroneckerManuscriptShell.componentSteps
+#check KroneckerManuscriptShell.componentColors
+#print axioms KroneckerManuscriptShell.componentColors
+#check KroneckerManuscriptShell.componentColors_length
+#print axioms KroneckerManuscriptShell.componentColors_length
+#check KroneckerManuscriptShell.componentColors_injective
+#print axioms KroneckerManuscriptShell.componentColors_injective
+#check KroneckerManuscriptShell.joinedPath
+#print axioms KroneckerManuscriptShell.joinedPath
+#check KroneckerManuscriptShell.joinGradings
+#print axioms KroneckerManuscriptShell.joinGradings
+#check KroneckerManuscriptShell.joinGradings_injective
+#print axioms KroneckerManuscriptShell.joinGradings_injective
+#check KroneckerManuscriptShell.AdmissibleComponents
+#print axioms KroneckerManuscriptShell.AdmissibleComponents
+#check KroneckerManuscriptShell.ShellRecolProduct
+#print axioms KroneckerManuscriptShell.ShellRecolProduct
+#check KroneckerManuscriptShell.ShellRecolProduct_injective
+#print axioms KroneckerManuscriptShell.ShellRecolProduct_injective
+-- Definitions 2.6 and 2.8, Lemmas 2.7 and 2.9
+#check KroneckerNaturalPathGradings.hPrecEIdx
+#print axioms KroneckerNaturalPathGradings.hPrecEIdx
+#check KroneckerNaturalPathGradings.hPrecEIdx_eq_none_iff
+#print axioms KroneckerNaturalPathGradings.hPrecEIdx_eq_none_iff
+#check KroneckerNaturalPathGradings.hPrecEIdx_eq_some_iff
+#print axioms KroneckerNaturalPathGradings.hPrecEIdx_eq_some_iff
+#check KroneckerNaturalPathGradings.hPrec
+#print axioms KroneckerNaturalPathGradings.hPrec
+#check KroneckerNaturalPathGradings.hPrec_apply
+#print axioms KroneckerNaturalPathGradings.hPrec_apply
+#check KroneckerNaturalPathGradings.hPrecEIdx_horizontal
+#print axioms KroneckerNaturalPathGradings.hPrecEIdx_horizontal
+#check KroneckerNaturalPathGradings.hPrecEIdx_defined_iff
+#print axioms KroneckerNaturalPathGradings.hPrecEIdx_defined_iff
+#check KroneckerNaturalPathGradings.hPrecEIdx_eq_some_iff_valid
+#print axioms KroneckerNaturalPathGradings.hPrecEIdx_eq_some_iff_valid
+#check KroneckerNaturalPathGradings.isHPrecursor_iff_eq_hPrec
+#print axioms KroneckerNaturalPathGradings.isHPrecursor_iff_eq_hPrec
+#check KroneckerPredecessor.hPrecHeight
+#print axioms KroneckerPredecessor.hPrecHeight
+#check KroneckerPredecessor.heightBoundaries
+#print axioms KroneckerPredecessor.heightBoundaries
+#check KroneckerPredecessor.height_boundary_unique
+#print axioms KroneckerPredecessor.height_boundary_unique
+#check KroneckerPredecessor.height_boundary_spec
+#print axioms KroneckerPredecessor.height_boundary_spec
+#check KroneckerPredecessor.height_greatest
+#print axioms KroneckerPredecessor.height_greatest
+#check KroneckerPredecessor.validThrough_iff_height
+#print axioms KroneckerPredecessor.validThrough_iff_height
+#check KroneckerPredecessor.height_index_exists_iff
+#print axioms KroneckerPredecessor.height_index_exists_iff
+#check KroneckerNaturalPathGradings.HeightPrecursor
+#print axioms KroneckerNaturalPathGradings.HeightPrecursor
+#check KroneckerNaturalPathGradings.isHPrecursor_iff_height
+#print axioms KroneckerNaturalPathGradings.isHPrecursor_iff_height
+#check KroneckerNaturalPathGradings.recursive_precursor_indices
+#print axioms KroneckerNaturalPathGradings.recursive_precursor_indices
+#check KroneckerNaturalPathGradings.positive_dyck_runs
+#print axioms KroneckerNaturalPathGradings.positive_dyck_runs
+#check KroneckerNaturalPathGradings.dyck_coordinate_ranges
+#print axioms KroneckerNaturalPathGradings.dyck_coordinate_ranges
+#check KroneckerNaturalFrame.maximal_shadow_cut
+#print axioms KroneckerNaturalFrame.maximal_shadow_cut
+#check KroneckerCurrentMechanicalNotation.rational_floor_succ_le
+#print axioms KroneckerCurrentMechanicalNotation.rational_floor_succ_le
+#check KroneckerBalanceTraceCorrespondence.connected_precursor
+#print axioms KroneckerBalanceTraceCorrespondence.connected_precursor
+#check KroneckerBalanceTraceCorrespondence.geometricState
+#print axioms KroneckerBalanceTraceCorrespondence.geometricState
+#check KroneckerBalanceTraceCorrespondence.geometricState_eq
+#print axioms KroneckerBalanceTraceCorrespondence.geometricState_eq
+#check KroneckerBalanceTraceCorrespondence.precursor_index
+#print axioms KroneckerBalanceTraceCorrespondence.precursor_index
+#check KroneckerBalanceTraceCorrespondence.trace_at
+#print axioms KroneckerBalanceTraceCorrespondence.trace_at
+#check KroneckerBalanceTraceCorrespondence.geometric_horizontal
+#print axioms KroneckerBalanceTraceCorrespondence.geometric_horizontal
+#check KroneckerBalanceTraceCorrespondence.geometric_vertical
+#print axioms KroneckerBalanceTraceCorrespondence.geometric_vertical
+#check KroneckerShellTraceClaims.exchange_boundary_bounds
+#print axioms KroneckerShellTraceClaims.exchange_boundary_bounds
+#check KroneckerShellTraceClaims.exchange_shell_debts
+#print axioms KroneckerShellTraceClaims.exchange_shell_debts
+#check KroneckerManuscriptShell.ShellRecolProduct_connected
+#print axioms KroneckerManuscriptShell.ShellRecolProduct_connected
+#check KroneckerShellTraceClaims.exchange_shell_balance_list
+#print axioms KroneckerShellTraceClaims.exchange_shell_balance_list
+
+-- Transport between the manuscript objects and the auxiliary models.
+#check KroneckerChainClaimTransport.ChainData
+#print axioms KroneckerChainClaimTransport.ChainData
+#check KroneckerChainClaimTransport.DiffColSnk
+#print axioms KroneckerChainClaimTransport.DiffColSnk
+#check KroneckerChainClaimTransport.SameColSnk
+#print axioms KroneckerChainClaimTransport.SameColSnk
+#check KroneckerChainClaimTransport.chainFlow_stable
+#print axioms KroneckerChainClaimTransport.chainFlow_stable
+#check KroneckerChainClaimTransport.family_mark_product
+#print axioms KroneckerChainClaimTransport.family_mark_product
+#check KroneckerChainClaimTransport.glueData
+#print axioms KroneckerChainClaimTransport.glueData
+#check KroneckerChainClaimTransport.markEq
+#print axioms KroneckerChainClaimTransport.markEq
+#check KroneckerChainClaimTransport.markNe
+#print axioms KroneckerChainClaimTransport.markNe
+#check KroneckerChainClaimTransport.markOne
+#print axioms KroneckerChainClaimTransport.markOne
+#check KroneckerChainClaimTransport.sourceTrivChain
+#print axioms KroneckerChainClaimTransport.sourceTrivChain
+#check KroneckerDeckModuliTransport.deckHomeomorph
+#print axioms KroneckerDeckModuliTransport.deckHomeomorph
+#check KroneckerDeckModuliTransport.deck_character
+#print axioms KroneckerDeckModuliTransport.deck_character
+#check KroneckerDeckModuliTransport.deck_euler
+#print axioms KroneckerDeckModuliTransport.deck_euler
+#check KroneckerDeckModuliTransport.deck_nonempty
+#print axioms KroneckerDeckModuliTransport.deck_nonempty
+#check KroneckerDeckModuliTransport.deck_stability
+#print axioms KroneckerDeckModuliTransport.deck_stability
+#check KroneckerDeckModuliTransport.deck_vector
+#print axioms KroneckerDeckModuliTransport.deck_vector
+#check KroneckerDeckModuliTransport.dimension_euler_ge_one
+#print axioms KroneckerDeckModuliTransport.dimension_euler_ge_one
+#check KroneckerDeckModuliTransport.moduli
+#print axioms KroneckerDeckModuliTransport.moduli
+#check KroneckerDeckModuliTransport.orbit
+#print axioms KroneckerDeckModuliTransport.orbit
+#check KroneckerFiniteChainFibers.input_label_collision
+#print axioms KroneckerFiniteChainFibers.input_label_collision
+#check KroneckerGeometricEditClaims.deletion_surplus_every
+#print axioms KroneckerGeometricEditClaims.deletion_surplus_every
+#check KroneckerGeometricEditClaims.insertedGrading_balances
+#print axioms KroneckerGeometricEditClaims.insertedGrading_balances
+#check KroneckerGeometricEditClaims.insertion
+#print axioms KroneckerGeometricEditClaims.insertion
+#check KroneckerGeometricEditClaims.surplus_credit
+#print axioms KroneckerGeometricEditClaims.surplus_credit
+#check KroneckerGeometricExampleClaims.U
+#print axioms KroneckerGeometricExampleClaims.U
+#check KroneckerGeometricExampleClaims.X
+#print axioms KroneckerGeometricExampleClaims.X
+#check KroneckerGeometricExampleClaims.f
+#print axioms KroneckerGeometricExampleClaims.f
+#check KroneckerGeometricExampleClaims.g
+#print axioms KroneckerGeometricExampleClaims.g
+#check KroneckerGeometricExampleClaims.input_balances
+#print axioms KroneckerGeometricExampleClaims.input_balances
+#check KroneckerGeometricExampleClaims.input_connected
+#print axioms KroneckerGeometricExampleClaims.input_connected
+#check KroneckerGeometricExampleClaims.input_edges
+#print axioms KroneckerGeometricExampleClaims.input_edges
+#check KroneckerGeometricExampleClaims.input_node
+#print axioms KroneckerGeometricExampleClaims.input_node
+#check KroneckerGeometricExampleClaims.precursor_example
+#print axioms KroneckerGeometricExampleClaims.precursor_example
+#check KroneckerGeometricExampleClaims.shell_outputs
+#print axioms KroneckerGeometricExampleClaims.shell_outputs
+#check KroneckerIntrinsicSkeletonIso.recovery_matching
+#print axioms KroneckerIntrinsicSkeletonIso.recovery_matching
+#check KroneckerLabeledChains.Matches
+#print axioms KroneckerLabeledChains.Matches
+#check KroneckerLabeledChains.at_most_one_input
+#print axioms KroneckerLabeledChains.at_most_one_input
+#check KroneckerManuscriptCanonicalFrame.frameSlope_lower
+#print axioms KroneckerManuscriptCanonicalFrame.frameSlope_lower
+#check KroneckerManuscriptCanonicalFrame.frame_2_5
+#print axioms KroneckerManuscriptCanonicalFrame.frame_2_5
+#check KroneckerManuscriptQuiverDefinitions.ColoredGraph.ColorIso
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredGraph.ColorIso
+#check KroneckerManuscriptQuiverDefinitions.GlueData.gluedBipartition
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.gluedBipartition
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.Slots
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.Slots
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.extendZS
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.extendZS
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.incidenceColors
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.incidenceColors
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.restrictZS
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.restrictZS
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.sink_part_sum
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.sink_part_sum
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.source_part_sum
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.source_part_sum
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.three_neighbors
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.three_neighbors
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsArrowEquiv
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsArrowEquiv
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsSlotLeafEquiv
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsSlotLeafEquiv
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsSlotsEquiv
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsSlotsEquiv
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsSubrepEquiv
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zsSubrepEquiv
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_defect
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_defect
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_dimensions
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_dimensions
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_generates
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_generates
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_source_bound
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_source_bound
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_stable
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_stable
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_subrep_dimensions
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_subrep_dimensions
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_tits_one
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_tits_one
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_vacant
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_vacant
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_vertex_dimensions
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_vertex_dimensions
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_weight
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_weight
+#check KroneckerManuscriptQuiverDefinitions.Graph.PositiveFlow
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.PositiveFlow
+#check KroneckerManuscriptQuiverDefinitions.Graph.Walk.cycle_iff_simple
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Walk.cycle_iff_simple
+#check KroneckerManuscriptQuiverDefinitions.Graph.forest_iff_no_cycle
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.forest_iff_no_cycle
+#check KroneckerManuscriptQuiverDefinitions.Graph.maximal_iff_component
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.maximal_iff_component
+#check KroneckerManuscriptQuiverDefinitions.Graph.proper_tree_rigidity
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.proper_tree_rigidity
+#check KroneckerManuscriptQuiverDefinitions.MarkedObject.Distinct
+#print axioms KroneckerManuscriptQuiverDefinitions.MarkedObject.Distinct
+#check KroneckerManuscriptQuiverDefinitions.Quiver.SimpleBipartite
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.SimpleBipartite
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Traversal.project
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Traversal.project
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Traversal.signed
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Traversal.signed
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Traversal.signed_project
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Traversal.signed_project
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Traversals
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Traversals
+#check KroneckerManuscriptQuiverDefinitions.Quiver.TraversalsFrom
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.TraversalsFrom
+#check KroneckerManuscriptQuiverDefinitions.Quiver.isComponent_iff_maximal
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.isComponent_iff_maximal
+#check KroneckerManuscriptQuiverDefinitions.Quiver.projection
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.projection
+#check KroneckerManuscriptQuiverDefinitions.Quiver.projection_lifted
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.projection_lifted
+#check KroneckerManuscriptQuiverDefinitions.Quiver.unique_projected_traversal
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.unique_projected_traversal
+#check KroneckerManuscriptQuiverDefinitions.Representation.SubRep.IsProper
+#print axioms KroneckerManuscriptQuiverDefinitions.Representation.SubRep.IsProper
+#check KroneckerManuscriptQuiverDefinitions.Representation.SubRep.IsZero
+#print axioms KroneckerManuscriptQuiverDefinitions.Representation.SubRep.IsZero
+#check KroneckerManuscriptQuiverDefinitions.Representation.isomClass
+#print axioms KroneckerManuscriptQuiverDefinitions.Representation.isomClass
+#check KroneckerManuscriptQuiverDefinitions.exchange_prefix_values
+#print axioms KroneckerManuscriptQuiverDefinitions.exchange_prefix_values
+#check KroneckerMarkedRepresentationClasses.Classes
+#print axioms KroneckerMarkedRepresentationClasses.Classes
+#check KroneckerMarkedRepresentationClasses.Data
+#print axioms KroneckerMarkedRepresentationClasses.Data
+#check KroneckerMarkedRepresentationClasses.SupportIso
+#print axioms KroneckerMarkedRepresentationClasses.SupportIso
+#check KroneckerMarkedRepresentationClasses.Tables
+#print axioms KroneckerMarkedRepresentationClasses.Tables
+#check KroneckerMarkedRepresentationClasses.Tree
+#print axioms KroneckerMarkedRepresentationClasses.Tree
+#check KroneckerMarkedRepresentationClasses.TreeAt
+#print axioms KroneckerMarkedRepresentationClasses.TreeAt
+#check KroneckerMarkedRepresentationClasses.TreeIsomClass
+#print axioms KroneckerMarkedRepresentationClasses.TreeIsomClass
+#check KroneckerMarkedRepresentationClasses.finite_labels
+#print axioms KroneckerMarkedRepresentationClasses.finite_labels
+#check KroneckerMarkedRepresentationClasses.marked_tree_dimensions
+#print axioms KroneckerMarkedRepresentationClasses.marked_tree_dimensions
+#check KroneckerMarkedRepresentationClasses.marked_tree_reconstruction
+#print axioms KroneckerMarkedRepresentationClasses.marked_tree_reconstruction
+#check KroneckerMarkedRepresentationClasses.markClassEquiv
+#print axioms KroneckerMarkedRepresentationClasses.markClassEquiv
+#check KroneckerMarkedRepresentationClasses.markCount_eq
+#print axioms KroneckerMarkedRepresentationClasses.markCount_eq
+#check KroneckerMarkedRepresentationClasses.marked
+#print axioms KroneckerMarkedRepresentationClasses.marked
+#check KroneckerMarkedRepresentationClasses.marked_iff
+#print axioms KroneckerMarkedRepresentationClasses.marked_iff
+#check KroneckerMarkedRepresentationClasses.realize
+#print axioms KroneckerMarkedRepresentationClasses.realize
+#check KroneckerMarkedRepresentationClasses.realizeClass
+#print axioms KroneckerMarkedRepresentationClasses.realizeClass
+#check KroneckerMarkedRepresentationClasses.relabelQuiver
+#print axioms KroneckerMarkedRepresentationClasses.relabelQuiver
+#check KroneckerMarkedRepresentationClasses.relabelZS
+#print axioms KroneckerMarkedRepresentationClasses.relabelZS
+#check KroneckerMarkedRepresentationClasses.relation
+#print axioms KroneckerMarkedRepresentationClasses.relation
+#check KroneckerMarkedRepresentationClasses.tableTree
+#print axioms KroneckerMarkedRepresentationClasses.tableTree
+#check KroneckerMarkedRepresentationClasses.treeRelation
+#print axioms KroneckerMarkedRepresentationClasses.treeRelation
+#check KroneckerMarkedRepresentationClasses.tree_classes_finite
+#print axioms KroneckerMarkedRepresentationClasses.tree_classes_finite
+#check KroneckerNaturalPathGradings.HasPositiveNodes
+#print axioms KroneckerNaturalPathGradings.HasPositiveNodes
+#check KroneckerNaturalPathGradings.NGrDiff_interval
+#print axioms KroneckerNaturalPathGradings.NGrDiff_interval
+#check KroneckerNaturalPathGradings.ambientAt
+#print axioms KroneckerNaturalPathGradings.ambientAt
+#check KroneckerNaturalPathGradings.ambient_node_endpoint
+#print axioms KroneckerNaturalPathGradings.ambient_node_endpoint
+#check KroneckerNaturalPathGradings.assignment_between
+#print axioms KroneckerNaturalPathGradings.assignment_between
+#check KroneckerNaturalPathGradings.assignment_prefix
+#print axioms KroneckerNaturalPathGradings.assignment_prefix
+#check KroneckerNaturalPathGradings.bBal_increment
+#print axioms KroneckerNaturalPathGradings.bBal_increment
+#check KroneckerNaturalPathGradings.closed_subpath
+#print axioms KroneckerNaturalPathGradings.closed_subpath
+#check KroneckerNaturalPathGradings.compatible_restriction
+#print axioms KroneckerNaturalPathGradings.compatible_restriction
+#check KroneckerNaturalPathGradings.compatible_zero_extension
+#print axioms KroneckerNaturalPathGradings.compatible_zero_extension
+#check KroneckerNaturalPathGradings.first_crossing_witness
+#print axioms KroneckerNaturalPathGradings.first_crossing_witness
+#check KroneckerNaturalPathGradings.first_failure_no_witness
+#print axioms KroneckerNaturalPathGradings.first_failure_no_witness
+#check KroneckerNaturalPathGradings.maximalDyckPath_highest
+#print axioms KroneckerNaturalPathGradings.maximalDyckPath_highest
+#check KroneckerNaturalPathGradings.node_balances_geometric
+#print axioms KroneckerNaturalPathGradings.node_balances_geometric
+#check KroneckerNaturalPathGradings.node_debt_identity
+#print axioms KroneckerNaturalPathGradings.node_debt_identity
+#check KroneckerNaturalPathGradings.node_first_shadow
+#print axioms KroneckerNaturalPathGradings.node_first_shadow
+#check KroneckerNaturalPathGradings.node_indices
+#print axioms KroneckerNaturalPathGradings.node_indices
+#check KroneckerNaturalPathGradings.node_inside
+#print axioms KroneckerNaturalPathGradings.node_inside
+#check KroneckerNaturalPathGradings.node_last_assignment
+#print axioms KroneckerNaturalPathGradings.node_last_assignment
+#check KroneckerNaturalPathGradings.ordered_differences
+#print axioms KroneckerNaturalPathGradings.ordered_differences
+#check KroneckerNaturalPathGradings.ordered_interval
+#print axioms KroneckerNaturalPathGradings.ordered_interval
+#check KroneckerNaturalPathGradings.ordered_witnesses
+#print axioms KroneckerNaturalPathGradings.ordered_witnesses
+#check KroneckerNaturalPathGradings.ownerIndex
+#print axioms KroneckerNaturalPathGradings.ownerIndex
+#check KroneckerNaturalPathGradings.owner_edge
+#print axioms KroneckerNaturalPathGradings.owner_edge
+#check KroneckerNaturalPathGradings.owner_valid
+#print axioms KroneckerNaturalPathGradings.owner_valid
+#check KroneckerNaturalPathGradings.prefix_load
+#print axioms KroneckerNaturalPathGradings.prefix_load
+#check KroneckerNaturalPathGradings.restrictGrading_bBal
+#print axioms KroneckerNaturalPathGradings.restrictGrading_bBal
+#check KroneckerNaturalPathGradings.reversed_node_witness
+#print axioms KroneckerNaturalPathGradings.reversed_node_witness
+#check KroneckerNaturalPathGradings.shadow_geometric_nodes
+#print axioms KroneckerNaturalPathGradings.shadow_geometric_nodes
+#check KroneckerPredecessor.closed_transport
+#print axioms KroneckerPredecessor.closed_transport
+#check KroneckerShellTraceClaims.Child
+#print axioms KroneckerShellTraceClaims.Child
+#check KroneckerShellTraceClaims.Child.encode
+#print axioms KroneckerShellTraceClaims.Child.encode
+#check KroneckerShellTraceClaims.ShellBdry
+#print axioms KroneckerShellTraceClaims.ShellBdry
+#check KroneckerShellTraceClaims.children_nodes
+#print axioms KroneckerShellTraceClaims.children_nodes
+#check KroneckerShellTraceClaims.shell_debts_balances
+#print axioms KroneckerShellTraceClaims.shell_debts_balances
+#check KroneckerShellTraceClaims.shell_index
+#print axioms KroneckerShellTraceClaims.shell_index
+#check KroneckerShellTraceClaims.shell_precursor
+#print axioms KroneckerShellTraceClaims.shell_precursor
+#check KroneckerShellTraceClaims.trace_copy_at
+#print axioms KroneckerShellTraceClaims.trace_copy_at
+
+-- Geometric prefixes, zero-sum representations, support classes and weights.
+#check KroneckerChainSupportRealization.GlueDim
+#print axioms KroneckerChainSupportRealization.GlueDim
+#check KroneckerChainSupportRealization.GlueRep
+#print axioms KroneckerChainSupportRealization.GlueRep
+#check KroneckerChainSupportRealization.SuppColQuiv
+#print axioms KroneckerChainSupportRealization.SuppColQuiv
+#check KroneckerChainSupportRealization.SuppIsomClass
+#print axioms KroneckerChainSupportRealization.SuppIsomClass
+#check KroneckerChainSupportRealization.chainGlue
+#print axioms KroneckerChainSupportRealization.chainGlue
+#check KroneckerChainSupportRealization.chain_support_class
+#print axioms KroneckerChainSupportRealization.chain_support_class
+#check KroneckerChainSupportRealization.geometricClass
+#print axioms KroneckerChainSupportRealization.geometricClass
+#check KroneckerChainSupportRealization.glueDim_pos
+#print axioms KroneckerChainSupportRealization.glueDim_pos
+#check KroneckerChainSupportRealization.supportClassEquiv
+#print axioms KroneckerChainSupportRealization.supportClassEquiv
+#check KroneckerChainSupportRealization.support_map_agrees
+#print axioms KroneckerChainSupportRealization.support_map_agrees
+#check KroneckerDimensionedQuiverTransport.Object
+#print axioms KroneckerDimensionedQuiverTransport.Object
+#check KroneckerDimensionedQuiverTransport.classEmbedding
+#print axioms KroneckerDimensionedQuiverTransport.classEmbedding
+#check KroneckerDimensionedQuiverTransport.classes
+#print axioms KroneckerDimensionedQuiverTransport.classes
+#check KroneckerDimensionedQuiverTransport.present
+#print axioms KroneckerDimensionedQuiverTransport.present
+#check KroneckerDimensionedQuiverTransport.present_iff
+#print axioms KroneckerDimensionedQuiverTransport.present_iff
+#check KroneckerDimensionedQuiverTransport.related
+#print axioms KroneckerDimensionedQuiverTransport.related
+#check KroneckerIncidencePresentation.Presentation.proper
+#print axioms KroneckerIncidencePresentation.Presentation.proper
+#check KroneckerIncidencePresentation.Presentation.tree
+#print axioms KroneckerIncidencePresentation.Presentation.tree
+#check KroneckerIncidencePresentation.under
+#print axioms KroneckerIncidencePresentation.under
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.BranchWeight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.BranchWeight
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sinkObject
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sinkObject
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sink_class_weight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sink_class_weight
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sink_weight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sink_weight
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sourceObject
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.sourceObject
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.source_class_weight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.source_class_weight
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.source_weight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.source_weight
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.table
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.table
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.table_tree
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Data.table_tree
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.incident
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.incident
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.leaves
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.leaves
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.sources
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.sources
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.tableIso
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.tableIso
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.table_roots
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.Iso.table_roots
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.SinkBranches
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.SinkBranches
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.SourceBranches
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.SourceBranches
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.branchClassWeight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.branchClassWeight
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.branchRelation
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.branchRelation
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.branch_weight_invariant
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.branch_weight_invariant
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.generalZeroSumIso
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.generalZeroSumIso
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.outgoingArrows
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.outgoingArrows
+#check KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_slot_unique_leaf
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.zs_slot_unique_leaf
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.ZS
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.ZS
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.atSink
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.atSink
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.atSource
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.atSource
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.outgoing
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.outgoing
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.zsFiber
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.zsFiber
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.zs_projection
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.zs_projection
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.zs_zero_sum
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.zs_zero_sum
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.Distinct
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.Distinct
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.Realizes
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.Realizes
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.assignment
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.assignment
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.blockInclusion
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.blockInclusion
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.dimensioned
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.dimensioned
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.full_support
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.full_support
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.inclusion_injective
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.inclusion_injective
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.pair_bijective
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.pair_bijective
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.parts
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.parts
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.realizes_assignment
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.realizes_assignment
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.supp
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.supp
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.supportIso
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.supportIso
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.supportParts
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.supportParts
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.support_dimension
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.support_dimension
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.support_related
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.support_related
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.support_tree_and_coloring
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.support_tree_and_coloring
+#check KroneckerMarkedRepresentationClasses.TreeWeight
+#print axioms KroneckerMarkedRepresentationClasses.TreeWeight
+#check KroneckerMarkedRepresentationClasses.marked_class_transport
+#print axioms KroneckerMarkedRepresentationClasses.marked_class_transport
+#check KroneckerMarkedRepresentationClasses.treeClassWeight
+#print axioms KroneckerMarkedRepresentationClasses.treeClassWeight
+#check KroneckerMarkedRepresentationClasses.tree_weight_invariant
+#print axioms KroneckerMarkedRepresentationClasses.tree_weight_invariant
+#check KroneckerNaturalPathGradings.assigned_prefix_bounds
+#print axioms KroneckerNaturalPathGradings.assigned_prefix_bounds
+#check KroneckerNaturalPathGradings.interior_prefix_node
+#print axioms KroneckerNaturalPathGradings.interior_prefix_node
+
+-- Lemma 7.45(1) for branches with arbitrary finite carriers.
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.extendPointedIso
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.extendPointedIso
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.classSourceCount
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.classSourceCount
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.SourceBranchesAt
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.SourceBranchesAt
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.SinkBranchesAt
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.SinkBranchesAt
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.sourceClassEmbedding
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.sourceClassEmbedding
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.sinkClassEmbedding
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.sinkClassEmbedding
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.source_branches_finite
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.source_branches_finite
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.sink_branches_finite
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.sink_branches_finite
+
+-- surgery:2
+#check KroneckerPaperPaths.RunEdit.exchangeSegment
+#print axioms KroneckerPaperPaths.RunEdit.exchangeSegment
+#check KroneckerPaperPaths.RunEdit.exchangeWithTail
+#print axioms KroneckerPaperPaths.RunEdit.exchangeWithTail
+
+-- lem:rational-mechanical
+#check KroneckerManuscriptCurrentNotation.RatRunLen_first
+#print axioms KroneckerManuscriptCurrentNotation.RatRunLen_first
+
+-- lem:exchange-repair-index
+#check KroneckerManuscriptCurrentNotation.repair_index_interior
+#print axioms KroneckerManuscriptCurrentNotation.repair_index_interior
+
+-- def:graphs
+#check KroneckerManuscriptQuiverDefinitions.Graph.AdjVert
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.AdjVert
+#check KroneckerManuscriptQuiverDefinitions.Graph.IncEdge
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.IncEdge
+#check KroneckerManuscriptQuiverDefinitions.Graph.Walk
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Walk
+#check KroneckerManuscriptQuiverDefinitions.Graph.Walk.vertices
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Walk.vertices
+#check KroneckerManuscriptQuiverDefinitions.Graph.Walk.edges
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Walk.edges
+#check KroneckerManuscriptQuiverDefinitions.Graph.Walk.IsSimplePath
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Walk.IsSimplePath
+#check KroneckerManuscriptQuiverDefinitions.Graph.Walk.IsCycle
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Walk.IsCycle
+#check KroneckerManuscriptQuiverDefinitions.Graph.Iso.toHom
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Iso.toHom
+#check KroneckerManuscriptQuiverDefinitions.Graph.Hom.edge_eq_of_vertex_eq
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Hom.edge_eq_of_vertex_eq
+
+-- def:graph-edge-colorings
+#check KroneckerManuscriptQuiverDefinitions.Graph.ProperEdgeColoring
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ProperEdgeColoring
+
+-- def:quiver-notions
+#check KroneckerManuscriptQuiverDefinitions.Quiver.source
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.source
+#check KroneckerManuscriptQuiverDefinitions.Quiver.target
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.target
+#check KroneckerManuscriptQuiverDefinitions.Quiver.degree
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.degree
+#check KroneckerManuscriptQuiverDefinitions.Quiver.UnderG
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.UnderG
+#check KroneckerManuscriptQuiverDefinitions.Quiver.AdjVert
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.AdjVert
+#check KroneckerManuscriptQuiverDefinitions.Quiver.IncEdgeQuiv
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.IncEdgeQuiv
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Iso
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Iso
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Iso.map_delta
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Iso.map_delta
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Iso.graphIso
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Iso.graphIso
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Iso.toHom
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Iso.toHom
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Hom.graphHom
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Hom.graphHom
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Subquiver.toQuiver
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Subquiver.toQuiver
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Subquiver.inclusion
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Subquiver.inclusion
+#check KroneckerManuscriptQuiverDefinitions.Quiver.fullSubquiver
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.fullSubquiver
+
+-- def:colored-subquivers
+#check KroneckerManuscriptQuiverDefinitions.ColoredQuiver.subquiver
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredQuiver.subquiver
+#check KroneckerManuscriptQuiverDefinitions.ColoredQuiver.underlyingColoredGraph
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredQuiver.underlyingColoredGraph
+#check KroneckerManuscriptQuiverDefinitions.ColoredQuiver.Hom.graphHom
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredQuiver.Hom.graphHom
+#check KroneckerManuscriptQuiverDefinitions.ColoredQuiver.QCol
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredQuiver.QCol
+
+-- def:colored-representation-markings
+#check KroneckerManuscriptQuiverDefinitions.ColoredQuiver.ColVacSlot
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredQuiver.ColVacSlot
+#check KroneckerManuscriptQuiverDefinitions.BipartiteColRep
+#print axioms KroneckerManuscriptQuiverDefinitions.BipartiteColRep
+#check KroneckerManuscriptQuiverDefinitions.ColoredRepresentationIso
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredRepresentationIso
+#check KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.Iso
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.Bipartition.Iso
+#check KroneckerManuscriptQuiverDefinitions.CIsomClass
+#print axioms KroneckerManuscriptQuiverDefinitions.CIsomClass
+#check KroneckerManuscriptQuiverDefinitions.MarkedObject
+#print axioms KroneckerManuscriptQuiverDefinitions.MarkedObject
+#check KroneckerManuscriptQuiverDefinitions.MarkedCIsom
+#print axioms KroneckerManuscriptQuiverDefinitions.MarkedCIsom
+#check KroneckerManuscriptQuiverDefinitions.MarkedColRep
+#print axioms KroneckerManuscriptQuiverDefinitions.MarkedColRep
+#check KroneckerManuscriptQuiverDefinitions.MarkedColRep.Hom
+#print axioms KroneckerManuscriptQuiverDefinitions.MarkedColRep.Hom
+
+-- def:attachments
+#check KroneckerManuscriptQuiverDefinitions.GlueData
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData
+#check KroneckerManuscriptQuiverDefinitions.GlueData.NewArrow
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.NewArrow
+#check KroneckerManuscriptQuiverDefinitions.GlueData.quiver
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.quiver
+#check KroneckerManuscriptQuiverDefinitions.GlueData.Space
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.Space
+#check KroneckerManuscriptQuiverDefinitions.GlueData.Glue
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.Glue
+#check KroneckerManuscriptQuiverDefinitions.GlueData.block_map
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.block_map
+#check KroneckerManuscriptQuiverDefinitions.GlueData.new_map
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.new_map
+#check KroneckerManuscriptQuiverDefinitions.GlueData.new_map_nonzero
+#print axioms KroneckerManuscriptQuiverDefinitions.GlueData.new_map_nonzero
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.toGlueData
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.toGlueData
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.Glue
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.Glue
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.block_map
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.block_map
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.new_map
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.new_map
+
+-- lem:gluing-subrepresentation-weights
+#check KroneckerGluedSubrepresentations.attachment_forces_occupied
+#print axioms KroneckerGluedSubrepresentations.attachment_forces_occupied
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.vertex_is_sink
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.vertex_is_sink
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.vertex_eq
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.vertex_eq
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.attach
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.attach
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.SrcDim
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.SrcDim
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.SnkDim
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.SnkDim
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.coordinateSubrepEquiv
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.coordinateSubrepEquiv
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.edgeFlow
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.edgeFlow
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.slope_matches_manuscript
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.slope_matches_manuscript
+#check KroneckerPositiveGluedStability.glued_weight_decomposition
+#print axioms KroneckerPositiveGluedStability.glued_weight_decomposition
+
+-- lem:flow-stability
+#check KroneckerSaturatedTreeDimensions.saturated_tree_sink_count
+#print axioms KroneckerSaturatedTreeDimensions.saturated_tree_sink_count
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.source_degree_card
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.source_degree_card
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.full_source_dimension
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.full_source_dimension
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.full_sink_dimension
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.full_sink_dimension
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.total_dimension_pair
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.total_dimension_pair
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.GlueKingStable
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.GlueKingStable
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_old_model
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_old_model
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_coordinate_block
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_coordinate_block
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_positive_flow
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_positive_flow
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_positive_edge_flow
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.stability_iff_positive_edge_flow
+#check KroneckerManuscriptBipartiteStability.glue_stability_weight_iff
+#print axioms KroneckerManuscriptBipartiteStability.glue_stability_weight_iff
+
+-- Definition 10.1 (`def:reduced-slope-scale`, p. 199).
+-- (1) Slope step, endpoint ratio and iterates.
+#check KroneckerRealReflectionDynamics.step
+#print axioms KroneckerRealReflectionDynamics.step
+#check KroneckerRootCrossRatio.ratio
+#print axioms KroneckerRootCrossRatio.ratio
+#check KroneckerRealReflectionIterates.orbit
+#print axioms KroneckerRealReflectionIterates.orbit
+-- (2) Exchanged slope and principal slope.
+#check KroneckerRealFundamentalRepresentative.orient
+#print axioms KroneckerRealFundamentalRepresentative.orient
+#check KroneckerManuscriptCorollaries.reducedSlope
+#print axioms KroneckerManuscriptCorollaries.reducedSlope
+
+-- lem:endpoint-ratio-steps
+#check KroneckerEndpointRoots.root_sum
+#print axioms KroneckerEndpointRoots.root_sum
+#check KroneckerEndpointRoots.root_product
+#print axioms KroneckerEndpointRoots.root_product
+#check KroneckerEndpointRoots.lowerRoot_positive
+#print axioms KroneckerEndpointRoots.lowerRoot_positive
+#check KroneckerEndpointRoots.lowerRoot_lt_one
+#print axioms KroneckerEndpointRoots.lowerRoot_lt_one
+#check KroneckerEndpointRoots.upperRoot_gt_m_sub_one
+#print axioms KroneckerEndpointRoots.upperRoot_gt_m_sub_one
+#check KroneckerSlopeSymmetry.reflect_mem_interior
+#print axioms KroneckerSlopeSymmetry.reflect_mem_interior
+#check KroneckerSlopeSymmetry.exchange_mem_interior
+#print axioms KroneckerSlopeSymmetry.exchange_mem_interior
+#check KroneckerRealReflectionDynamics.interior
+#print axioms KroneckerRealReflectionDynamics.interior
+#check KroneckerRootCrossRatio.positive
+#print axioms KroneckerRootCrossRatio.positive
+#check KroneckerManuscriptCurrentNotation.endpoint_chain
+#print axioms KroneckerManuscriptCurrentNotation.endpoint_chain
+#check KroneckerManuscriptCurrentNotation.EndRatio_values
+#print axioms KroneckerManuscriptCurrentNotation.EndRatio_values
+
+-- Realization, its public specialization and the fixed geometric family.
+#print axioms KingDimcaExperiment.stable_quotient_realization
+#print axioms KingDimcaExperiment.king_dimca_realization
+#print axioms KroneckerCitedGeometry.king_dimca_realization
+#print axioms KroneckerCitedGeometry.canonicalFinite
+#print axioms KroneckerCitedGeometry.geometry
+#print axioms KroneckerCitedGeometry.actual_space
+
+-- Stable matrices and their consequences for the canonical family.
+#print axioms KroneckerSchofield.deficit_identity
+#print axioms KroneckerSchofield.incidence_inequality
+#print axioms KroneckerSchofield.strict_tits
+#print axioms KroneckerSchofield.parameter_count_lt
+#print axioms KroneckerSchofield.axes
+#print axioms KroneckerSchofield.exists_axes_complement
+#print axioms KroneckerSchofield.basePlane
+#print axioms KroneckerSchofield.basePlane_compl
+#print axioms KroneckerSchofield.basePlane_rank
+#print axioms KroneckerSchofield.chart_rank
+#print axioms KroneckerSchofield.baseProj
+#print axioms KroneckerSchofield.axesProj
+#print axioms KroneckerSchofield.graphLift
+#print axioms KroneckerSchofield.remainderProj
+#print axioms KroneckerSchofield.graph_decomposition
+#print axioms KroneckerSchofield.baseProj_graph
+#print axioms KroneckerSchofield.remainder_graph
+#print axioms KroneckerSchofield.graphCoord
+#print axioms KroneckerSchofield.graphLift_mem
+#print axioms KroneckerSchofield.graphLift_baseProj
+#print axioms KroneckerSchofield.graph_range
+#print axioms KroneckerSchofield.graph_compl
+#print axioms KroneckerSchofield.Parameters
+#print axioms KroneckerSchofield.incidence
+#print axioms KroneckerSchofield.incidence_graph
+#print axioms KroneckerSchofield.mem_incidence_range
+#print axioms KroneckerSchofield.differentiable_incidence
+#print axioms KroneckerSchofield.clm_rank
+#print axioms KroneckerSchofield.parameters_rank
+#print axioms KroneckerSchofield.arrows_rank
+#print axioms KroneckerSchofield.real_rank_lt
+#print axioms KroneckerSchofield.null_range
+#print axioms KroneckerSchofield.MatrixTuple
+#print axioms KroneckerSchofield.asPair
+#print axioms KroneckerSchofield.forbidden
+#print axioms KroneckerSchofield.badChart
+#print axioms KroneckerSchofield.chart_dimension_lt
+#print axioms KroneckerSchofield.unstable_subset
+#print axioms KroneckerSchofield.badChart_unstable
+#print axioms KroneckerSchofield.unstable_eq_union
+#print axioms KroneckerSchofield.badChart_null
+#print axioms KroneckerSchofield.unstable_null
+#print axioms KroneckerSchofield.exists_stable_tuple
+#print axioms KroneckerSchofield.schofield_imaginary_stable
+#print axioms KroneckerSchofieldNonemptiness.schofield_imaginary_stable
+#print axioms KroneckerSchofieldNonemptiness.schofield_euler_difference
+#print axioms KroneckerSchofieldNonemptiness.schofield_stability_sign
+#print axioms KroneckerSchofieldNonemptiness.stability_cross_product
+#print axioms KroneckerSchofieldNonemptiness.stability_sign
+#print axioms KroneckerSchofieldNonemptiness.imaginary_nonempty
+#print axioms KroneckerSchofieldNonemptiness.nonempty_iff
+#print axioms KroneckerSchofieldNonemptiness.nonempty_domain
+#print axioms KroneckerSchofieldNonemptiness.slope_approximable
+#check KroneckerReadableMain.theorem_1_1_of_presentation
+#print axioms KroneckerReadableMain.nonempty_domain
+#print axioms KroneckerReadableMain.slope_approximable
+#check KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.glueKingStable_iff_stable
+#print axioms KroneckerManuscriptQuiverDefinitions.ZeroSumGlueData.glueKingStable_iff_stable
+#check KroneckerMarkedRepresentationClasses.ordered_marking_transport
+#print axioms KroneckerMarkedRepresentationClasses.ordered_marking_transport
+#check KroneckerManuscriptAdmissiblePairs.marked_counts_admissible
+#print axioms KroneckerManuscriptAdmissiblePairs.marked_counts_admissible
+#check KroneckerPrecursorDeletion.tau
+#print axioms KroneckerPrecursorDeletion.tau
+#check KroneckerPrecursorDeletion.tau_index
+#print axioms KroneckerPrecursorDeletion.tau_index
+#check KroneckerPrecursorDeletion.tau_direction
+#print axioms KroneckerPrecursorDeletion.tau_direction
+#check KroneckerPrecursorDeletion.tauH
+#print axioms KroneckerPrecursorDeletion.tauH
+#check KroneckerPrecursorDeletion.tauV
+#print axioms KroneckerPrecursorDeletion.tauV
+#check KroneckerPrecursorDeletion.deletedGrading
+#print axioms KroneckerPrecursorDeletion.deletedGrading
+#check KroneckerPrecursorDeletion.deletedGrading_tau
+#print axioms KroneckerPrecursorDeletion.deletedGrading_tau
+#check KroneckerPrecursorDeletion.deleted_precursor
+#print axioms KroneckerPrecursorDeletion.deleted_precursor
+#check KroneckerMarkedRepresentationClasses.OrderedLeaves
+#print axioms KroneckerMarkedRepresentationClasses.OrderedLeaves
+#check KroneckerMarkedRepresentationClasses.OrderedLeaves.slot_spec
+#print axioms KroneckerMarkedRepresentationClasses.OrderedLeaves.slot_spec
+#check KroneckerMarkedRepresentationClasses.OrderedLeaves.reflect
+#print axioms KroneckerMarkedRepresentationClasses.OrderedLeaves.reflect
+#check KroneckerMarkedRepresentationClasses.orderedLeafRelation
+#print axioms KroneckerMarkedRepresentationClasses.orderedLeafRelation
+#check KroneckerMarkedRepresentationClasses.orderedLeaves_iff
+#print axioms KroneckerMarkedRepresentationClasses.orderedLeaves_iff
+#check KroneckerMarkedRepresentationClasses.orderedLeavesEquiv
+#print axioms KroneckerMarkedRepresentationClasses.orderedLeavesEquiv
+#check KroneckerMarkedRepresentationClasses.forgetLeafLabels
+#print axioms KroneckerMarkedRepresentationClasses.forgetLeafLabels
+#check KroneckerMarkedRepresentationClasses.forgetLeafLabels_commutes
+#print axioms KroneckerMarkedRepresentationClasses.forgetLeafLabels_commutes
+#check KroneckerIntegerSeries.srcSeries
+#print axioms KroneckerIntegerSeries.srcSeries
+#check KroneckerIntegerSeries.snkSeries
+#print axioms KroneckerIntegerSeries.snkSeries
+#check KroneckerIntegerSeries.treeSeries
+#print axioms KroneckerIntegerSeries.treeSeries
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.sourceBranchEquiv
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.sourceBranchEquiv
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.sinkBranchEquiv
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.sinkBranchEquiv
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.sourceBranchEquiv_weight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.sourceBranchEquiv_weight
+#check KroneckerManuscriptQuiverDefinitions.ColoredBranch.sinkBranchEquiv_weight
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredBranch.sinkBranchEquiv_weight
+#check KroneckerMarkedRepresentationClasses.treeClassEquiv
+#print axioms KroneckerMarkedRepresentationClasses.treeClassEquiv
+#check KroneckerMarkedRepresentationClasses.treeClassEquiv_weight
+#print axioms KroneckerMarkedRepresentationClasses.treeClassEquiv_weight
+#check KroneckerMarkedRepresentationClasses.treeClassEquiv_leaves
+#print axioms KroneckerMarkedRepresentationClasses.treeClassEquiv_leaves
+#check KroneckerMarkedRepresentationClasses.leafCounts
+#print axioms KroneckerMarkedRepresentationClasses.leafCounts
+#check KroneckerIntegerSeries.srcSeries_eq
+#print axioms KroneckerIntegerSeries.srcSeries_eq
+#check KroneckerIntegerSeries.snkSeries_eq
+#print axioms KroneckerIntegerSeries.snkSeries_eq
+#check KroneckerIntegerSeries.treeSeries_eq
+#print axioms KroneckerIntegerSeries.treeSeries_eq
+#check KroneckerIntegerSeries.manuscript_series
+#print axioms KroneckerIntegerSeries.manuscript_series
+-- Lemma 7.48. The two general recursions and the integer derivative.
+#check KroneckerThreeColorBranchGrammar.actual_source_grammar
+#print axioms KroneckerThreeColorBranchGrammar.actual_source_grammar
+#check KroneckerThreeColorBranchGrammar.actual_sink_grammar
+#print axioms KroneckerThreeColorBranchGrammar.actual_sink_grammar
+#check KroneckerIntegerSeries.treeSeries_pderiv
+#print axioms KroneckerIntegerSeries.treeSeries_pderiv
+#check KroneckerExchangeEuler.euler_eq
+#check KroneckerCanonicalReflectionEuler.euler_eq
+#check KroneckerNaturalFrame.frame_counts
+#check KroneckerNaturalFrame.zero_outside_initial
+#check KroneckerSplitThreePropositions.threeProfile_joint
+#check KroneckerPublishedModuli.Presentation.comparison
+#print axioms KroneckerPublishedModuli.Presentation.comparison
+#check KroneckerCitedGeometry.admissible_of_presentation
+#print axioms KroneckerCitedGeometry.admissible_of_presentation
+
+-- Analytic stable image and the production presentation.
+#check KingWalterExperiment.compact_representatives
+#print axioms KingWalterExperiment.compact_representatives
+#check KingWalterExperiment.minimum_stable
+#print axioms KingWalterExperiment.minimum_stable
+#check KingWalterExperiment.stabilizer_scalar
+#print axioms KingWalterExperiment.stabilizer_scalar
+#check KingWalterExperiment.stable_cost_bound
+#print axioms KingWalterExperiment.stable_cost_bound
+#check Reineke.Block.detForm
+#print axioms Reineke.Block.detForm
+#check Reineke.Block.det_separates
+#print axioms Reineke.Block.det_separates
+#check Reineke.Coordinates.Form
+#print axioms Reineke.Coordinates.Form
+#check Reineke.Coordinates.Ratio
+#print axioms Reineke.Coordinates.Ratio
+#check Reineke.Coordinates.continuous_project
+#print axioms Reineke.Coordinates.continuous_project
+#check Reineke.Coordinates.homogeneous_separation
+#print axioms Reineke.Coordinates.homogeneous_separation
+#check Reineke.Coordinates.invariant_project
+#print axioms Reineke.Coordinates.invariant_project
+#check Reineke.Coordinates.nonvanishing
+#print axioms Reineke.Coordinates.nonvanishing
+#check Reineke.Coordinates.separates
+#print axioms Reineke.Coordinates.separates
+#check Reineke.Coordinates.separates_of_homogeneous
+#print axioms Reineke.Coordinates.separates_of_homogeneous
+#check Reineke.Incidence.avoiding_rows
+#print axioms Reineke.Incidence.avoiding_rows
+#check Reineke.Incidence.bad_null
+#print axioms Reineke.Incidence.bad_null
+#check Reineke.Incidence.exists_rows
+#print axioms Reineke.Incidence.exists_rows
+#check Reineke.Incidence.full_null
+#print axioms Reineke.Incidence.full_null
+#check Reineke.King.EffectiveStable
+#print axioms Reineke.King.EffectiveStable
+#check Reineke.King.StablePrime
+#print axioms Reineke.King.StablePrime
+#check Reineke.King.algebra
+#print axioms Reineke.King.algebra
+#check Reineke.King.analytic
+#print axioms Reineke.King.analytic
+#check Reineke.King.analytic_projection
+#print axioms Reineke.King.analytic_projection
+#check Reineke.King.avoids
+#print axioms Reineke.King.avoids
+#check Reineke.King.character_locus
+#print axioms Reineke.King.character_locus
+#check Reineke.King.closed_orbit
+#print axioms Reineke.King.closed_orbit
+#check Reineke.King.comparison
+#print axioms Reineke.King.comparison
+#check Reineke.King.complexLocus
+#print axioms Reineke.King.complexLocus
+#check Reineke.King.continuous_projection
+#print axioms Reineke.King.continuous_projection
+#check Reineke.King.effective_stability
+#print axioms Reineke.King.effective_stability
+#check Reineke.King.equal_tests
+#print axioms Reineke.King.equal_tests
+#check Reineke.King.euler_comparison
+#print axioms Reineke.King.euler_comparison
+#check Reineke.King.eval_chart
+#print axioms Reineke.King.eval_chart
+#check Reineke.King.family
+#print axioms Reineke.King.family
+#check Reineke.King.familyPresentation
+#print axioms Reineke.King.familyPresentation
+#check Reineke.King.family_euler
+#print axioms Reineke.King.family_euler
+#check Reineke.King.family_presentations
+#print axioms Reineke.King.family_presentations
+#check Reineke.King.family_space
+#print axioms Reineke.King.family_space
+#check Reineke.King.family_space_of_not
+#print axioms Reineke.King.family_space_of_not
+#check Reineke.King.fibers
+#print axioms Reineke.King.fibers
+#check Reineke.King.finite
+#print axioms Reineke.King.finite
+#check Reineke.King.grade
+#print axioms Reineke.King.grade
+#check Reineke.King.internal
+#print axioms Reineke.King.internal
+#check Reineke.King.moduli
+#print axioms Reineke.King.moduli
+#check Reineke.King.moduliPresentation
+#print axioms Reineke.King.moduliPresentation
+#check Reineke.King.moduli_eq
+#print axioms Reineke.King.moduli_eq
+#check Reineke.King.morphism
+#print axioms Reineke.King.morphism
+#check Reineke.King.over_complex
+#print axioms Reineke.King.over_complex
+#check Reineke.King.presentation
+#print axioms Reineke.King.presentation
+#check Reineke.King.presentations
+#print axioms Reineke.King.presentations
+#check Reineke.King.scheme
+#print axioms Reineke.King.scheme
+#check Reineke.King.stable_prime_iff
+#print axioms Reineke.King.stable_prime_iff
+#check Reineke.King.stable_set_eq
+#print axioms Reineke.King.stable_set_eq
+#check Reineke.King.vanishes
+#print axioms Reineke.King.vanishes
+#check Reineke.compact_quotient
+#print axioms Reineke.compact_quotient
+#check Reineke.presentation_open
+#print axioms Reineke.presentation_open
+#check KroneckerReadableMain.theorem_1_1_analytic
+
+-- Principal bundles, complex points and the four published input comparisons.
+#check KingWalterExperiment.local_representative
+#print axioms KingWalterExperiment.local_representative
+#check KingWalterExperiment.local_slice_equation
+#print axioms KingWalterExperiment.local_slice_equation
+#check KingWalterExperiment.slice_neighborhood
+#print axioms KingWalterExperiment.slice_neighborhood
+#check Reineke.Acyclic.analytic_projection
+#print axioms Reineke.Acyclic.analytic_projection
+#check Reineke.Acyclic.blmmr_iff
+#print axioms Reineke.Acyclic.blmmr_iff
+#check Reineke.Acyclic.comparison
+#print axioms Reineke.Acyclic.comparison
+#check Reineke.Acyclic.comparison_eval
+#print axioms Reineke.Acyclic.comparison_eval
+#check Reineke.Acyclic.euler_comparison
+#print axioms Reineke.Acyclic.euler_comparison
+#check Reineke.Acyclic.localization_iff
+#print axioms Reineke.Acyclic.localization_iff
+#check Reineke.Acyclic.principal
+#print axioms Reineke.Acyclic.principal
+#check Reineke.Acyclic.rw_iff
+#print axioms Reineke.Acyclic.rw_iff
+#check Reineke.Acyclic.scoped_euler
+#print axioms Reineke.Acyclic.scoped_euler
+#check Reineke.Acyclic.scoped_positive_iff
+#print axioms Reineke.Acyclic.scoped_positive_iff
+#check Reineke.Acyclic.supportComparison
+#print axioms Reineke.Acyclic.supportComparison
+#check Reineke.Acyclic.support_principal
+#print axioms Reineke.Acyclic.support_principal
+#check Reineke.Acyclic.term_eq
+#print axioms Reineke.Acyclic.term_eq
+#check Reineke.Acyclic.weist_iff
+#print axioms Reineke.Acyclic.weist_iff
+#check Reineke.Bipartite.analytic_projection
+#print axioms Reineke.Bipartite.analytic_projection
+#check Reineke.Bipartite.character_eq
+#print axioms Reineke.Bipartite.character_eq
+#check Reineke.Bipartite.comparison
+#print axioms Reineke.Bipartite.comparison
+#check Reineke.Bipartite.covariance
+#print axioms Reineke.Bipartite.covariance
+#check Reineke.Bipartite.datum_eq
+#print axioms Reineke.Bipartite.datum_eq
+#check Reineke.Bipartite.det_blocks
+#print axioms Reineke.Bipartite.det_blocks
+#check Reineke.Bipartite.euler_comparison
+#print axioms Reineke.Bipartite.euler_comparison
+#check Reineke.Bipartite.partitionComparison
+#print axioms Reineke.Bipartite.partitionComparison
+#check Reineke.Bipartite.partition_euler
+#print axioms Reineke.Bipartite.partition_euler
+#check Reineke.Bipartite.partition_principal
+#print axioms Reineke.Bipartite.partition_principal
+#check Reineke.Bipartite.partition_separates
+#print axioms Reineke.Bipartite.partition_separates
+#check Reineke.Bipartite.partition_visible
+#print axioms Reineke.Bipartite.partition_visible
+#check Reineke.Bipartite.principal
+#print axioms Reineke.Bipartite.principal
+#check Reineke.Bipartite.reflect_orbit
+#print axioms Reineke.Bipartite.reflect_orbit
+#check Reineke.Bipartite.restrictForm
+#print axioms Reineke.Bipartite.restrictForm
+#check Reineke.Bipartite.semi_pack
+#print axioms Reineke.Bipartite.semi_pack
+#check Reineke.Bipartite.separates
+#print axioms Reineke.Bipartite.separates
+#check Reineke.Bipartite.sink_bound
+#print axioms Reineke.Bipartite.sink_bound
+#check Reineke.Bipartite.source_bound
+#print axioms Reineke.Bipartite.source_bound
+#check Reineke.Bipartite.split_weight
+#print axioms Reineke.Bipartite.split_weight
+#check Reineke.Bipartite.stable_pack
+#print axioms Reineke.Bipartite.stable_pack
+#check Reineke.Bipartite.sum_euler
+#print axioms Reineke.Bipartite.sum_euler
+#check Reineke.Bipartite.visible
+#print axioms Reineke.Bipartite.visible
+#check Reineke.Bundle.canonical_principal
+#print axioms Reineke.Bundle.canonical_principal
+#check Reineke.Bundle.continuous_act
+#print axioms Reineke.Bundle.continuous_act
+#check Reineke.Bundle.continuous_division
+#print axioms Reineke.Bundle.continuous_division
+#check Reineke.Bundle.principal
+#print axioms Reineke.Bundle.principal
+#check Reineke.Coordinates.analytic_projection
+#print axioms Reineke.Coordinates.analytic_projection
+#check Reineke.Coordinates.canonical_finite
+#print axioms Reineke.Coordinates.canonical_finite
+#check Reineke.Coordinates.minimum_semistable
+#print axioms Reineke.Coordinates.minimum_semistable
+#check Reineke.Coordinates.semistable_quotient
+#print axioms Reineke.Coordinates.semistable_quotient
+#check Reineke.Expansion.along_edge
+#print axioms Reineke.Expansion.along_edge
+#check Reineke.Expansion.apply_pack
+#print axioms Reineke.Expansion.apply_pack
+#check Reineke.Expansion.character_eq
+#print axioms Reineke.Expansion.character_eq
+#check Reineke.Expansion.covariance
+#print axioms Reineke.Expansion.covariance
+#check Reineke.Expansion.effective
+#print axioms Reineke.Expansion.effective
+#check Reineke.Expansion.eval_restrict
+#print axioms Reineke.Expansion.eval_restrict
+#check Reineke.Expansion.inside
+#print axioms Reineke.Expansion.inside
+#check Reineke.Expansion.loss
+#print axioms Reineke.Expansion.loss
+#check Reineke.Expansion.lower
+#print axioms Reineke.Expansion.lower
+#check Reineke.Expansion.reflect_orbit
+#print axioms Reineke.Expansion.reflect_orbit
+#check Reineke.Expansion.restrictForm
+#print axioms Reineke.Expansion.restrictForm
+#check Reineke.Expansion.semi
+#print axioms Reineke.Expansion.semi
+#check Reineke.Expansion.separates
+#print axioms Reineke.Expansion.separates
+#check Reineke.Expansion.square
+#print axioms Reineke.Expansion.square
+#check Reineke.Expansion.stable
+#print axioms Reineke.Expansion.stable
+#check Reineke.Expansion.subobject
+#print axioms Reineke.Expansion.subobject
+#check Reineke.Expansion.upper
+#print axioms Reineke.Expansion.upper
+#check Reineke.Expansion.visible
+#print axioms Reineke.Expansion.visible
+#check Reineke.Factors.avoiding_rows
+#print axioms Reineke.Factors.avoiding_rows
+#check Reineke.Factors.generic_good
+#print axioms Reineke.Factors.generic_good
+#check Reineke.Factors.principal
+#print axioms Reineke.Factors.principal
+#check Reineke.Factors.quot_square
+#print axioms Reineke.Factors.quot_square
+#check Reineke.Factors.separation
+#print axioms Reineke.Factors.separation
+#check Reineke.Factors.strict_bound
+#print axioms Reineke.Factors.strict_bound
+#check Reineke.Factors.weak_quot
+#print axioms Reineke.Factors.weak_quot
+#check Reineke.King.effective_iff
+#print axioms Reineke.King.effective_iff
+#check Reineke.King.effective_numerical
+#print axioms Reineke.King.effective_numerical
+#check Reineke.King.git_principal
+#print axioms Reineke.King.git_principal
+#check Reineke.King.kronecker_principal_of_separation
+#print axioms Reineke.King.kronecker_principal_of_separation
+#check Reineke.King.presentation_of_coordinates
+#print axioms Reineke.King.presentation_of_coordinates
+#check Reineke.King.principal_of_separation
+#print axioms Reineke.King.principal_of_separation
+#check Reineke.Kronecker.analytic_projection
+#print axioms Reineke.Kronecker.analytic_projection
+#check Reineke.Kronecker.comparison
+#print axioms Reineke.Kronecker.comparison
+#check Reineke.Kronecker.euler_comparison
+#print axioms Reineke.Kronecker.euler_comparison
+#check Reineke.Kronecker.principal
+#print axioms Reineke.Kronecker.principal
+#check Reineke.ProjPoints.analytic_projection
+#print axioms Reineke.ProjPoints.analytic_projection
+#check Reineke.ProjPoints.chart_test
+#print axioms Reineke.ProjPoints.chart_test
+#check Reineke.ProjPoints.comparison
+#print axioms Reineke.ProjPoints.comparison
+#check Reineke.ProjPoints.comparison_eval
+#print axioms Reineke.ProjPoints.comparison_eval
+#check Reineke.ProjPoints.euler_comparison
+#print axioms Reineke.ProjPoints.euler_comparison
+#check Reineke.ProjPoints.euler_eq
+#print axioms Reineke.ProjPoints.euler_eq
+#check Reineke.ProjPoints.evaluation
+#print axioms Reineke.ProjPoints.evaluation
+#check Reineke.ProjPoints.family_presentations
+#print axioms Reineke.ProjPoints.family_presentations
+#check Reineke.ProjPoints.family_space
+#print axioms Reineke.ProjPoints.family_space
+#check Reineke.ProjPoints.geometry_principal
+#print axioms Reineke.ProjPoints.geometry_principal
+#check Reineke.ProjPoints.homeomorph
+#print axioms Reineke.ProjPoints.homeomorph
+#check Reineke.ProjPoints.localization_iff
+#print axioms Reineke.ProjPoints.localization_iff
+#check Reineke.ProjPoints.model_eq
+#print axioms Reineke.ProjPoints.model_eq
+#check Reineke.ProjPoints.partition_euler
+#print axioms Reineke.ProjPoints.partition_euler
+#check Reineke.ProjPoints.positive_iff
+#print axioms Reineke.ProjPoints.positive_iff
+#check Reineke.ProjPoints.principal
+#print axioms Reineke.ProjPoints.principal
+#check Reineke.ProjPoints.principal_projection
+#print axioms Reineke.ProjPoints.principal_projection
+#check Reineke.ProjPoints.project_eq
+#print axioms Reineke.ProjPoints.project_eq
+#check Reineke.ProjPoints.scoped_euler
+#print axioms Reineke.ProjPoints.scoped_euler
+#check Reineke.ProjPoints.scoped_localization_iff
+#print axioms Reineke.ProjPoints.scoped_localization_iff
+#check Reineke.ProjPoints.scoped_positive_iff
+#print axioms Reineke.ProjPoints.scoped_positive_iff
+#check Reineke.ProjPoints.scoped_space
+#print axioms Reineke.ProjPoints.scoped_space
+#check Reineke.ProjPoints.scoped_term_eq
+#print axioms Reineke.ProjPoints.scoped_term_eq
+#check Reineke.ProjPoints.space_eq
+#print axioms Reineke.ProjPoints.space_eq
+#check Reineke.ProjPoints.stableEquiv
+#print axioms Reineke.ProjPoints.stableEquiv
+#check Reineke.ProjPoints.sum_euler
+#print axioms Reineke.ProjPoints.sum_euler
+#check Reineke.ProjPoints.term_eq
+#print axioms Reineke.ProjPoints.term_eq
+#check Reineke.euler_transfer
+#print axioms Reineke.euler_transfer
+#check KroneckerReadableMain.theorem_1_1_projPoints
+
+-- Consequences of Definition 4.1 and the graph, quiver and flow definitions in §7.
+#check KroneckerPaperPaths.RunEdit.length_of_vertical
+#print axioms KroneckerPaperPaths.RunEdit.length_of_vertical
+#check KroneckerManuscriptQuiverDefinitions.Graph.Walk.simplePath_iff_isPath
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.Walk.simplePath_iff_isPath
+#check KroneckerManuscriptQuiverDefinitions.Quiver.acyclic_of_rank
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.acyclic_of_rank
+#check KroneckerManuscriptQuiverDefinitions.Quiver.acyclic_of_moduli
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.acyclic_of_moduli
+#check KroneckerManuscriptQuiverDefinitions.Quiver.simpleBipartite_iff
+#print axioms KroneckerManuscriptQuiverDefinitions.Quiver.simpleBipartite_iff
+#check KroneckerManuscriptQuiverDefinitions.Representation.SubRep.isZero_iff_dimension
+#print axioms KroneckerManuscriptQuiverDefinitions.Representation.SubRep.isZero_iff_dimension
+#check KroneckerManuscriptQuiverDefinitions.Representation.SubRep.isProper_iff_dimension
+#print axioms KroneckerManuscriptQuiverDefinitions.Representation.SubRep.isProper_iff_dimension
+#check KroneckerManuscriptQuiverDefinitions.MarkedObject.distinct_iff_of_iso
+#print axioms KroneckerManuscriptQuiverDefinitions.MarkedObject.distinct_iff_of_iso
+#check KroneckerManuscriptQuiverDefinitions.Graph.SourceTrivalentTree.flowSumEquations_iff
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.SourceTrivalentTree.flowSumEquations_iff
+#check KroneckerSplitGluingLemmas.ProperGluingData.stable_iff_positiveFlow
+#print axioms KroneckerSplitGluingLemmas.ProperGluingData.stable_iff_positiveFlow
+
+-- Lemma 7.76
+#check Reineke.Relabel.ofIso
+#print axioms Reineke.Relabel.ofIso
+#check Reineke.Relabel.stableOpen
+#print axioms Reineke.Relabel.stableOpen
+#check Reineke.Relabel.stableScheme
+#print axioms Reineke.Relabel.stableScheme
+#check Reineke.Relabel.Change.graded
+#print axioms Reineke.Relabel.Change.graded
+#check Reineke.Relabel.Change.cancel
+#print axioms Reineke.Relabel.Change.cancel
+#check Reineke.Relabel.Change.cancel_symm
+#print axioms Reineke.Relabel.Change.cancel_symm
+#check Reineke.Relabel.Change.irrelevant
+#print axioms Reineke.Relabel.Change.irrelevant
+#check Reineke.Relabel.Change.projIso
+#print axioms Reineke.Relabel.Change.projIso
+#check Reineke.Relabel.Change.stableIso
+#print axioms Reineke.Relabel.Change.stableIso
+#check Reineke.Relabel.Change.stable_over
+#print axioms Reineke.Relabel.Change.stable_over
+#check Reineke.Relabel.Change.evaluation
+#print axioms Reineke.Relabel.Change.evaluation
+#check Reineke.Relabel.Change.presentation_eval
+#print axioms Reineke.Relabel.Change.presentation_eval
+#check Reineke.Relabel.Change.maps_stable_points
+#print axioms Reineke.Relabel.Change.maps_stable_points
+#check KroneckerDeckModuliTransport.deckDatum
+#print axioms KroneckerDeckModuliTransport.deckDatum
+#check KroneckerDeckModuliTransport.deckChange
+#print axioms KroneckerDeckModuliTransport.deckChange
+#check KroneckerDeckModuliTransport.deckIso
+#print axioms KroneckerDeckModuliTransport.deckIso
+#check KroneckerDeckModuliTransport.deckIso_over
+#print axioms KroneckerDeckModuliTransport.deckIso_over
+#check KroneckerDeckModuliTransport.deck_euler_eq
+#print axioms KroneckerDeckModuliTransport.deck_euler_eq
+#check Reineke.Relabel.mem_stableOpen_iff
+#print axioms Reineke.Relabel.mem_stableOpen_iff
+#check KroneckerDeckModuliTransport.deck_mem_stableOpen_iff
+#print axioms KroneckerDeckModuliTransport.deck_mem_stableOpen_iff
+#check Reineke.Relabel.Change.stablePrime_iff
+#print axioms Reineke.Relabel.Change.stablePrime_iff
+#check KroneckerDeckModuliTransport.deck_covDim
+#print axioms KroneckerDeckModuliTransport.deck_covDim
+#check KroneckerDeckModuliTransport.deck_hypotheses
+#print axioms KroneckerDeckModuliTransport.deck_hypotheses
+#check KroneckerDeckModuliTransport.deck_stablePrime_iff
+#print axioms KroneckerDeckModuliTransport.deck_stablePrime_iff
+
+-- Definition 9.10
+#check KroneckerPaperPaths.ExchDecomp
+#print axioms KroneckerPaperPaths.ExchDecomp
+#check KroneckerPaperPaths.mem_ExchDecomp
+#print axioms KroneckerPaperPaths.mem_ExchDecomp
+#check KroneckerPaperPaths.ExchDecomp_empty
+#print axioms KroneckerPaperPaths.ExchDecomp_empty
+#check KroneckerPaperPaths.ExchDecomp.wrapped
+#print axioms KroneckerPaperPaths.ExchDecomp.wrapped
+
+-- Definition 9.13
+#check KroneckerPaperPaths.RunCount
+#print axioms KroneckerPaperPaths.RunCount
+#check KroneckerPaperPaths.RunCount_runPath
+#print axioms KroneckerPaperPaths.RunCount_runPath
+#check KroneckerPaperPaths.RunCount_bitRuns
+#print axioms KroneckerPaperPaths.RunCount_bitRuns
+
+-- Definition 9.18
+#check KroneckerPaperPaths.binaryExchangeOutput_iff_Exc
+#print axioms KroneckerPaperPaths.binaryExchangeOutput_iff_Exc
+#check KroneckerPaperPaths.BinaryExchangeOutput
+#print axioms KroneckerPaperPaths.BinaryExchangeOutput
+#check KroneckerPaperPaths.BinaryExchangeOutput.whole
+#print axioms KroneckerPaperPaths.BinaryExchangeOutput.whole
+#check KroneckerPaperPaths.binary_exchange_regression
+#print axioms KroneckerPaperPaths.binary_exchange_regression
+
+-- Euler positivity, including the local homology construction and the fixed applications.
+#print axioms KingWalterExperiment.AllCochains
+#print axioms KingWalterExperiment.ArrowCoords
+#print axioms KingWalterExperiment.BasisChanges
+#print axioms KingWalterExperiment.Blocks
+#print axioms KingWalterExperiment.BundleSeries
+#print axioms KingWalterExperiment.CochainFamily
+#print axioms KingWalterExperiment.ColumnModel
+#print axioms KingWalterExperiment.ColumnStable
+#print axioms KingWalterExperiment.Columns
+#print axioms KingWalterExperiment.Deleted
+#print axioms KingWalterExperiment.DualMultiplication
+#print axioms KingWalterExperiment.DualProduct
+#print axioms KingWalterExperiment.EarlierFamily
+#print axioms KingWalterExperiment.EvenRanks
+#print axioms KingWalterExperiment.FrameMatrices
+#print axioms KingWalterExperiment.FreeBlock
+#print axioms KingWalterExperiment.FreeEntry
+#print axioms KingWalterExperiment.FullColumns
+#print axioms KingWalterExperiment.GrassmannFamily
+#print axioms KingWalterExperiment.HasEuler
+#print axioms KingWalterExperiment.IncidenceFiber
+#print axioms KingWalterExperiment.IncidenceModel
+#print axioms KingWalterExperiment.IsSplitting
+#print axioms KingWalterExperiment.Levels
+#print axioms KingWalterExperiment.Matched
+#print axioms KingWalterExperiment.Model
+#print axioms KingWalterExperiment.ModelForms
+#print axioms KingWalterExperiment.Moves
+#print axioms KingWalterExperiment.OffDiagonal
+#print axioms KingWalterExperiment.OrbitSpace
+#print axioms KingWalterExperiment.Pairs
+#print axioms KingWalterExperiment.Pivot
+#print axioms KingWalterExperiment.PivotFamily
+#print axioms KingWalterExperiment.ProjectiveModel
+#print axioms KingWalterExperiment.PunctureRanks
+#print axioms KingWalterExperiment.Punctured
+#print axioms KingWalterExperiment.RepSpace
+#print axioms KingWalterExperiment.Representatives
+#print axioms KingWalterExperiment.RepresentsAll
+#print axioms KingWalterExperiment.RepresentsDual
+#print axioms KingWalterExperiment.Selection
+#print axioms KingWalterExperiment.SliceSpace
+#print axioms KingWalterExperiment.SphereRanks
+#print axioms KingWalterExperiment.SquareMatrix
+#print axioms KingWalterExperiment.StableModel
+#print axioms KingWalterExperiment.SupportsFrames
+#print axioms KingWalterExperiment.ThinMatrix
+#print axioms KingWalterExperiment.ThinStable
+#print axioms KingWalterExperiment.TotalDual
+#print axioms KingWalterExperiment.UnitIntertwiners
+#print axioms KingWalterExperiment.VertexSpace
+#print axioms KingWalterExperiment.action_apply
+#print axioms KingWalterExperiment.action_compatible
+#print axioms KingWalterExperiment.action_natural
+#print axioms KingWalterExperiment.actualGeometry
+#print axioms KingWalterExperiment.affineChart
+#print axioms KingWalterExperiment.affineLine
+#print axioms KingWalterExperiment.affineLine_iff
+#print axioms KingWalterExperiment.affineLine_openEmbedding
+#print axioms KingWalterExperiment.affineSlice
+#print axioms KingWalterExperiment.affineSlice_convex
+#print axioms KingWalterExperiment.affineSlice_euler
+#print axioms KingWalterExperiment.affineVector_ne
+#print axioms KingWalterExperiment.alternatingChain
+#print axioms KingWalterExperiment.alternatingChain_cycle
+#print axioms KingWalterExperiment.alternating_zero_projection_fill
+#print axioms KingWalterExperiment.ambientOperator
+#print axioms KingWalterExperiment.ambientOperator_continuous
+#print axioms KingWalterExperiment.ambientOperator_fixed
+#print axioms KingWalterExperiment.ambientOperator_zero_iff
+#print axioms KingWalterExperiment.ambient_column_eval
+#print axioms KingWalterExperiment.appendSpace
+#print axioms KingWalterExperiment.arrowHomBundle
+#print axioms KingWalterExperiment.arrow_chart
+#print axioms KingWalterExperiment.atFiber
+#print axioms KingWalterExperiment.atLevel
+#print axioms KingWalterExperiment.attach_ranks
+#print axioms KingWalterExperiment.avoids
+#print axioms KingWalterExperiment.awayFromDiagonal
+#print axioms KingWalterExperiment.backFace
+#print axioms KingWalterExperiment.ballCentre
+#print axioms KingWalterExperiment.ballCentre_homotopy
+#print axioms KingWalterExperiment.bandProjection
+#print axioms KingWalterExperiment.baseOver
+#print axioms KingWalterExperiment.basisAction
+#print axioms KingWalterExperiment.belowDegree
+#print axioms KingWalterExperiment.betti_zero_pos
+#print axioms KingWalterExperiment.blockChange
+#print axioms KingWalterExperiment.blockChange_comp
+#print axioms KingWalterExperiment.blockChange_continuous
+#print axioms KingWalterExperiment.blockChange_identity
+#print axioms KingWalterExperiment.blockEquiv
+#print axioms KingWalterExperiment.blocks_dimension
+#print axioms KingWalterExperiment.boundary_range
+#print axioms KingWalterExperiment.bundleArrow
+#print axioms KingWalterExperiment.bundleUnitLink
+#print axioms KingWalterExperiment.bundle_incidence
+#print axioms KingWalterExperiment.bundle_incidence_of_frames
+#print axioms KingWalterExperiment.bundle_point_index
+#print axioms KingWalterExperiment.bundle_point_relative_unit
+#print axioms KingWalterExperiment.canonicalEuler
+#print axioms KingWalterExperiment.canonical_compact
+#print axioms KingWalterExperiment.canonical_finite
+#print axioms KingWalterExperiment.canonical_mixed_model
+#print axioms KingWalterExperiment.canonical_neighborhood
+#print axioms KingWalterExperiment.centred_chart
+#print axioms KingWalterExperiment.chainElement
+#print axioms KingWalterExperiment.chainElement_zero
+#print axioms KingWalterExperiment.chainQ
+#print axioms KingWalterExperiment.chainsQ
+#print axioms KingWalterExperiment.chains_first
+#print axioms KingWalterExperiment.chains_second
+#print axioms KingWalterExperiment.changeSuspension
+#print axioms KingWalterExperiment.change_level
+#print axioms KingWalterExperiment.chart
+#print axioms KingWalterExperiment.chartCoords
+#print axioms KingWalterExperiment.chartCoords_formula
+#print axioms KingWalterExperiment.chartUnion
+#print axioms KingWalterExperiment.chartUnion_euler
+#print axioms KingWalterExperiment.chartUnion_open
+#print axioms KingWalterExperiment.chart_cut
+#print axioms KingWalterExperiment.chart_link_relative_surjective
+#print axioms KingWalterExperiment.chart_open
+#print axioms KingWalterExperiment.chart_punctured_ranks
+#print axioms KingWalterExperiment.chart_unit_link
+#print axioms KingWalterExperiment.chosenPivots
+#print axioms KingWalterExperiment.chosenPivots_mem
+#print axioms KingWalterExperiment.class_zero_of_cochain_zero
+#print axioms KingWalterExperiment.classifyingPoint
+#print axioms KingWalterExperiment.classifyingPoint_continuous
+#print axioms KingWalterExperiment.classifyingPoint_eq
+#print axioms KingWalterExperiment.closed_represents
+#print axioms KingWalterExperiment.cobQ
+#print axioms KingWalterExperiment.cochainMask
+#print axioms KingWalterExperiment.cochainPull
+#print axioms KingWalterExperiment.cochain_closed
+#print axioms KingWalterExperiment.cochain_degree_ext
+#print axioms KingWalterExperiment.cochain_exists
+#print axioms KingWalterExperiment.cocycle_descends
+#print axioms KingWalterExperiment.coface_commutes
+#print axioms KingWalterExperiment.coherent_prisms
+#print axioms KingWalterExperiment.columnEquiv
+#print axioms KingWalterExperiment.columnFrame
+#print axioms KingWalterExperiment.columnFrame_apply
+#print axioms KingWalterExperiment.columnFrame_patch
+#print axioms KingWalterExperiment.columnLine
+#print axioms KingWalterExperiment.columnLine_bad_finite
+#print axioms KingWalterExperiment.columnMatrices
+#print axioms KingWalterExperiment.columnMatrices_read
+#print axioms KingWalterExperiment.columnMinorPolynomial
+#print axioms KingWalterExperiment.columnMinorPolynomial_eval
+#print axioms KingWalterExperiment.columnProject
+#print axioms KingWalterExperiment.columnProject_fibers
+#print axioms KingWalterExperiment.columnProject_open
+#print axioms KingWalterExperiment.columnProject_quotient
+#print axioms KingWalterExperiment.column_apply
+#print axioms KingWalterExperiment.column_linking
+#print axioms KingWalterExperiment.column_rotation
+#print axioms KingWalterExperiment.column_rotation_homology
+#print axioms KingWalterExperiment.column_stability
+#print axioms KingWalterExperiment.commonChart
+#print axioms KingWalterExperiment.commonChart_cover
+#print axioms KingWalterExperiment.commonChart_open
+#print axioms KingWalterExperiment.commutation_add_pair
+#print axioms KingWalterExperiment.commutation_scale_pair
+#print axioms KingWalterExperiment.compact_rotations
+#print axioms KingWalterExperiment.compact_zero_graph
+#print axioms KingWalterExperiment.compareBlocks
+#print axioms KingWalterExperiment.compareBlocks_bijective
+#print axioms KingWalterExperiment.compareBlocks_continuous
+#print axioms KingWalterExperiment.compareBlocks_transition
+#print axioms KingWalterExperiment.compare_boundaries
+#print axioms KingWalterExperiment.comparisonGauge
+#print axioms KingWalterExperiment.comparisonGauge_apply
+#print axioms KingWalterExperiment.comparisonGauge_change
+#print axioms KingWalterExperiment.comparisonGauge_continuous
+#print axioms KingWalterExperiment.comparisonPairs
+#print axioms KingWalterExperiment.comparisonPairs_compact
+#print axioms KingWalterExperiment.comparison_pushout
+#print axioms KingWalterExperiment.complexCoefficient
+#print axioms KingWalterExperiment.complex_frame_path
+#print axioms KingWalterExperiment.complex_identity
+#print axioms KingWalterExperiment.complex_natural
+#print axioms KingWalterExperiment.compress_ball
+#print axioms KingWalterExperiment.continuous_chartCoords
+#print axioms KingWalterExperiment.continuous_normalization
+#print axioms KingWalterExperiment.continuous_projectiveFrame
+#print axioms KingWalterExperiment.continuous_recover
+#print axioms KingWalterExperiment.continuous_rotate
+#print axioms KingWalterExperiment.continuous_transport_exists
+#print axioms KingWalterExperiment.contractDual
+#print axioms KingWalterExperiment.contractGauge
+#print axioms KingWalterExperiment.contract_diagonal
+#print axioms KingWalterExperiment.contract_external
+#print axioms KingWalterExperiment.contract_first
+#print axioms KingWalterExperiment.contract_left_even
+#print axioms KingWalterExperiment.contractible_betti
+#print axioms KingWalterExperiment.contractible_euler
+#print axioms KingWalterExperiment.contractible_homology_subsingleton
+#print axioms KingWalterExperiment.contractible_image_zero
+#print axioms KingWalterExperiment.contraction_bound
+#print axioms KingWalterExperiment.contraction_formula
+#print axioms KingWalterExperiment.convex_euler
+#print axioms KingWalterExperiment.coordinateEquiv
+#print axioms KingWalterExperiment.coordinateSpace
+#print axioms KingWalterExperiment.coordinate_rank
+#print axioms KingWalterExperiment.coreAssemble
+#print axioms KingWalterExperiment.coreBack
+#print axioms KingWalterExperiment.coreBack_change
+#print axioms KingWalterExperiment.coreBack_continuousAt
+#print axioms KingWalterExperiment.coreBack_into
+#print axioms KingWalterExperiment.coreComplement_local_product
+#print axioms KingWalterExperiment.coreCoordinates
+#print axioms KingWalterExperiment.coreCover
+#print axioms KingWalterExperiment.coreCover_exists
+#print axioms KingWalterExperiment.coreDecompose
+#print axioms KingWalterExperiment.coreDecompose_assemble
+#print axioms KingWalterExperiment.coreFrame
+#print axioms KingWalterExperiment.coreFrame_continuous
+#print axioms KingWalterExperiment.coreInto
+#print axioms KingWalterExperiment.coreInto_change
+#print axioms KingWalterExperiment.coreMass
+#print axioms KingWalterExperiment.coreMass_ne
+#print axioms KingWalterExperiment.coreProjection
+#print axioms KingWalterExperiment.coreProjection_chart
+#print axioms KingWalterExperiment.coreProjection_continuous
+#print axioms KingWalterExperiment.coreProjection_idempotent
+#print axioms KingWalterExperiment.coreStabilization
+#print axioms KingWalterExperiment.coreSum
+#print axioms KingWalterExperiment.coreZero
+#print axioms KingWalterExperiment.coreZero_continuous
+#print axioms KingWalterExperiment.correctModel
+#print axioms KingWalterExperiment.correct_apply
+#print axioms KingWalterExperiment.correct_below
+#print axioms KingWalterExperiment.correct_compatible
+#print axioms KingWalterExperiment.correction
+#print axioms KingWalterExperiment.costs
+#print axioms KingWalterExperiment.coverRelativePair
+#print axioms KingWalterExperiment.coverToSmallPair
+#print axioms KingWalterExperiment.cover_chain_comparison
+#print axioms KingWalterExperiment.crossing
+#print axioms KingWalterExperiment.crossing_mono
+#print axioms KingWalterExperiment.crossing_open
+#print axioms KingWalterExperiment.cupAction
+#print axioms KingWalterExperiment.cupPower
+#print axioms KingWalterExperiment.cupPower_nilpotent
+#print axioms KingWalterExperiment.cupPower_support
+#print axioms KingWalterExperiment.cupValue
+#print axioms KingWalterExperiment.cup_add_left
+#print axioms KingWalterExperiment.cup_add_right
+#print axioms KingWalterExperiment.cup_exists
+#print axioms KingWalterExperiment.cup_homogeneous
+#print axioms KingWalterExperiment.cup_represents
+#print axioms KingWalterExperiment.cup_smul_left
+#print axioms KingWalterExperiment.cup_smul_right
+#print axioms KingWalterExperiment.cup_support
+#print axioms KingWalterExperiment.cut_back
+#print axioms KingWalterExperiment.cut_euler
+#print axioms KingWalterExperiment.cut_front
+#print axioms KingWalterExperiment.cuts
+#print axioms KingWalterExperiment.cuts_open
+#print axioms KingWalterExperiment.cycle_closed
+#print axioms KingWalterExperiment.cycle_exists
+#print axioms KingWalterExperiment.d_below
+#print axioms KingWalterExperiment.degree
+#print axioms KingWalterExperiment.degree_one
+#print axioms KingWalterExperiment.degree_zero_ne
+#print axioms KingWalterExperiment.descend_slice
+#print axioms KingWalterExperiment.descend_slice_with_range
+#print axioms KingWalterExperiment.det_unit_ne
+#print axioms KingWalterExperiment.determined_by_columns
+#print axioms KingWalterExperiment.diagonalMap
+#print axioms KingWalterExperiment.diagonalUnit
+#print axioms KingWalterExperiment.diagonal_cokernel
+#print axioms KingWalterExperiment.diagonal_complex
+#print axioms KingWalterExperiment.diagonal_convex_ranks
+#print axioms KingWalterExperiment.diagonal_kernel
+#print axioms KingWalterExperiment.diagonal_lifts
+#print axioms KingWalterExperiment.diagonal_multiplication
+#print axioms KingWalterExperiment.diagonal_pullbacks
+#print axioms KingWalterExperiment.diagonal_support_of_whitney
+#print axioms KingWalterExperiment.difference_chart
+#print axioms KingWalterExperiment.difference_equiv
+#print axioms KingWalterExperiment.difference_zero_ne
+#print axioms KingWalterExperiment.differential
+#print axioms KingWalterExperiment.differentialQ
+#print axioms KingWalterExperiment.differentialQ_twice
+#print axioms KingWalterExperiment.differential_chart
+#print axioms KingWalterExperiment.differential_cokernel
+#print axioms KingWalterExperiment.differential_injective_off
+#print axioms KingWalterExperiment.differential_kernel
+#print axioms KingWalterExperiment.differential_rank_off
+#print axioms KingWalterExperiment.dropHeight
+#print axioms KingWalterExperiment.dualPatch
+#print axioms KingWalterExperiment.dualPatch_bad_finite
+#print axioms KingWalterExperiment.dualPatch_chart
+#print axioms KingWalterExperiment.dualPatch_inter_joined
+#print axioms KingWalterExperiment.dualPatch_mk
+#print axioms KingWalterExperiment.dualPatch_through
+#print axioms KingWalterExperiment.dualSupported
+#print axioms KingWalterExperiment.dual_unit_surjective
+#print axioms KingWalterExperiment.dual_zero_above_support
+#print axioms KingWalterExperiment.dual_zero_of_chain_cover
+#print axioms KingWalterExperiment.earlier
+#print axioms KingWalterExperiment.earlierBlock
+#print axioms KingWalterExperiment.earlierBlock_ne
+#print axioms KingWalterExperiment.earlierBlock_surjective
+#print axioms KingWalterExperiment.earlierEntry
+#print axioms KingWalterExperiment.earlier_iff
+#print axioms KingWalterExperiment.earlier_of_pivot
+#print axioms KingWalterExperiment.early_back
+#print axioms KingWalterExperiment.early_front
+#print axioms KingWalterExperiment.element_comp
+#print axioms KingWalterExperiment.embedTotal
+#print axioms KingWalterExperiment.empty_euler
+#print axioms KingWalterExperiment.endpoint_kernel_fill
+#print axioms KingWalterExperiment.entryCoordinate
+#print axioms KingWalterExperiment.entry_continuous
+#print axioms KingWalterExperiment.entry_linear
+#print axioms KingWalterExperiment.eq_unit_of_vertices
+#print axioms KingWalterExperiment.equal_indivisible
+#print axioms KingWalterExperiment.equatorMap
+#print axioms KingWalterExperiment.equator_retract
+#print axioms KingWalterExperiment.eulerPart
+#print axioms KingWalterExperiment.euler_bound
+#print axioms KingWalterExperiment.euler_eq
+#print axioms KingWalterExperiment.euler_ge_one_of_odd_vanishing
+#print axioms KingWalterExperiment.euler_of_rank_relations
+#print axioms KingWalterExperiment.euler_one_b
+#print axioms KingWalterExperiment.euler_one_one
+#print axioms KingWalterExperiment.euler_telescope
+#print axioms KingWalterExperiment.euler_two_open
+#print axioms KingWalterExperiment.evaluate_identity
+#print axioms KingWalterExperiment.evenDual
+#print axioms KingWalterExperiment.evenDual_iff
+#print axioms KingWalterExperiment.evenRanks_homeo
+#print axioms KingWalterExperiment.evenRanks_union
+#print axioms KingWalterExperiment.exact_rank
+#print axioms KingWalterExperiment.exceptionalParameters
+#print axioms KingWalterExperiment.exceptional_finite
+#print axioms KingWalterExperiment.extendFirst
+#print axioms KingWalterExperiment.extendFirst_continuous
+#print axioms KingWalterExperiment.extendModels
+#print axioms KingWalterExperiment.extendModels_natural
+#print axioms KingWalterExperiment.extendPrism
+#print axioms KingWalterExperiment.extend_coefficients
+#print axioms KingWalterExperiment.extend_pole_class
+#print axioms KingWalterExperiment.extended_target_bundle
+#print axioms KingWalterExperiment.extended_target_frames
+#print axioms KingWalterExperiment.extendsFiber
+#print axioms KingWalterExperiment.extendsFiber_chart
+#print axioms KingWalterExperiment.extendsFiber_finite
+#print axioms KingWalterExperiment.extendsFiber_union
+#print axioms KingWalterExperiment.externalDual
+#print axioms KingWalterExperiment.faceMorphism
+#print axioms KingWalterExperiment.faceProduct
+#print axioms KingWalterExperiment.faceProduct_avoids
+#print axioms KingWalterExperiment.faceSum
+#print axioms KingWalterExperiment.faceSum_boundary
+#print axioms KingWalterExperiment.faceSum_projection
+#print axioms KingWalterExperiment.faceSum_twice
+#print axioms KingWalterExperiment.faceTerm
+#print axioms KingWalterExperiment.faceValue
+#print axioms KingWalterExperiment.face_add_left
+#print axioms KingWalterExperiment.face_add_right
+#print axioms KingWalterExperiment.face_leibniz
+#print axioms KingWalterExperiment.face_pull
+#print axioms KingWalterExperiment.face_row
+#print axioms KingWalterExperiment.face_smul_left
+#print axioms KingWalterExperiment.face_smul_right
+#print axioms KingWalterExperiment.face_sub_left
+#print axioms KingWalterExperiment.face_sub_right
+#print axioms KingWalterExperiment.face_unit_right
+#print axioms KingWalterExperiment.face_zero_left
+#print axioms KingWalterExperiment.face_zero_right
+#print axioms KingWalterExperiment.factor_connecting
+#print axioms KingWalterExperiment.factor_dual
+#print axioms KingWalterExperiment.familyChart
+#print axioms KingWalterExperiment.familyChart_cover
+#print axioms KingWalterExperiment.familyChart_open
+#print axioms KingWalterExperiment.familyCount
+#print axioms KingWalterExperiment.familyCut
+#print axioms KingWalterExperiment.familyCut_iff
+#print axioms KingWalterExperiment.familyCut_surjective
+#print axioms KingWalterExperiment.familyHomeo
+#print axioms KingWalterExperiment.familyOverlap_ranks
+#print axioms KingWalterExperiment.familyUnion
+#print axioms KingWalterExperiment.familyUnion_open
+#print axioms KingWalterExperiment.familyUnion_ranks
+#print axioms KingWalterExperiment.familyWeight
+#print axioms KingWalterExperiment.fiberDetection
+#print axioms KingWalterExperiment.fiberDetection_homeo
+#print axioms KingWalterExperiment.fiberProjection
+#print axioms KingWalterExperiment.fiberRepresentative
+#print axioms KingWalterExperiment.fiberRepresentative_projects
+#print axioms KingWalterExperiment.fiberValue
+#print axioms KingWalterExperiment.fiber_kernel
+#print axioms KingWalterExperiment.fiber_zero
+#print axioms KingWalterExperiment.fillBlock
+#print axioms KingWalterExperiment.fillBlock_mem
+#print axioms KingWalterExperiment.fillSlice
+#print axioms KingWalterExperiment.fillSlice_mem
+#print axioms KingWalterExperiment.fill_in_kernel
+#print axioms KingWalterExperiment.filtration_nonneg
+#print axioms KingWalterExperiment.finite_frames
+#print axioms KingWalterExperiment.firstClassifier
+#print axioms KingWalterExperiment.firstMap
+#print axioms KingWalterExperiment.firstPrism
+#print axioms KingWalterExperiment.first_negative_canonical
+#print axioms KingWalterExperiment.first_negative_euler
+#print axioms KingWalterExperiment.first_pair
+#print axioms KingWalterExperiment.fixedCycleLift
+#print axioms KingWalterExperiment.fixedCycleLift_cycle
+#print axioms KingWalterExperiment.fixedCycleLift_projection
+#print axioms KingWalterExperiment.fixedCycleProductChosen
+#print axioms KingWalterExperiment.fixedCycleProductChosen_boundary
+#print axioms KingWalterExperiment.fixedCycleProductChosen_boundary_image
+#print axioms KingWalterExperiment.fixedCycleProductChosen_natural
+#print axioms KingWalterExperiment.fixedCycleProductChosen_positive_cycle
+#print axioms KingWalterExperiment.fixedCycleProductChosen_zero
+#print axioms KingWalterExperiment.fixedCycleProductChosen_zero_cycle
+#print axioms KingWalterExperiment.fixedFrame
+#print axioms KingWalterExperiment.fixedFrame_change
+#print axioms KingWalterExperiment.fixed_cycle_product
+#print axioms KingWalterExperiment.fixed_cycle_product_zero_cycles
+#print axioms KingWalterExperiment.fixed_frame_neighborhood
+#print axioms KingWalterExperiment.forgetLink
+#print axioms KingWalterExperiment.forgetLink_quotient
+#print axioms KingWalterExperiment.forgetParameter
+#print axioms KingWalterExperiment.frameBlock
+#print axioms KingWalterExperiment.frameBlock_change
+#print axioms KingWalterExperiment.frameBlock_continuous
+#print axioms KingWalterExperiment.frameBlock_full
+#print axioms KingWalterExperiment.frameColumns
+#print axioms KingWalterExperiment.frameColumns_full
+#print axioms KingWalterExperiment.frameCover
+#print axioms KingWalterExperiment.frameCover_continuous
+#print axioms KingWalterExperiment.frameCover_exists
+#print axioms KingWalterExperiment.frameCover_transition
+#print axioms KingWalterExperiment.frameGraph
+#print axioms KingWalterExperiment.frameGraph_height
+#print axioms KingWalterExperiment.frameGraph_nonzero
+#print axioms KingWalterExperiment.frameNorthParam
+#print axioms KingWalterExperiment.frameNorthParamPair
+#print axioms KingWalterExperiment.frameNorthParam_factor
+#print axioms KingWalterExperiment.frameNorthParam_homotopy
+#print axioms KingWalterExperiment.frameNorthParam_maps
+#print axioms KingWalterExperiment.frameNorth_relative_unit
+#print axioms KingWalterExperiment.frameSuspension
+#print axioms KingWalterExperiment.frameValue
+#print axioms KingWalterExperiment.frame_continuity_iff
+#print axioms KingWalterExperiment.frame_inverse_continuous
+#print axioms KingWalterExperiment.frame_vector_ne
+#print axioms KingWalterExperiment.freeBlockHomeo
+#print axioms KingWalterExperiment.freeCoordinates
+#print axioms KingWalterExperiment.freePairs
+#print axioms KingWalterExperiment.frontFace
+#print axioms KingWalterExperiment.fullColumns_joined
+#print axioms KingWalterExperiment.full_has_pivot
+#print axioms KingWalterExperiment.gauge_factor
+#print axioms KingWalterExperiment.generatorQ
+#print axioms KingWalterExperiment.generator_faceProduct
+#print axioms KingWalterExperiment.global_incidence
+#print axioms KingWalterExperiment.glue_degree
+#print axioms KingWalterExperiment.glue_dual
+#print axioms KingWalterExperiment.gram_spectrum
+#print axioms KingWalterExperiment.graphColumns
+#print axioms KingWalterExperiment.graphFrame
+#print axioms KingWalterExperiment.graphFrame_continuous
+#print axioms KingWalterExperiment.graphFrame_iff
+#print axioms KingWalterExperiment.graphLocalAt
+#print axioms KingWalterExperiment.graphPath_first
+#print axioms KingWalterExperiment.graphSectionPair
+#print axioms KingWalterExperiment.graphSectionPair_slice
+#print axioms KingWalterExperiment.graphSliceMap
+#print axioms KingWalterExperiment.graphSliceMap_preimage
+#print axioms KingWalterExperiment.graphSliceMap_support
+#print axioms KingWalterExperiment.graphSlicePair
+#print axioms KingWalterExperiment.graphVertical
+#print axioms KingWalterExperiment.graphVertical_first
+#print axioms KingWalterExperiment.graphVertical_graph
+#print axioms KingWalterExperiment.graphVertical_naturality
+#print axioms KingWalterExperiment.graph_local_comparison
+#print axioms KingWalterExperiment.graph_local_transport
+#print axioms KingWalterExperiment.graph_local_transport_all
+#print axioms KingWalterExperiment.graph_slice_relative_homotopy
+#print axioms KingWalterExperiment.graph_variation
+#print axioms KingWalterExperiment.grassmann_euler
+#print axioms KingWalterExperiment.grassmann_odd_vanishing
+#print axioms KingWalterExperiment.grassmann_pathConnected
+#print axioms KingWalterExperiment.grassmann_ranks
+#print axioms KingWalterExperiment.hasFiberComparison
+#print axioms KingWalterExperiment.hasPivot
+#print axioms KingWalterExperiment.hasPivot_open
+#print axioms KingWalterExperiment.height_agree
+#print axioms KingWalterExperiment.height_homotopy
+#print axioms KingWalterExperiment.homBundle
+#print axioms KingWalterExperiment.homologyMapQ
+#print axioms KingWalterExperiment.homology_bijective_of_triangle
+#print axioms KingWalterExperiment.incidenceAssoc
+#print axioms KingWalterExperiment.incidenceChartedSpace
+#print axioms KingWalterExperiment.incidenceClassifier
+#print axioms KingWalterExperiment.incidenceEvaluation
+#print axioms KingWalterExperiment.incidenceGraphPoint
+#print axioms KingWalterExperiment.incidenceLine
+#print axioms KingWalterExperiment.incidenceLine_smul
+#print axioms KingWalterExperiment.incidenceMatrix
+#print axioms KingWalterExperiment.incidenceModel_real_rank
+#print axioms KingWalterExperiment.incidenceNormal
+#print axioms KingWalterExperiment.incidenceNormal_apply
+#print axioms KingWalterExperiment.incidenceNormal_det
+#print axioms KingWalterExperiment.incidenceNormal_involutive
+#print axioms KingWalterExperiment.incidenceNormal_regular
+#print axioms KingWalterExperiment.incidenceSecond
+#print axioms KingWalterExperiment.incidenceSection
+#print axioms KingWalterExperiment.incidenceSection_spec
+#print axioms KingWalterExperiment.incidenceSpace
+#print axioms KingWalterExperiment.incidence_assoc_classifier
+#print axioms KingWalterExperiment.incidence_assoc_first
+#print axioms KingWalterExperiment.incidence_class
+#print axioms KingWalterExperiment.incidence_classifier_second
+#print axioms KingWalterExperiment.incidence_cup
+#print axioms KingWalterExperiment.incidence_graph_cycle
+#print axioms KingWalterExperiment.incidence_normal_chart
+#print axioms KingWalterExperiment.incidence_odd_vanishing
+#print axioms KingWalterExperiment.incidence_pull_surjective
+#print axioms KingWalterExperiment.incidence_real_rank
+#print axioms KingWalterExperiment.incidence_relative_graph
+#print axioms KingWalterExperiment.incidence_section_chart
+#print axioms KingWalterExperiment.incidence_singleton
+#print axioms KingWalterExperiment.incidence_slice_assoc
+#print axioms KingWalterExperiment.incidence_slice_constant
+#print axioms KingWalterExperiment.incidence_slice_homotopic
+#print axioms KingWalterExperiment.incidence_slices
+#print axioms KingWalterExperiment.incidence_unit_link
+#print axioms KingWalterExperiment.incidence_zero_diagonal
+#print axioms KingWalterExperiment.incidence_zero_graph
+#print axioms KingWalterExperiment.incidence_zero_iff
+#print axioms KingWalterExperiment.includeNeighborhood
+#print axioms KingWalterExperiment.inclusionQ
+#print axioms KingWalterExperiment.incoming_iff
+#print axioms KingWalterExperiment.inducedQ
+#print axioms KingWalterExperiment.inducedQ_comp
+#print axioms KingWalterExperiment.inducedQ_homotopic
+#print axioms KingWalterExperiment.inducedQ_id
+#print axioms KingWalterExperiment.initialFamily
+#print axioms KingWalterExperiment.initialPivots
+#print axioms KingWalterExperiment.initial_erase
+#print axioms KingWalterExperiment.insertPoint
+#print axioms KingWalterExperiment.integrateCycle
+#print axioms KingWalterExperiment.integrate_cup_base
+#print axioms KingWalterExperiment.integrate_unit
+#print axioms KingWalterExperiment.integrate_vertex
+#print axioms KingWalterExperiment.intervalFace
+#print axioms KingWalterExperiment.inverse_coordinates
+#print axioms KingWalterExperiment.isoKernelVector
+#print axioms KingWalterExperiment.isoKernelVector_ne_zero
+#print axioms KingWalterExperiment.isolatedNorthPair
+#print axioms KingWalterExperiment.joint_linear_continuity
+#print axioms KingWalterExperiment.kernelPatch
+#print axioms KingWalterExperiment.kernelTransport
+#print axioms KingWalterExperiment.kernelTransport_apply
+#print axioms KingWalterExperiment.kernelTransport_center
+#print axioms KingWalterExperiment.kernelTransport_continuous
+#print axioms KingWalterExperiment.kernelTransport_intertwines
+#print axioms KingWalterExperiment.kernel_frames
+#print axioms KingWalterExperiment.kernel_local_product
+#print axioms KingWalterExperiment.kernel_scalar
+#print axioms KingWalterExperiment.king_walter_positive
+#print axioms KingWalterExperiment.late_back
+#print axioms KingWalterExperiment.late_front
+#print axioms KingWalterExperiment.leftEvenSpan
+#print axioms KingWalterExperiment.lift_variation
+#print axioms KingWalterExperiment.lifted_diagonal_cup
+#print axioms KingWalterExperiment.lighter_component
+#print axioms KingWalterExperiment.lighter_update
+#print axioms KingWalterExperiment.lineRestriction
+#print axioms KingWalterExperiment.lineRestriction_continuous
+#print axioms KingWalterExperiment.lineRestriction_fixed
+#print axioms KingWalterExperiment.lineRestriction_in_frame
+#print axioms KingWalterExperiment.lineRestriction_zero_iff
+#print axioms KingWalterExperiment.lineTwist
+#print axioms KingWalterExperiment.lineTwist_apply
+#print axioms KingWalterExperiment.lineTwist_family
+#print axioms KingWalterExperiment.lineTwist_fixed_iff
+#print axioms KingWalterExperiment.linearZeroPairIso
+#print axioms KingWalterExperiment.linear_affine_patch
+#print axioms KingWalterExperiment.linear_splitting
+#print axioms KingWalterExperiment.linkDomain
+#print axioms KingWalterExperiment.link_dual_rank
+#print axioms KingWalterExperiment.link_is_gauge
+#print axioms KingWalterExperiment.link_unit_pairing
+#print axioms KingWalterExperiment.links
+#print axioms KingWalterExperiment.links_closed
+#print axioms KingWalterExperiment.localBand
+#print axioms KingWalterExperiment.localFrame
+#print axioms KingWalterExperiment.localFrame_change
+#print axioms KingWalterExperiment.localFrame_continuous
+#print axioms KingWalterExperiment.localRelativeEquiv
+#print axioms KingWalterExperiment.localRep
+#print axioms KingWalterExperiment.localRep_spec
+#print axioms KingWalterExperiment.localSide
+#print axioms KingWalterExperiment.local_block_formula
+#print axioms KingWalterExperiment.local_excision_subtype
+#print axioms KingWalterExperiment.local_identity_map
+#print axioms KingWalterExperiment.local_linking_generator
+#print axioms KingWalterExperiment.local_move_of_chart
+#print axioms KingWalterExperiment.local_unit_unique
+#print axioms KingWalterExperiment.local_variation
+#print axioms KingWalterExperiment.logWeight
+#print axioms KingWalterExperiment.logWeight_contract
+#print axioms KingWalterExperiment.logWeight_mul
+#print axioms KingWalterExperiment.maps_to_contractible
+#print axioms KingWalterExperiment.mask_represents
+#print axioms KingWalterExperiment.matchOn
+#print axioms KingWalterExperiment.matchOn_continuous
+#print axioms KingWalterExperiment.matching
+#print axioms KingWalterExperiment.matching_lt
+#print axioms KingWalterExperiment.matrixComplex
+#print axioms KingWalterExperiment.matrix_kernel_rank
+#print axioms KingWalterExperiment.meets_minimumSet
+#print axioms KingWalterExperiment.mem_chart
+#print axioms KingWalterExperiment.mem_pivotChart
+#print axioms KingWalterExperiment.middleBand
+#print axioms KingWalterExperiment.middle_homology
+#print axioms KingWalterExperiment.middle_square
+#print axioms KingWalterExperiment.minimumSet
+#print axioms KingWalterExperiment.minimumSet_compact
+#print axioms KingWalterExperiment.minimum_weight_nonpos
+#print axioms KingWalterExperiment.minor_coordinates
+#print axioms KingWalterExperiment.mixedBundle
+#print axioms KingWalterExperiment.mixedDomain
+#print axioms KingWalterExperiment.mixedFiberMap
+#print axioms KingWalterExperiment.mixedFiberMap_bijective
+#print axioms KingWalterExperiment.mixedMap
+#print axioms KingWalterExperiment.mixedSecond
+#print axioms KingWalterExperiment.mixedSpace
+#print axioms KingWalterExperiment.mixedTotalMap
+#print axioms KingWalterExperiment.mixedTotalMap_chart
+#print axioms KingWalterExperiment.mixedTotalMap_continuous
+#print axioms KingWalterExperiment.mixed_model
+#print axioms KingWalterExperiment.mixed_second_pull
+#print axioms KingWalterExperiment.mixed_source_complement
+#print axioms KingWalterExperiment.modelAction
+#print axioms KingWalterExperiment.modelAction_value
+#print axioms KingWalterExperiment.modelCompatible
+#print axioms KingWalterExperiment.modelDimension
+#print axioms KingWalterExperiment.modelId
+#print axioms KingWalterExperiment.model_chart
+#print axioms KingWalterExperiment.model_closed
+#print axioms KingWalterExperiment.model_eval
+#print axioms KingWalterExperiment.model_factor
+#print axioms KingWalterExperiment.model_step
+#print axioms KingWalterExperiment.model_vanishing
+#print axioms KingWalterExperiment.moduli_compact
+#print axioms KingWalterExperiment.moves_chart
+#print axioms KingWalterExperiment.moves_compact
+#print axioms KingWalterExperiment.moves_empty
+#print axioms KingWalterExperiment.moves_finite
+#print axioms KingWalterExperiment.moves_union
+#print axioms KingWalterExperiment.movingGraph
+#print axioms KingWalterExperiment.moving_affine_openEmbedding
+#print axioms KingWalterExperiment.moving_column_patch
+#print axioms KingWalterExperiment.mvBoundary
+#print axioms KingWalterExperiment.mv_difference
+#print axioms KingWalterExperiment.mv_naturality
+#print axioms KingWalterExperiment.naturalProduct
+#print axioms KingWalterExperiment.naturalSeries
+#print axioms KingWalterExperiment.nonzeroVectors
+#print axioms KingWalterExperiment.normalComplement
+#print axioms KingWalterExperiment.normalDifference
+#print axioms KingWalterExperiment.normalDifference_surjective
+#print axioms KingWalterExperiment.normalDifference_zero_iff
+#print axioms KingWalterExperiment.normal_chart
+#print axioms KingWalterExperiment.normal_equiv
+#print axioms KingWalterExperiment.normal_fiber_ranks
+#print axioms KingWalterExperiment.normalizeGauge
+#print axioms KingWalterExperiment.normalize_fiber
+#print axioms KingWalterExperiment.normalized_action
+#print axioms KingWalterExperiment.normalized_character
+#print axioms KingWalterExperiment.normalized_cochain
+#print axioms KingWalterExperiment.normalized_exists
+#print axioms KingWalterExperiment.normalized_unique
+#print axioms KingWalterExperiment.northFiber
+#print axioms KingWalterExperiment.northFiberPair
+#print axioms KingWalterExperiment.northFiberPair_iso
+#print axioms KingWalterExperiment.northFiber_localIso
+#print axioms KingWalterExperiment.northFiber_support
+#print axioms KingWalterExperiment.northPositive
+#print axioms KingWalterExperiment.northPositive_localIso
+#print axioms KingWalterExperiment.northPositive_support
+#print axioms KingWalterExperiment.northRay
+#print axioms KingWalterExperiment.northRay_closed
+#print axioms KingWalterExperiment.northRay_compl
+#print axioms KingWalterExperiment.nullFrame
+#print axioms KingWalterExperiment.nullFrame_neighborhood
+#print axioms KingWalterExperiment.odd_of_characteristic_series
+#print axioms KingWalterExperiment.odd_vanishing_of_diagonal
+#print axioms KingWalterExperiment.odd_vanishing_of_extension
+#print axioms KingWalterExperiment.ofSlice
+#print axioms KingWalterExperiment.ofSlice_mem
+#print axioms KingWalterExperiment.offBlock
+#print axioms KingWalterExperiment.offBlock_zero
+#print axioms KingWalterExperiment.offDiagonalHomeo
+#print axioms KingWalterExperiment.offGraph
+#print axioms KingWalterExperiment.omitPoint
+#print axioms KingWalterExperiment.omitPoint_open
+#print axioms KingWalterExperiment.onFirst
+#print axioms KingWalterExperiment.onSecond
+#print axioms KingWalterExperiment.oneSpace_rank
+#print axioms KingWalterExperiment.orbit_of_intertwiner
+#print axioms KingWalterExperiment.orthogonal_det
+#print axioms KingWalterExperiment.outgoing_iff
+#print axioms KingWalterExperiment.outsideDiagonal
+#print axioms KingWalterExperiment.overNatural
+#print axioms KingWalterExperiment.overSide
+#print axioms KingWalterExperiment.overlap
+#print axioms KingWalterExperiment.overlapLeft
+#print axioms KingWalterExperiment.overlapRight
+#print axioms KingWalterExperiment.overlapSubspace
+#print axioms KingWalterExperiment.overlap_boundary_zero
+#print axioms KingWalterExperiment.overlap_euler
+#print axioms KingWalterExperiment.pairDomain
+#print axioms KingWalterExperiment.pairMap
+#print axioms KingWalterExperiment.pairedComplex
+#print axioms KingWalterExperiment.parallel_from_graph
+#print axioms KingWalterExperiment.parallel_of_diagonal_functional
+#print axioms KingWalterExperiment.parallel_on_graph
+#print axioms KingWalterExperiment.partial_chart
+#print axioms KingWalterExperiment.path_betti_zero
+#print axioms KingWalterExperiment.pivot
+#print axioms KingWalterExperiment.pivotChart
+#print axioms KingWalterExperiment.pivotChart_open
+#print axioms KingWalterExperiment.pivotCount
+#print axioms KingWalterExperiment.pivotEquiv
+#print axioms KingWalterExperiment.pivotHomeo
+#print axioms KingWalterExperiment.pivotMinor
+#print axioms KingWalterExperiment.pivotMinor_change
+#print axioms KingWalterExperiment.pivotMinor_continuous
+#print axioms KingWalterExperiment.pivotNormalize
+#print axioms KingWalterExperiment.pivotNormalize_eq
+#print axioms KingWalterExperiment.pivotOverlap_euler
+#print axioms KingWalterExperiment.pivotOverlap_ranks
+#print axioms KingWalterExperiment.pivotSlice
+#print axioms KingWalterExperiment.pivotSlice_convex
+#print axioms KingWalterExperiment.pivotSlice_euler
+#print axioms KingWalterExperiment.pivotSlice_iff
+#print axioms KingWalterExperiment.pivotUnion
+#print axioms KingWalterExperiment.pivotUnion_euler
+#print axioms KingWalterExperiment.pivotUnion_open
+#print axioms KingWalterExperiment.pivotUnion_ranks
+#print axioms KingWalterExperiment.pivotWeight
+#print axioms KingWalterExperiment.pivotWeight_eq
+#print axioms KingWalterExperiment.pivot_from_list
+#print axioms KingWalterExperiment.pivot_full
+#print axioms KingWalterExperiment.pivot_image
+#print axioms KingWalterExperiment.pivot_injective
+#print axioms KingWalterExperiment.pivot_invariant
+#print axioms KingWalterExperiment.pivot_mem
+#print axioms KingWalterExperiment.pivot_of_basis
+#print axioms KingWalterExperiment.pivot_of_earlier
+#print axioms KingWalterExperiment.pivot_range
+#print axioms KingWalterExperiment.pivot_span_iff
+#print axioms KingWalterExperiment.pointBoundary
+#print axioms KingWalterExperiment.pointIndex
+#print axioms KingWalterExperiment.pointIndex_relative
+#print axioms KingWalterExperiment.pointIndex_unit_of_parallel
+#print axioms KingWalterExperiment.point_cover
+#print axioms KingWalterExperiment.point_evaluation
+#print axioms KingWalterExperiment.point_index_obstruction
+#print axioms KingWalterExperiment.polarSide
+#print axioms KingWalterExperiment.polarSide_contractible
+#print axioms KingWalterExperiment.polarSide_cover
+#print axioms KingWalterExperiment.polarSide_open
+#print axioms KingWalterExperiment.poleAt
+#print axioms KingWalterExperiment.poleAtOver
+#print axioms KingWalterExperiment.poleAtPair
+#print axioms KingWalterExperiment.poleAt_maps_south
+#print axioms KingWalterExperiment.poleCoordinate
+#print axioms KingWalterExperiment.poleDifference
+#print axioms KingWalterExperiment.poleDifference_base
+#print axioms KingWalterExperiment.poleDifference_support
+#print axioms KingWalterExperiment.poleDifference_zero
+#print axioms KingWalterExperiment.poleFiber_relative_eval
+#print axioms KingWalterExperiment.poleFrame
+#print axioms KingWalterExperiment.poleFromProduct
+#print axioms KingWalterExperiment.poleMap
+#print axioms KingWalterExperiment.poleOver
+#print axioms KingWalterExperiment.poleOver_open
+#print axioms KingWalterExperiment.poleProjection
+#print axioms KingWalterExperiment.poleSouthComplement
+#print axioms KingWalterExperiment.poleSpace
+#print axioms KingWalterExperiment.poleToProduct
+#print axioms KingWalterExperiment.pole_chart_unique
+#print axioms KingWalterExperiment.pole_homotopy
+#print axioms KingWalterExperiment.pole_product_retract
+#print axioms KingWalterExperiment.pole_product_south
+#print axioms KingWalterExperiment.pole_pull
+#print axioms KingWalterExperiment.pole_relative_normalization
+#print axioms KingWalterExperiment.pole_south_complement_homotopy
+#print axioms KingWalterExperiment.pole_south_complement_zero
+#print axioms KingWalterExperiment.positiveNorthSupport
+#print axioms KingWalterExperiment.positivePole
+#print axioms KingWalterExperiment.positivePole_open
+#print axioms KingWalterExperiment.positiveProjection
+#print axioms KingWalterExperiment.positiveProjection_support
+#print axioms KingWalterExperiment.positive_cut
+#print axioms KingWalterExperiment.positive_north_homotopy
+#print axioms KingWalterExperiment.positive_of_odd_vanishing
+#print axioms KingWalterExperiment.positive_of_operations
+#print axioms KingWalterExperiment.positive_of_single_point_cycle
+#print axioms KingWalterExperiment.positive_one_b
+#print axioms KingWalterExperiment.positive_one_one
+#print axioms KingWalterExperiment.positive_through_first_range
+#print axioms KingWalterExperiment.positive_to_point
+#print axioms KingWalterExperiment.positive_vertex
+#print axioms KingWalterExperiment.presentation_compact
+#print axioms KingWalterExperiment.previous
+#print axioms KingWalterExperiment.prismChains
+#print axioms KingWalterExperiment.prismFunctor
+#print axioms KingWalterExperiment.prismMap
+#print axioms KingWalterExperiment.prismProduct
+#print axioms KingWalterExperiment.prismProduct_zero_cycle
+#print axioms KingWalterExperiment.prismProjection
+#print axioms KingWalterExperiment.prismRow
+#print axioms KingWalterExperiment.prismSequence
+#print axioms KingWalterExperiment.prismStage
+#print axioms KingWalterExperiment.prismVertex
+#print axioms KingWalterExperiment.prism_boundary
+#print axioms KingWalterExperiment.prism_face
+#print axioms KingWalterExperiment.prism_generator
+#print axioms KingWalterExperiment.prism_natural
+#print axioms KingWalterExperiment.productAction
+#print axioms KingWalterExperiment.productHomology
+#print axioms KingWalterExperiment.productHomology_natural
+#print axioms KingWalterExperiment.productHomology_representative
+#print axioms KingWalterExperiment.productPath_ext
+#print axioms KingWalterExperiment.productSecond
+#print axioms KingWalterExperiment.productShort
+#print axioms KingWalterExperiment.productShort_middle
+#print axioms KingWalterExperiment.product_closed
+#print axioms KingWalterExperiment.product_grassmann_odd
+#print axioms KingWalterExperiment.product_grassmann_ranks
+#print axioms KingWalterExperiment.product_independent
+#print axioms KingWalterExperiment.product_kernel_fill
+#print axioms KingWalterExperiment.product_on_vertex
+#print axioms KingWalterExperiment.projected_core
+#print axioms KingWalterExperiment.projected_patch
+#print axioms KingWalterExperiment.projectionCore
+#print axioms KingWalterExperiment.projectionCore_embed
+#print axioms KingWalterExperiment.projectionFamily
+#print axioms KingWalterExperiment.projection_bundle
+#print axioms KingWalterExperiment.projection_scale
+#print axioms KingWalterExperiment.projection_scale_det
+#print axioms KingWalterExperiment.projection_scale_inverse
+#print axioms KingWalterExperiment.projections_homotopic
+#print axioms KingWalterExperiment.projectiveFrame
+#print axioms KingWalterExperiment.projectiveFrameHomeo
+#print axioms KingWalterExperiment.projectiveFrame_inverse
+#print axioms KingWalterExperiment.projectiveFrame_mk
+#print axioms KingWalterExperiment.projectiveSplit
+#print axioms KingWalterExperiment.projectiveSplit_bijective
+#print axioms KingWalterExperiment.projective_compact
+#print axioms KingWalterExperiment.projective_incidence_unique
+#print axioms KingWalterExperiment.projective_local_model
+#print axioms KingWalterExperiment.projective_partial_chart
+#print axioms KingWalterExperiment.projective_separated
+#print axioms KingWalterExperiment.projective_simplyConnected
+#print axioms KingWalterExperiment.projective_split_at
+#print axioms KingWalterExperiment.projector
+#print axioms KingWalterExperiment.projector_idem
+#print axioms KingWalterExperiment.projector_invariant
+#print axioms KingWalterExperiment.pullC
+#print axioms KingWalterExperiment.pullC_comp
+#print axioms KingWalterExperiment.pullC_d
+#print axioms KingWalterExperiment.pullC_face
+#print axioms KingWalterExperiment.pullC_identity
+#print axioms KingWalterExperiment.pullC_unit
+#print axioms KingWalterExperiment.pullDual
+#print axioms KingWalterExperiment.pullDual_comp
+#print axioms KingWalterExperiment.pullDual_even
+#print axioms KingWalterExperiment.pullDual_id
+#print axioms KingWalterExperiment.pull_homotopic
+#print axioms KingWalterExperiment.pull_represents
+#print axioms KingWalterExperiment.punctureRanks_homeo
+#print axioms KingWalterExperiment.puncture_detection
+#print axioms KingWalterExperiment.punctured_convex_ranks
+#print axioms KingWalterExperiment.quadratic_local_inverse
+#print axioms KingWalterExperiment.quotient_local_model
+#print axioms KingWalterExperiment.quotient_local_ranks
+#print axioms KingWalterExperiment.quotient_slice_restriction
+#print axioms KingWalterExperiment.rankScale
+#print axioms KingWalterExperiment.rank_one_killed
+#print axioms KingWalterExperiment.ratChains
+#print axioms KingWalterExperiment.ratio_log_lt
+#print axioms KingWalterExperiment.rayCoefficient
+#print axioms KingWalterExperiment.rayCoefficient_self
+#print axioms KingWalterExperiment.rayMap
+#print axioms KingWalterExperiment.rayMap_smul
+#print axioms KingWalterExperiment.rayMetric
+#print axioms KingWalterExperiment.rayProjection
+#print axioms KingWalterExperiment.rayProjection_apply
+#print axioms KingWalterExperiment.rayProjection_family
+#print axioms KingWalterExperiment.rayProjection_mk
+#print axioms KingWalterExperiment.rayProjection_rep
+#print axioms KingWalterExperiment.ray_homotopy
+#print axioms KingWalterExperiment.ray_in_open
+#print axioms KingWalterExperiment.readColumns
+#print axioms KingWalterExperiment.readyPrism
+#print axioms KingWalterExperiment.realCoordinate
+#print axioms KingWalterExperiment.realCoordinate_continuous
+#print axioms KingWalterExperiment.realCoordinate_linear
+#print axioms KingWalterExperiment.realCuts
+#print axioms KingWalterExperiment.realCuts_detection
+#print axioms KingWalterExperiment.realCuts_induction
+#print axioms KingWalterExperiment.realCuts_ranks
+#print axioms KingWalterExperiment.realized_frame
+#print axioms KingWalterExperiment.realized_split
+#print axioms KingWalterExperiment.realizesCore
+#print axioms KingWalterExperiment.realizesFaces
+#print axioms KingWalterExperiment.recoverTotal
+#print axioms KingWalterExperiment.recoverTotal_continuous
+#print axioms KingWalterExperiment.recover_unit_link
+#print axioms KingWalterExperiment.recovered_frame_bijective
+#print axioms KingWalterExperiment.recovered_zero
+#print axioms KingWalterExperiment.reduceSouth
+#print axioms KingWalterExperiment.reduceSouth_spec
+#print axioms KingWalterExperiment.refined
+#print axioms KingWalterExperiment.refined_cover
+#print axioms KingWalterExperiment.refined_domains
+#print axioms KingWalterExperiment.refined_open
+#print axioms KingWalterExperiment.regularPairs
+#print axioms KingWalterExperiment.relativeCoverProjection
+#print axioms KingWalterExperiment.relativeCoverProjection_full
+#print axioms KingWalterExperiment.relativeCoverProjection_left
+#print axioms KingWalterExperiment.relativeCoverProjection_right
+#print axioms KingWalterExperiment.relativeMVMap
+#print axioms KingWalterExperiment.relativePair
+#print axioms KingWalterExperiment.relativeShortMap
+#print axioms KingWalterExperiment.relative_boundary_comparison
+#print axioms KingWalterExperiment.relative_chain_map_natural
+#print axioms KingWalterExperiment.relative_connecting_bijective
+#print axioms KingWalterExperiment.relative_connecting_natural
+#print axioms KingWalterExperiment.relative_cover_boundary
+#print axioms KingWalterExperiment.relative_cover_small_iso
+#print axioms KingWalterExperiment.relative_disjoint_euler
+#print axioms KingWalterExperiment.relative_excision
+#print axioms KingWalterExperiment.relative_functional_lift
+#print axioms KingWalterExperiment.relative_graph_unit
+#print axioms KingWalterExperiment.relative_local_evaluation
+#print axioms KingWalterExperiment.relative_pair_map_surjective
+#print axioms KingWalterExperiment.relative_point_rank_one
+#print axioms KingWalterExperiment.relative_pushout_iso
+#print axioms KingWalterExperiment.relative_representative
+#print axioms KingWalterExperiment.relative_small_full_quasiIso
+#print axioms KingWalterExperiment.relative_union_euler
+#print axioms KingWalterExperiment.repCoords
+#print axioms KingWalterExperiment.repCoords_continuous
+#print axioms KingWalterExperiment.representative_frames
+#print axioms KingWalterExperiment.represents_add
+#print axioms KingWalterExperiment.represents_closed
+#print axioms KingWalterExperiment.represents_iff_cob
+#print axioms KingWalterExperiment.represents_smul
+#print axioms KingWalterExperiment.represents_unique
+#print axioms KingWalterExperiment.represents_zero_degree
+#print axioms KingWalterExperiment.restrictIntersection
+#print axioms KingWalterExperiment.restrictQ
+#print axioms KingWalterExperiment.rigid_euler_one
+#print axioms KingWalterExperiment.rotate
+#print axioms KingWalterExperiment.rotation_other_inverse
+#print axioms KingWalterExperiment.rotations
+#print axioms KingWalterExperiment.same_class_iff
+#print axioms KingWalterExperiment.scalarFibers
+#print axioms KingWalterExperiment.scalarQuotient_euler
+#print axioms KingWalterExperiment.scalar_action
+#print axioms KingWalterExperiment.scalar_val
+#print axioms KingWalterExperiment.scale_gauge
+#print axioms KingWalterExperiment.scaledVector
+#print axioms KingWalterExperiment.scaledVector_continuous
+#print axioms KingWalterExperiment.secondMap
+#print axioms KingWalterExperiment.sectionChart
+#print axioms KingWalterExperiment.sectionChart_zero
+#print axioms KingWalterExperiment.sectionDomain
+#print axioms KingWalterExperiment.sectionDomain_spec
+#print axioms KingWalterExperiment.sectionHeight
+#print axioms KingWalterExperiment.sectionNorth
+#print axioms KingWalterExperiment.sectionNorthPair
+#print axioms KingWalterExperiment.sectionPoint
+#print axioms KingWalterExperiment.sectionPoint_eq
+#print axioms KingWalterExperiment.sectionPoint_ne
+#print axioms KingWalterExperiment.section_ball
+#print axioms KingWalterExperiment.section_in_slice
+#print axioms KingWalterExperiment.section_link_maps
+#print axioms KingWalterExperiment.selectedWeight
+#print axioms KingWalterExperiment.shifted_short_map
+#print axioms KingWalterExperiment.shrinkFactor
+#print axioms KingWalterExperiment.shrinkFactor_continuous
+#print axioms KingWalterExperiment.shrinkFactor_mem
+#print axioms KingWalterExperiment.shrinkFactor_pos
+#print axioms KingWalterExperiment.shrinkPole
+#print axioms KingWalterExperiment.shrink_values
+#print axioms KingWalterExperiment.sideGraph
+#print axioms KingWalterExperiment.sideProjection
+#print axioms KingWalterExperiment.side_contractible
+#print axioms KingWalterExperiment.side_contraction
+#print axioms KingWalterExperiment.signQ
+#print axioms KingWalterExperiment.sign_closed
+#print axioms KingWalterExperiment.sign_twice
+#print axioms KingWalterExperiment.simplexArrow
+#print axioms KingWalterExperiment.simplexFactor
+#print axioms KingWalterExperiment.simplexFactor_contractible
+#print axioms KingWalterExperiment.simplexValue
+#print axioms KingWalterExperiment.simplexValue_zero
+#print axioms KingWalterExperiment.simplexVertex
+#print axioms KingWalterExperiment.simplex_alternating_fill
+#print axioms KingWalterExperiment.simplex_cobQ
+#print axioms KingWalterExperiment.simplex_double
+#print axioms KingWalterExperiment.simplex_edge_fill
+#print axioms KingWalterExperiment.simplex_extQ
+#print axioms KingWalterExperiment.simplex_faceProduct
+#print axioms KingWalterExperiment.simplex_pull
+#print axioms KingWalterExperiment.simplex_signQ
+#print axioms KingWalterExperiment.simplicesQ
+#print axioms KingWalterExperiment.simplyConnected_of_based_cover
+#print axioms KingWalterExperiment.singleZeroSection
+#print axioms KingWalterExperiment.singularCup
+#print axioms KingWalterExperiment.singularCup_even
+#print axioms KingWalterExperiment.singularCup_faces
+#print axioms KingWalterExperiment.singularCup_natural
+#print axioms KingWalterExperiment.singularUnit
+#print axioms KingWalterExperiment.singularUnit_mul
+#print axioms KingWalterExperiment.singularUnit_positive_degree
+#print axioms KingWalterExperiment.singular_bases
+#print axioms KingWalterExperiment.singular_change
+#print axioms KingWalterExperiment.singular_cochain_exists
+#print axioms KingWalterExperiment.singular_inclusion_mono
+#print axioms KingWalterExperiment.skip_val
+#print axioms KingWalterExperiment.slantCochain
+#print axioms KingWalterExperiment.slantCycle
+#print axioms KingWalterExperiment.slantL
+#print axioms KingWalterExperiment.slantL_d
+#print axioms KingWalterExperiment.slantL_natural
+#print axioms KingWalterExperiment.slant_degree
+#print axioms KingWalterExperiment.slant_natural
+#print axioms KingWalterExperiment.slant_represents
+#print axioms KingWalterExperiment.sliceDual
+#print axioms KingWalterExperiment.sliceDual_bijective
+#print axioms KingWalterExperiment.sliceFull
+#print axioms KingWalterExperiment.sliceInclusion
+#print axioms KingWalterExperiment.sliceMap
+#print axioms KingWalterExperiment.sliceMap_injective
+#print axioms KingWalterExperiment.sliceMap_surjective
+#print axioms KingWalterExperiment.slice_chart
+#print axioms KingWalterExperiment.slice_dimension
+#print axioms KingWalterExperiment.slice_dimension_eq
+#print axioms KingWalterExperiment.slice_restriction
+#print axioms KingWalterExperiment.slice_separation
+#print axioms KingWalterExperiment.smallRelativePair
+#print axioms KingWalterExperiment.smallToFullPair
+#print axioms KingWalterExperiment.small_support_zero
+#print axioms KingWalterExperiment.smaller_chart
+#print axioms KingWalterExperiment.southOver
+#print axioms KingWalterExperiment.southPoint
+#print axioms KingWalterExperiment.span_except
+#print axioms KingWalterExperiment.span_replace
+#print axioms KingWalterExperiment.sphereRanks_homeo
+#print axioms KingWalterExperiment.splitCoordinates
+#print axioms KingWalterExperiment.split_affine_patch
+#print axioms KingWalterExperiment.split_fixed
+#print axioms KingWalterExperiment.split_zero
+#print axioms KingWalterExperiment.squareSpace
+#print axioms KingWalterExperiment.stabilizedEvaluation
+#print axioms KingWalterExperiment.stabilizedEvaluation_smul
+#print axioms KingWalterExperiment.stabilized_target_rank
+#print axioms KingWalterExperiment.stableAt
+#print axioms KingWalterExperiment.stableCoords_open
+#print axioms KingWalterExperiment.stable_pair_kernel_line
+#print axioms KingWalterExperiment.stable_pair_kernel_zero
+#print axioms KingWalterExperiment.stable_rotate
+#print axioms KingWalterExperiment.straightener
+#print axioms KingWalterExperiment.straightener_continuous
+#print axioms KingWalterExperiment.straightener_units
+#print axioms KingWalterExperiment.strict_small_kernel
+#print axioms KingWalterExperiment.sublevel
+#print axioms KingWalterExperiment.sublevel_sum_nonneg
+#print axioms KingWalterExperiment.sumProjection
+#print axioms KingWalterExperiment.sumProjection_family
+#print axioms KingWalterExperiment.sumSource
+#print axioms KingWalterExperiment.sumSource_bijective
+#print axioms KingWalterExperiment.sumTarget
+#print axioms KingWalterExperiment.sumTarget_bijective
+#print axioms KingWalterExperiment.sum_cut
+#print axioms KingWalterExperiment.supportedSimplices
+#print axioms KingWalterExperiment.supported_cochain
+#print axioms KingWalterExperiment.suspendedFiber
+#print axioms KingWalterExperiment.suspended_class
+#print axioms KingWalterExperiment.suspended_detection
+#print axioms KingWalterExperiment.suspended_generator
+#print axioms KingWalterExperiment.suspensionBoundary
+#print axioms KingWalterExperiment.suspensionPuncture
+#print axioms KingWalterExperiment.suspension_detection
+#print axioms KingWalterExperiment.suspension_frame_homology
+#print axioms KingWalterExperiment.suspension_frame_homotopy
+#print axioms KingWalterExperiment.suspension_ranks
+#print axioms KingWalterExperiment.suspension_rational_ranks
+#print axioms KingWalterExperiment.tangent
+#print axioms KingWalterExperiment.tangent_splitting
+#print axioms KingWalterExperiment.targetColumn
+#print axioms KingWalterExperiment.targetColumn_continuous
+#print axioms KingWalterExperiment.targetColumn_fixed
+#print axioms KingWalterExperiment.target_frame
+#print axioms KingWalterExperiment.tautological_family
+#print axioms KingWalterExperiment.term_cut
+#print axioms KingWalterExperiment.thinEquiv
+#print axioms KingWalterExperiment.thinMatrix
+#print axioms KingWalterExperiment.thinMatrix_tuple
+#print axioms KingWalterExperiment.thinProject
+#print axioms KingWalterExperiment.thinProject_fibers
+#print axioms KingWalterExperiment.thinProject_quotient
+#print axioms KingWalterExperiment.thinTuple
+#print axioms KingWalterExperiment.thin_apply
+#print axioms KingWalterExperiment.thin_stable_iff
+#print axioms KingWalterExperiment.toBase
+#print axioms KingWalterExperiment.toPoint
+#print axioms KingWalterExperiment.totalArrow
+#print axioms KingWalterExperiment.totalArrow_continuous
+#print axioms KingWalterExperiment.totalBack
+#print axioms KingWalterExperiment.totalBack_continuous
+#print axioms KingWalterExperiment.totalBack_into
+#print axioms KingWalterExperiment.totalDifferential
+#print axioms KingWalterExperiment.totalDifferential_continuous
+#print axioms KingWalterExperiment.totalInto
+#print axioms KingWalterExperiment.totalInto_continuous
+#print axioms KingWalterExperiment.transfer_euler
+#print axioms KingWalterExperiment.transgress_suspension
+#print axioms KingWalterExperiment.transition
+#print axioms KingWalterExperiment.transition_comp
+#print axioms KingWalterExperiment.transition_continuous
+#print axioms KingWalterExperiment.transition_eq
+#print axioms KingWalterExperiment.transition_identity
+#print axioms KingWalterExperiment.transition_intertwines
+#print axioms KingWalterExperiment.transportGauge
+#print axioms KingWalterExperiment.transportGauge_comp
+#print axioms KingWalterExperiment.transportGauge_continuous
+#print axioms KingWalterExperiment.transportGauge_spec
+#print axioms KingWalterExperiment.transverse
+#print axioms KingWalterExperiment.twistedFrame
+#print axioms KingWalterExperiment.twistedFrame_apply
+#print axioms KingWalterExperiment.twistedFrame_continuous
+#print axioms KingWalterExperiment.twistedFrame_eval
+#print axioms KingWalterExperiment.twistedFrame_fixed
+#print axioms KingWalterExperiment.two_contractible_ranks
+#print axioms KingWalterExperiment.two_support_zero
+#print axioms KingWalterExperiment.uniformImage
+#print axioms KingWalterExperiment.uniform_all_cuts
+#print axioms KingWalterExperiment.uniform_cut
+#print axioms KingWalterExperiment.uniform_fixed
+#print axioms KingWalterExperiment.uniform_null
+#print axioms KingWalterExperiment.union_detection
+#print axioms KingWalterExperiment.union_euler
+#print axioms KingWalterExperiment.union_sphere_ranks
+#print axioms KingWalterExperiment.unitCochain
+#print axioms KingWalterExperiment.unitLink
+#print axioms KingWalterExperiment.unit_closed
+#print axioms KingWalterExperiment.unit_face
+#print axioms KingWalterExperiment.unit_operator_bijective
+#print axioms KingWalterExperiment.unit_vertex
+#print axioms KingWalterExperiment.unit_vertex_ne
+#print axioms KingWalterExperiment.universalChange
+#print axioms KingWalterExperiment.universalChange_apply
+#print axioms KingWalterExperiment.universalChange_comp
+#print axioms KingWalterExperiment.universalChange_continuous
+#print axioms KingWalterExperiment.universalChange_eq
+#print axioms KingWalterExperiment.universalChange_self
+#print axioms KingWalterExperiment.universalFrame
+#print axioms KingWalterExperiment.universalFrame_continuous
+#print axioms KingWalterExperiment.universalFrame_project
+#print axioms KingWalterExperiment.unzipOverlap
+#print axioms KingWalterExperiment.vanishing_product
+#print axioms KingWalterExperiment.variation_chains
+#print axioms KingWalterExperiment.variation_pushout
+#print axioms KingWalterExperiment.vary
+#print axioms KingWalterExperiment.vertexBase
+#print axioms KingWalterExperiment.vertexBase_even
+#print axioms KingWalterExperiment.vertexBase_pathConnected
+#print axioms KingWalterExperiment.vertexBundle
+#print axioms KingWalterExperiment.vertexChange
+#print axioms KingWalterExperiment.vertexChange_continuous
+#print axioms KingWalterExperiment.vertexChart
+#print axioms KingWalterExperiment.vertexEval
+#print axioms KingWalterExperiment.vertexEval_add
+#print axioms KingWalterExperiment.vertexEval_ext
+#print axioms KingWalterExperiment.vertexEval_mul
+#print axioms KingWalterExperiment.vertexEval_natural
+#print axioms KingWalterExperiment.vertexEval_represents
+#print axioms KingWalterExperiment.vertexEval_smul
+#print axioms KingWalterExperiment.vertexEval_unit
+#print axioms KingWalterExperiment.vertexHomBundle
+#print axioms KingWalterExperiment.vertexIdentity
+#print axioms KingWalterExperiment.vertexMap
+#print axioms KingWalterExperiment.vertexMap_continuous
+#print axioms KingWalterExperiment.vertexPivots
+#print axioms KingWalterExperiment.vertexProduct
+#print axioms KingWalterExperiment.vertexProduct_compact
+#print axioms KingWalterExperiment.vertexProduct_separated
+#print axioms KingWalterExperiment.vertexTransition
+#print axioms KingWalterExperiment.vertexTransition_comp
+#print axioms KingWalterExperiment.vertexTransition_continuous
+#print axioms KingWalterExperiment.vertexTransition_self
+#print axioms KingWalterExperiment.virtualCoefficient
+#print axioms KingWalterExperiment.virtualCoefficient_pull
+#print axioms KingWalterExperiment.virtualCoefficient_spec
+#print axioms KingWalterExperiment.virtualCoefficient_unique
+#print axioms KingWalterExperiment.virtual_restriction_zero
+#print axioms KingWalterExperiment.weighted_change_continuousAt
+#print axioms KingWalterExperiment.whitneyForInjections
+#print axioms KingWalterExperiment.zeroMapPair
+#print axioms KingWalterExperiment.zipOverlap
+#print axioms KroneckerArbitraryCoverLocalization.fixed_cover_euler_ge_one
+#print axioms KroneckerPublishedInputBoundary.king_walter_positive
+#print axioms KroneckerReadableMain.positive_euler
+#print axioms KroneckerReadableMain.semantic_properties
+#print axioms KroneckerScopedWeistApplication.cover_positive_of_bound
+#print axioms TauCeti.existsUnique_singularHomology_localHomologyRestriction_eq_of_invariant
+#print axioms TauCeti.localHomologySingletonLinearEquiv
+#print axioms TauCeti.singularHomologyToLocalHomology_eq_singularHomologyπ
+
+-- Proposition 2.35. Frame counts and the counting series use no geometric input.
+#check (KroneckerFiniteEnumerationSourceSplit.blmmr_theorem_4_10 :
+  Nonempty KroneckerFiniteEnumerationSourceSplit.BLMMRTheorem410)
+#print axioms BLMMR410.Frame.fiberEquiv
+#print axioms BLMMR410.Frame.frame_independence
+#print axioms BLMMR410.count
+#print axioms BLMMR410.witness
+#print axioms BLMMR410.blmmr_theorem_4_10
+#print axioms BLMMR410.Canonical.admissible
+#print axioms BLMMR410.Canonical.lambda_unique
+#print axioms BLMMR410.Canonical.wall_unique
+#print axioms BLMMR410.Canonical.geometric_iff
+#print axioms BLMMR410.Canonical.count_eq
+#print axioms BLMMR410.Canonical.explicitWitness
+#print axioms BLMMR410.Canonical.geometric_input_iff
+#print axioms KroneckerFiniteEnumerationSourceSplit.blmmr_theorem_4_10
+#print axioms KroneckerFiniteEnumerationSourceSplit.blmmr
+
+-- Weist, Theorem 6.6, with finite enumeration as an explicit hypothesis.
+#print axioms WeistAdjacent.adjacent_frame
+#print axioms WeistAdjacent.stack_count
+#print axioms WeistAdjacent.fuss_coeff
+#print axioms WeistAdjacent.boundary_identity
+#print axioms WeistAdjacent.kernel_of_root
+#print axioms WeistAdjacent.forest_of_kernel
+#print axioms WeistAdjacent.pointed_of_forest
+#print axioms WeistAdjacent.pointed_series
+#print axioms WeistAdjacent.pointed
+#print axioms WeistAdjacent.adjacent_of_pointed
+#print axioms WeistAdjacent.formula_of_pointed
+#print axioms WeistAdjacent.formula
+
+-- Reineke–Weist, Theorem 12.1, including the general and canonical applications.
+#print axioms KroneckerFiniteEnumerationSourceSplit.reineke_weist_theorem_12_1
+#print axioms TorusLocalization.CompactProjection.continuous_piece
+#print axioms TorusLocalization.Covariant.cyclic_grading
+#print axioms TorusLocalization.Cyclic.compact_congruence
+#print axioms TorusLocalization.Cyclic.congruence
+#print axioms TorusLocalization.Cyclic.free_multiple
+#print axioms TorusLocalization.Cyclic.patch_cover
+#print axioms TorusLocalization.Cyclic.separated
+#print axioms TorusLocalization.Grading.lift_stable_iff
+#print axioms TorusLocalization.Grading.stableIndex
+#print axioms TorusLocalization.Grading.translation
+#print axioms TorusLocalization.HasEuler.sigma
+#print axioms TorusLocalization.HasEuler.two
+#print axioms TorusLocalization.Placement.iso_iff
+#print axioms TorusLocalization.Placement.stable_iff
+#print axioms TorusLocalization.ProjectorEquations.canonical
+#print axioms TorusLocalization.canonical_rw
+#print axioms TorusLocalization.common_core
+#print axioms TorusLocalization.compact_equivalence
+#print axioms TorusLocalization.continuous_rotate
+#print axioms TorusLocalization.continuous_toFixed
+#print axioms TorusLocalization.cyclic_model
+#print axioms TorusLocalization.euler_congruence
+#print axioms TorusLocalization.euler_fixed
+#print axioms TorusLocalization.euler_fixed_iff_complements
+#print axioms TorusLocalization.euler_fixed_iff_trace
+#print axioms TorusLocalization.fixedEquiv
+#print axioms TorusLocalization.fixedHomeomorph
+#print axioms TorusLocalization.fixed_eq_circle
+#print axioms TorusLocalization.fixed_eq_primitive
+#print axioms TorusLocalization.fixed_grading
+#print axioms TorusLocalization.fixed_hasEuler
+#print axioms TorusLocalization.fixed_iff_graded
+#print axioms TorusLocalization.fixed_iff_unique_normal
+#print axioms TorusLocalization.gap_product
+#print axioms TorusLocalization.graded_rw
+#print axioms TorusLocalization.open_has_euler
+#print axioms TorusLocalization.rotation_trace
+#print axioms TorusLocalization.rw_fixed_loci
+#print axioms TorusLocalization.rw_of_torus_euler
+#print axioms TorusLocalization.rw_of_two_actions
+#print axioms TorusLocalization.rw_of_weighted_localization
+#print axioms TorusLocalization.rw_outside_roots
+#print axioms TorusLocalization.rw_positive_tits
+#print axioms TorusLocalization.rw_positive_totals
+#print axioms TorusLocalization.rw_sink_one
+#print axioms TorusLocalization.rw_source_one
+#print axioms TorusLocalization.rw_theorem_12_1
+#print axioms TorusLocalization.small_tube
+#print axioms TorusLocalization.thin_card
+#print axioms TorusLocalization.thin_stable
+#print axioms TorusLocalization.torus_euler
+#print axioms TorusLocalization.tube_equiv_open
+#print axioms TorusLocalization.tube_motion
+#print axioms TorusLocalization.weighted_localization
+
+-- Proposition 2.35. Stability comparison and conditional coefficient argument.
+#print axioms KroneckerRWStabilityCriterion.imageSpan
+#print axioms KroneckerRWStabilityCriterion.imageSpan_le_iff
+#print axioms KroneckerRWStabilityCriterion.properSourceTest
+#print axioms KroneckerRWStabilityCriterion.pairStable_iff
+#print axioms KroneckerRWStabilityCriterion.stable_iff
+#print axioms KroneckerFiniteEnumerationSourceSplit.finite_enumeration_from_sources
+
+-- Definition 7.30. The internal sinks, colored quiver and bipartition.
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.InternalSink
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.Q
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ColoredSourceTrivalentTree.bipartition
+
+-- Exchange, reflection, natural frames and fractional parts.
+#print axioms KroneckerExchangeEuler.euler_eq
+#print axioms KroneckerCanonicalReflectionEuler.euler_eq
+#print axioms KroneckerNaturalFrame.frame_counts
+#print axioms KroneckerNaturalFrame.zero_outside_initial
+#print axioms Int.fract
+#print axioms Int.fract_nonneg
+#print axioms Int.fract_lt_one
+
+-- Weist localization for the universal cover, including the public theorem.
+#print axioms KroneckerPublishedInputBoundary.weist_localization
+#print axioms WeistLocalization.Lift.connected
+#print axioms WeistLocalization.Lift.down
+#print axioms WeistLocalization.Painting.Valid.up
+#print axioms WeistLocalization.WordImage.homeo
+#print axioms WeistLocalization.WordImage.inverse
+#print axioms WeistLocalization.WordImage.lift
+#print axioms WeistLocalization.activeFinite
+#print axioms WeistLocalization.canonical_finsum
+#print axioms WeistLocalization.canonical_localization
+#print axioms WeistLocalization.child_acyclic
+#print axioms WeistLocalization.child_balanced
+#print axioms WeistLocalization.child_nonzero
+#print axioms WeistLocalization.child_positive
+#print axioms WeistLocalization.child_surjective
+#print axioms WeistLocalization.child_total
+#print axioms WeistLocalization.classEquiv
+#print axioms WeistLocalization.compatible_class
+#print axioms WeistLocalization.connected_image
+#print axioms WeistLocalization.decreases
+#print axioms WeistLocalization.disconnected
+#print axioms WeistLocalization.image_unique
+#print axioms WeistLocalization.image_valid
+#print axioms WeistLocalization.integrable
+#print axioms WeistLocalization.integrable_of_indicators
+#print axioms WeistLocalization.labels_full
+#print axioms WeistLocalization.labels_injective
+#print axioms WeistLocalization.lift_subsingleton
+#print axioms WeistLocalization.partition
+#print axioms WeistLocalization.positive_support
+#print axioms WeistLocalization.step
+#print axioms WeistLocalization.terminal
+#print axioms WeistLocalization.toScoped
+#print axioms WeistLocalization.top_constant
+#print axioms WeistLocalization.value_mk
+#print axioms WeistLocalization.weighted_sum
+#print axioms WeistLocalization.word_exact
+#print axioms KroneckerPublishedInputBoundary.localizationAndPositivity
+
+-- Proposition 2.35. The primitive comparison, its auxiliary results and the two Euler values.
+#check (KroneckerFiniteCoefficientIntegration.finite_enumeration :
+  ∀ G : KroneckerScopedModuli.Geometry,
+    Nonempty (KroneckerFiniteCoefficientIntegration.FiniteEnumeration G))
+#check (BLMMRPrimitive.canonical_primitive :
+  ∀ {m a b : ℕ}, 3 ≤ m → 0 < a → 0 < b → a.Coprime b →
+    PowerSeries.coeff 1 (BLMMR410.witness.wall m a b) =
+      (m : ℚ) * (BLMMRPrimitive.topEuler m a b : ℚ))
+#print axioms BLMMRPrimitive.Erasure.fiber_iff
+#print axioms BLMMRPrimitive.Erasure.good_erase
+#print axioms BLMMRPrimitive.Erasure.tight_iff
+#print axioms BLMMRPrimitive.Erasure.total_convolution
+#print axioms BLMMRPrimitive.Erasure.vertical_split
+#print axioms BLMMRPrimitive.FirstCore.computed_formula
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.diagonal_iso
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.incidence_condition
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.intertwine
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.invariant
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.invariant_graph_change
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.invariant_graph_iff
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.iso_iff_line
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.iso_iff_scalar
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.iso_of_class
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.iso_of_class_sub
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.lower_invariant
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.split_iff_zero
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.stable_iff
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.tangent_preserves
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.upper_invariant
+#print axioms BLMMRPrimitive.Flags.Adapted.Triangular.wall
+#print axioms BLMMRPrimitive.Flags.Adapted.assembleLinear
+#print axioms BLMMRPrimitive.Flags.Adapted.assemble_injective
+#print axioms BLMMRPrimitive.Flags.Adapted.assemble_triangular
+#print axioms BLMMRPrimitive.Flags.Adapted.block_iso
+#print axioms BLMMRPrimitive.Flags.Adapted.build
+#print axioms BLMMRPrimitive.Flags.Adapted.continuous_assemble
+#print axioms BLMMRPrimitive.Flags.Adapted.exists_graph
+#print axioms BLMMRPrimitive.Flags.Adapted.graph_complement
+#print axioms BLMMRPrimitive.Flags.Adapted.isClosedEmbedding_assemble
+#print axioms BLMMRPrimitive.Flags.Adapted.jumps_lower
+#print axioms BLMMRPrimitive.Flags.Adapted.jumps_upper
+#print axioms BLMMRPrimitive.Flags.Adapted.lowerEquiv
+#print axioms BLMMRPrimitive.Flags.Adapted.lowerEquiv_apply
+#print axioms BLMMRPrimitive.Flags.Adapted.lower_proper
+#print axioms BLMMRPrimitive.Flags.Adapted.mem_graph
+#print axioms BLMMRPrimitive.Flags.Adapted.mem_lower
+#print axioms BLMMRPrimitive.Flags.Adapted.mem_upper
+#print axioms BLMMRPrimitive.Flags.Adapted.quotient_jumps
+#print axioms BLMMRPrimitive.Flags.Adapted.range_assemble
+#print axioms BLMMRPrimitive.Flags.Adapted.triangular
+#print axioms BLMMRPrimitive.Flags.Adapted.upperEquiv
+#print axioms BLMMRPrimitive.Flags.Adapted.upperEquiv_apply
+#print axioms BLMMRPrimitive.Flags.Adapted.upper_proper
+#print axioms BLMMRPrimitive.Flags.AdaptedCover
+#print axioms BLMMRPrimitive.Flags.AdaptedCover.euler
+#print axioms BLMMRPrimitive.Flags.AdaptedPatch
+#print axioms BLMMRPrimitive.Flags.AdaptedPatch.euler
+#print axioms BLMMRPrimitive.Flags.AdaptedWalls.law
+#print axioms BLMMRPrimitive.Flags.AdaptedWalls.step
+#print axioms BLMMRPrimitive.Flags.AxisAt.convex_basis
+#print axioms BLMMRPrimitive.Flags.AxisAt.coordinates
+#print axioms BLMMRPrimitive.Flags.AxisAt.cover
+#print axioms BLMMRPrimitive.Flags.AxisCoordinates.cover
+#print axioms BLMMRPrimitive.Flags.BlockFamily.compact_patch
+#print axioms BLMMRPrimitive.Flags.BlockFamily.continuous_matrix
+#print axioms BLMMRPrimitive.Flags.BlockFamily.continuous_point
+#print axioms BLMMRPrimitive.Flags.BlockFamily.exists_point
+#print axioms BLMMRPrimitive.Flags.BlockFamily.near_point
+#print axioms BLMMRPrimitive.Flags.BlockFamily.nz
+#print axioms BLMMRPrimitive.Flags.BlockFamily.parametrize
+#print axioms BLMMRPrimitive.Flags.BlockFamily.point_eq
+#print axioms BLMMRPrimitive.Flags.BlockFamily.projection
+#print axioms BLMMRPrimitive.Flags.BlockFamily.realize
+#print axioms BLMMRPrimitive.Flags.BlockIso.class_scalar
+#print axioms BLMMRPrimitive.Flags.Clear.backward
+#print axioms BLMMRPrimitive.Flags.Clear.forward
+#print axioms BLMMRPrimitive.Flags.ComplexTube.euler
+#print axioms BLMMRPrimitive.Flags.ComplexTube.open_euler
+#print axioms BLMMRPrimitive.Flags.ConvexPatch.adapted
+#print axioms BLMMRPrimitive.Flags.ConvexPatch.empty
+#print axioms BLMMRPrimitive.Flags.Coordinates.Small.fine
+#print axioms BLMMRPrimitive.Flags.Coordinates.Small.refine
+#print axioms BLMMRPrimitive.Flags.Coordinates.inter
+#print axioms BLMMRPrimitive.Flags.CrossingCharts.finite
+#print axioms BLMMRPrimitive.Flags.CrossingCharts.law
+#print axioms BLMMRPrimitive.Flags.CrossingCharts.step
+#print axioms BLMMRPrimitive.Flags.FactorCharts.bundles
+#print axioms BLMMRPrimitive.Flags.FibreCalculation.euler
+#print axioms BLMMRPrimitive.Flags.FilteredComplement.equal_slope
+#print axioms BLMMRPrimitive.Flags.FilteredComplement.weight
+#print axioms BLMMRPrimitive.Flags.FilteredIso.changed_iff
+#print axioms BLMMRPrimitive.Flags.FilteredIso.pull
+#print axioms BLMMRPrimitive.Flags.FilteredIso.side_iff
+#print axioms BLMMRPrimitive.Flags.FinalCharts.euler
+#print axioms BLMMRPrimitive.Flags.FineCovers.changeBase
+#print axioms BLMMRPrimitive.Flags.FineCovers.pair
+#print axioms BLMMRPrimitive.Flags.FlagHomology.restrict
+#print axioms BLMMRPrimitive.Flags.FlagTower.euler
+#print axioms BLMMRPrimitive.Flags.Form.Sweep.product_eq
+#print axioms BLMMRPrimitive.Flags.Form.balanced_unique
+#print axioms BLMMRPrimitive.Flags.Form.commutator
+#print axioms BLMMRPrimitive.Flags.Form.inverse
+#print axioms BLMMRPrimitive.Flags.Form.product_inverse
+#print axioms BLMMRPrimitive.Flags.Form.product_primitive
+#print axioms BLMMRPrimitive.Flags.Form.product_singletons_filter
+#print axioms BLMMRPrimitive.Flags.Form.product_singletons_radial
+#print axioms BLMMRPrimitive.Flags.Form.product_sub_of_agree
+#print axioms BLMMRPrimitive.Flags.Form.product_support
+#print axioms BLMMRPrimitive.Flags.Form.square_zero
+#print axioms BLMMRPrimitive.Flags.Form.wall
+#print axioms BLMMRPrimitive.Flags.GoodAtlas.finite_euler
+#print axioms BLMMRPrimitive.Flags.GoodAtlas.pair
+#print axioms BLMMRPrimitive.Flags.GoodAtlas.prod_euler
+#print axioms BLMMRPrimitive.Flags.GoodAtlas.pullback
+#print axioms BLMMRPrimitive.Flags.HasBlocks.restrict
+#print axioms BLMMRPrimitive.Flags.Invariant.inf
+#print axioms BLMMRPrimitive.Flags.Invariant.sup
+#print axioms BLMMRPrimitive.Flags.LocalLifts.pair
+#print axioms BLMMRPrimitive.Flags.LocalProduct.changeBase
+#print axioms BLMMRPrimitive.Flags.LocalProduct.euler
+#print axioms BLMMRPrimitive.Flags.LocalProduct.of_compact_patches
+#print axioms BLMMRPrimitive.Flags.LocalProduct.of_patches
+#print axioms BLMMRPrimitive.Flags.Neighbourhood.tube
+#print axioms BLMMRPrimitive.Flags.OrbitChart.avoid
+#print axioms BLMMRPrimitive.Flags.OrbitChart.convex_disk
+#print axioms BLMMRPrimitive.Flags.OrbitChart.convex_transition
+#print axioms BLMMRPrimitive.Flags.OrbitChart.disk_small
+#print axioms BLMMRPrimitive.Flags.OrbitChart.embedding
+#print axioms BLMMRPrimitive.Flags.OrbitChart.transition
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.analytic_equation
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.analytic_equation_on
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.axis_through
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.chart_exists
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.normal_mem
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.projection_exists
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.projection_preserving
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.separate
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.simultaneous
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.small
+#print axioms BLMMRPrimitive.Flags.OrbitEquations.splitting
+#print axioms BLMMRPrimitive.Flags.PairCover.adapted
+#print axioms BLMMRPrimitive.Flags.PairCover.add
+#print axioms BLMMRPrimitive.Flags.PairExact.ranks
+#print axioms BLMMRPrimitive.Flags.PairWalls.adapted
+#print axioms BLMMRPrimitive.Flags.PairWalls.law
+#print axioms BLMMRPrimitive.Flags.PairWalls.step
+#print axioms BLMMRPrimitive.Flags.Parameter.bound_nonneg
+#print axioms BLMMRPrimitive.Flags.Parameter.center_zero
+#print axioms BLMMRPrimitive.Flags.Parameter.supermodular
+#print axioms BLMMRPrimitive.Flags.Parameter.wt_bound
+#print axioms BLMMRPrimitive.Flags.Presentation.base_eq
+#print axioms BLMMRPrimitive.Flags.Presentation.factors_iso
+#print axioms BLMMRPrimitive.Flags.Presentation.mem
+#print axioms BLMMRPrimitive.Flags.Presentation.rebase
+#print axioms BLMMRPrimitive.Flags.Presentation.sub_preserved
+#print axioms BLMMRPrimitive.Flags.ProjectiveTower.euler
+#print axioms BLMMRPrimitive.Flags.SameTests.proper
+#print axioms BLMMRPrimitive.Flags.SemistableAt.has_weight
+#print axioms BLMMRPrimitive.Flags.SimpleWall.arrange
+#print axioms BLMMRPrimitive.Flags.SliceProjection.coordinates
+#print axioms BLMMRPrimitive.Flags.SmallCoordinates.fine
+#print axioms BLMMRPrimitive.Flags.SplitEuler
+#print axioms BLMMRPrimitive.Flags.StableFactors.apart
+#print axioms BLMMRPrimitive.Flags.StableFactors.semistable
+#print axioms BLMMRPrimitive.Flags.Tied.equal_part
+#print axioms BLMMRPrimitive.Flags.Tied.left_slope
+#print axioms BLMMRPrimitive.Flags.Tied.right_slope
+#print axioms BLMMRPrimitive.Flags.Tower.Covers.charts
+#print axioms BLMMRPrimitive.Flags.Tower.Covers.products
+#print axioms BLMMRPrimitive.Flags.Tower.Keeps.read_eq
+#print axioms BLMMRPrimitive.Flags.Tower.Keeps.read_smul
+#print axioms BLMMRPrimitive.Flags.Tower.Ready.step
+#print axioms BLMMRPrimitive.Flags.Tower.Realizes
+#print axioms BLMMRPrimitive.Flags.Tower.Realizes.eq_iff
+#print axioms BLMMRPrimitive.Flags.Tower.act
+#print axioms BLMMRPrimitive.Flags.Tower.along_cuts
+#print axioms BLMMRPrimitive.Flags.Tower.card_advance
+#print axioms BLMMRPrimitive.Flags.Tower.central_bijective
+#print axioms BLMMRPrimitive.Flags.Tower.central_change
+#print axioms BLMMRPrimitive.Flags.Tower.central_iso_iff
+#print axioms BLMMRPrimitive.Flags.Tower.central_open
+#print axioms BLMMRPrimitive.Flags.Tower.central_scalar
+#print axioms BLMMRPrimitive.Flags.Tower.compact_products
+#print axioms BLMMRPrimitive.Flags.Tower.continuous_act
+#print axioms BLMMRPrimitive.Flags.Tower.continuous_extendTail
+#print axioms BLMMRPrimitive.Flags.Tower.continuous_forget
+#print axioms BLMMRPrimitive.Flags.Tower.continuous_lineOf
+#print axioms BLMMRPrimitive.Flags.Tower.continuous_proj
+#print axioms BLMMRPrimitive.Flags.Tower.continuous_readTail
+#print axioms BLMMRPrimitive.Flags.Tower.defect_identity
+#print axioms BLMMRPrimitive.Flags.Tower.defect_same
+#print axioms BLMMRPrimitive.Flags.Tower.defect_scalar
+#print axioms BLMMRPrimitive.Flags.Tower.defect_zero
+#print axioms BLMMRPrimitive.Flags.Tower.direction_ne
+#print axioms BLMMRPrimitive.Flags.Tower.end_homeomorph
+#print axioms BLMMRPrimitive.Flags.Tower.exists_first
+#print axioms BLMMRPrimitive.Flags.Tower.final_charts
+#print axioms BLMMRPrimitive.Flags.Tower.forget_proj
+#print axioms BLMMRPrimitive.Flags.Tower.gauge_iff
+#print axioms BLMMRPrimitive.Flags.Tower.incidence_closed
+#print axioms BLMMRPrimitive.Flags.Tower.inter_act
+#print axioms BLMMRPrimitive.Flags.Tower.inter_keeps
+#print axioms BLMMRPrimitive.Flags.Tower.inv_extendTail
+#print axioms BLMMRPrimitive.Flags.Tower.isOpenQuotientMap_proj
+#print axioms BLMMRPrimitive.Flags.Tower.keeps_advance_iff
+#print axioms BLMMRPrimitive.Flags.Tower.keeps_extendTail
+#print axioms BLMMRPrimitive.Flags.Tower.le_advance
+#print axioms BLMMRPrimitive.Flags.Tower.lift_from_patch
+#print axioms BLMMRPrimitive.Flags.Tower.lineOf_eq
+#print axioms BLMMRPrimitive.Flags.Tower.lineOf_quotient
+#print axioms BLMMRPrimitive.Flags.Tower.lineOf_sections
+#print axioms BLMMRPrimitive.Flags.Tower.partialEquations
+#print axioms BLMMRPrimitive.Flags.Tower.partial_coordinates
+#print axioms BLMMRPrimitive.Flags.Tower.partial_covers
+#print axioms BLMMRPrimitive.Flags.Tower.partial_of_tail
+#print axioms BLMMRPrimitive.Flags.Tower.partial_ready
+#print axioms BLMMRPrimitive.Flags.Tower.partial_t2
+#print axioms BLMMRPrimitive.Flags.Tower.patch_products
+#print axioms BLMMRPrimitive.Flags.Tower.proj_eq
+#print axioms BLMMRPrimitive.Flags.Tower.proj_open
+#print axioms BLMMRPrimitive.Flags.Tower.proj_surjective
+#print axioms BLMMRPrimitive.Flags.Tower.projective_bundle
+#print axioms BLMMRPrimitive.Flags.Tower.read_axis
+#print axioms BLMMRPrimitive.Flags.Tower.read_extendTail
+#print axioms BLMMRPrimitive.Flags.Tower.ready_zero
+#print axioms BLMMRPrimitive.Flags.Tower.realizes_local
+#print axioms BLMMRPrimitive.Flags.Tower.refinement_chart
+#print axioms BLMMRPrimitive.Flags.Tower.refinement_eq
+#print axioms BLMMRPrimitive.Flags.Tower.reflects_step
+#print axioms BLMMRPrimitive.Flags.Tower.related_closed
+#print axioms BLMMRPrimitive.Flags.Tower.related_iff_incidence
+#print axioms BLMMRPrimitive.Flags.Tower.startPresentation
+#print axioms BLMMRPrimitive.Flags.Tower.start_homeomorph
+#print axioms BLMMRPrimitive.Flags.Tower.start_lifts
+#print axioms BLMMRPrimitive.Flags.Tower.tail_advance
+#print axioms BLMMRPrimitive.Flags.Tower.tail_other
+#print axioms BLMMRPrimitive.Flags.Tower.tail_zero
+#print axioms BLMMRPrimitive.Flags.Tower.vector_family
+#print axioms BLMMRPrimitive.Flags.Tube.euler
+#print axioms BLMMRPrimitive.Flags.WallCharts.local_loci
+#print axioms BLMMRPrimitive.Flags.WallData.balanced
+#print axioms BLMMRPrimitive.Flags.WallHomology.cancel
+#print axioms BLMMRPrimitive.Flags.WallHomology.local_loci
+#print axioms BLMMRPrimitive.Flags.WallSubobject.comap
+#print axioms BLMMRPrimitive.Flags.adapted_exists
+#print axioms BLMMRPrimitive.Flags.adapted_walls
+#print axioms BLMMRPrimitive.Flags.adjacent_loci
+#print axioms BLMMRPrimitive.Flags.admissible_open_piece
+#print axioms BLMMRPrimitive.Flags.aligned_action
+#print axioms BLMMRPrimitive.Flags.aligned_rotation
+#print axioms BLMMRPrimitive.Flags.aligned_weak
+#print axioms BLMMRPrimitive.Flags.alternating_relative
+#print axioms BLMMRPrimitive.Flags.analytic_chamber_law
+#print axioms BLMMRPrimitive.Flags.analytic_quadratic_inverse
+#print axioms BLMMRPrimitive.Flags.arm_action
+#print axioms BLMMRPrimitive.Flags.arms_exist
+#print axioms BLMMRPrimitive.Flags.arrowMap_changeCoordinates
+#print axioms BLMMRPrimitive.Flags.avoid_finite
+#print axioms BLMMRPrimitive.Flags.axis_basis
+#print axioms BLMMRPrimitive.Flags.axis_chart_on
+#print axioms BLMMRPrimitive.Flags.betti_empty
+#print axioms BLMMRPrimitive.Flags.centralPair_apply
+#print axioms BLMMRPrimitive.Flags.central_stable_iff
+#print axioms BLMMRPrimitive.Flags.chamber_finite
+#print axioms BLMMRPrimitive.Flags.chamber_sweep
+#print axioms BLMMRPrimitive.Flags.changeCoordinates_eq
+#print axioms BLMMRPrimitive.Flags.changeEntry_eq_zero_iff
+#print axioms BLMMRPrimitive.Flags.changeLinear
+#print axioms BLMMRPrimitive.Flags.change_of_splitting_iff
+#print axioms BLMMRPrimitive.Flags.changedSubobject_comap
+#print axioms BLMMRPrimitive.Flags.changedSubobject_spec
+#print axioms BLMMRPrimitive.Flags.changed_eq_nonsplit
+#print axioms BLMMRPrimitive.Flags.changed_locus
+#print axioms BLMMRPrimitive.Flags.changed_submanifold
+#print axioms BLMMRPrimitive.Flags.closed_kernel_family
+#print axioms BLMMRPrimitive.Flags.closed_nonzero_kernel
+#print axioms BLMMRPrimitive.Flags.closed_orbitInclusion
+#print axioms BLMMRPrimitive.Flags.coboundary_eq_zero_iff
+#print axioms BLMMRPrimitive.Flags.coboundary_injective_iff
+#print axioms BLMMRPrimitive.Flags.combined_apply
+#print axioms BLMMRPrimitive.Flags.combined_bijective_iff
+#print axioms BLMMRPrimitive.Flags.common_parameter
+#print axioms BLMMRPrimitive.Flags.common_ranks_of_exact
+#print axioms BLMMRPrimitive.Flags.compact_filtered
+#print axioms BLMMRPrimitive.Flags.compact_patch_homeomorph
+#print axioms BLMMRPrimitive.Flags.compact_weak_representatives
+#print axioms BLMMRPrimitive.Flags.compatible_splitting
+#print axioms BLMMRPrimitive.Flags.computed_of_wall_data
+#print axioms BLMMRPrimitive.Flags.continuous_changeCoordinates
+#print axioms BLMMRPrimitive.Flags.continuous_coboundary
+#print axioms BLMMRPrimitive.Flags.continuous_extract
+#print axioms BLMMRPrimitive.Flags.continuous_orbitInclusion
+#print axioms BLMMRPrimitive.Flags.continuous_starClass
+#print axioms BLMMRPrimitive.Flags.continuous_testFamily
+#print axioms BLMMRPrimitive.Flags.convex_norm_sq
+#print axioms BLMMRPrimitive.Flags.convex_punctured
+#print axioms BLMMRPrimitive.Flags.cover_multiplier
+#print axioms BLMMRPrimitive.Flags.cross_of_loci
+#print axioms BLMMRPrimitive.Flags.derivative_left
+#print axioms BLMMRPrimitive.Flags.distance_convex
+#print axioms BLMMRPrimitive.Flags.embedding_patch
+#print axioms BLMMRPrimitive.Flags.empty_admissible
+#print axioms BLMMRPrimitive.Flags.empty_homology
+#print axioms BLMMRPrimitive.Flags.empty_nonsplit_of_factor
+#print axioms BLMMRPrimitive.Flags.eq_of_le_of_jumps
+#print axioms BLMMRPrimitive.Flags.euler_comparison_of_flags
+#print axioms BLMMRPrimitive.Flags.euler_comparison_of_homology
+#print axioms BLMMRPrimitive.Flags.euler_empty
+#print axioms BLMMRPrimitive.Flags.euler_product
+#print axioms BLMMRPrimitive.Flags.euler_projective
+#print axioms BLMMRPrimitive.Flags.euler_relative
+#print axioms BLMMRPrimitive.Flags.eventually_bending
+#print axioms BLMMRPrimitive.Flags.exists_adapted_pair
+#print axioms BLMMRPrimitive.Flags.exists_change
+#print axioms BLMMRPrimitive.Flags.exists_jump_set
+#print axioms BLMMRPrimitive.Flags.exists_line_jump
+#print axioms BLMMRPrimitive.Flags.extension_combined
+#print axioms BLMMRPrimitive.Flags.extension_dim
+#print axioms BLMMRPrimitive.Flags.extension_dim_of_injective
+#print axioms BLMMRPrimitive.Flags.extract_arrow
+#print axioms BLMMRPrimitive.Flags.factorMap
+#print axioms BLMMRPrimitive.Flags.factorMap_bundle
+#print axioms BLMMRPrimitive.Flags.factorMap_fibre
+#print axioms BLMMRPrimitive.Flags.factorMap_fibre_homeomorph
+#print axioms BLMMRPrimitive.Flags.factorMap_mk
+#print axioms BLMMRPrimitive.Flags.factor_covers
+#print axioms BLMMRPrimitive.Flags.factor_loci
+#print axioms BLMMRPrimitive.Flags.filterMap_commutes
+#print axioms BLMMRPrimitive.Flags.filterMap_step
+#print axioms BLMMRPrimitive.Flags.filterMap_unitChange
+#print axioms BLMMRPrimitive.Flags.filterMap_zero
+#print axioms BLMMRPrimitive.Flags.filteredComplement_of_jumps
+#print axioms BLMMRPrimitive.Flags.filteredEquations
+#print axioms BLMMRPrimitive.Flags.filtered_qr
+#print axioms BLMMRPrimitive.Flags.filtered_rank
+#print axioms BLMMRPrimitive.Flags.final_locus
+#print axioms BLMMRPrimitive.Flags.final_test
+#print axioms BLMMRPrimitive.Flags.finite_enumeration_of_charts
+#print axioms BLMMRPrimitive.Flags.finite_enumeration_of_flags
+#print axioms BLMMRPrimitive.Flags.finite_enumeration_of_homology
+#print axioms BLMMRPrimitive.Flags.finite_enumeration_of_local
+#print axioms BLMMRPrimitive.Flags.finite_enumeration_of_restricted
+#print axioms BLMMRPrimitive.Flags.finite_refinement
+#print axioms BLMMRPrimitive.Flags.flag_comparison
+#print axioms BLMMRPrimitive.Flags.flag_fibre_euler
+#print axioms BLMMRPrimitive.Flags.flag_geometry_of_local
+#print axioms BLMMRPrimitive.Flags.form_eq_card
+#print axioms BLMMRPrimitive.Flags.gap_nonzero
+#print axioms BLMMRPrimitive.Flags.generic_exists
+#print axioms BLMMRPrimitive.Flags.heuler_homotopy
+#print axioms BLMMRPrimitive.Flags.heuler_prod_contractible
+#print axioms BLMMRPrimitive.Flags.initial_locus
+#print axioms BLMMRPrimitive.Flags.integral_labels
+#print axioms BLMMRPrimitive.Flags.interval_chain
+#print axioms BLMMRPrimitive.Flags.isClosed_aligned
+#print axioms BLMMRPrimitive.Flags.isClosed_profile
+#print axioms BLMMRPrimitive.Flags.isClosed_range_orbitInclusion_iff
+#print axioms BLMMRPrimitive.Flags.isOpenMap_orbit
+#print axioms BLMMRPrimitive.Flags.isOpenMap_toLines
+#print axioms BLMMRPrimitive.Flags.isOpenQuotientMap_orbit
+#print axioms BLMMRPrimitive.Flags.isOpen_combined
+#print axioms BLMMRPrimitive.Flags.isOpen_locus
+#print axioms BLMMRPrimitive.Flags.isOpen_parameter
+#print axioms BLMMRPrimitive.Flags.isOpen_range_orbitInclusion_iff
+#print axioms BLMMRPrimitive.Flags.iso_changeCoordinates
+#print axioms BLMMRPrimitive.Flags.jumpSet_bot
+#print axioms BLMMRPrimitive.Flags.jumpSet_card
+#print axioms BLMMRPrimitive.Flags.jumpSet_comap
+#print axioms BLMMRPrimitive.Flags.jumpSet_le_iff
+#print axioms BLMMRPrimitive.Flags.jumpSet_mono
+#print axioms BLMMRPrimitive.Flags.jumpSet_of_last
+#print axioms BLMMRPrimitive.Flags.jumpSet_step
+#print axioms BLMMRPrimitive.Flags.jumpSet_subset
+#print axioms BLMMRPrimitive.Flags.jumpSet_top
+#print axioms BLMMRPrimitive.Flags.jump_of_projective_loci
+#print axioms BLMMRPrimitive.Flags.jumps_changedSubobject
+#print axioms BLMMRPrimitive.Flags.jumps_coordinatePair
+#print axioms BLMMRPrimitive.Flags.jumps_mono
+#print axioms BLMMRPrimitive.Flags.jumps_nonempty
+#print axioms BLMMRPrimitive.Flags.jumps_proper
+#print axioms BLMMRPrimitive.Flags.labelSum_succ
+#print axioms BLMMRPrimitive.Flags.label_degree
+#print axioms BLMMRPrimitive.Flags.label_weight
+#print axioms BLMMRPrimitive.Flags.lift_balanced
+#print axioms BLMMRPrimitive.Flags.lifts_of_stable
+#print axioms BLMMRPrimitive.Flags.line_lift
+#print axioms BLMMRPrimitive.Flags.lines_compact
+#print axioms BLMMRPrimitive.Flags.lines_descend
+#print axioms BLMMRPrimitive.Flags.lines_euler
+#print axioms BLMMRPrimitive.Flags.local_blocks
+#print axioms BLMMRPrimitive.Flags.local_frame
+#print axioms BLMMRPrimitive.Flags.local_geometry_of_homology
+#print axioms BLMMRPrimitive.Flags.local_lifts_locus
+#print axioms BLMMRPrimitive.Flags.local_slice_equation
+#print axioms BLMMRPrimitive.Flags.local_values_of_homology
+#print axioms BLMMRPrimitive.Flags.local_values_of_law
+#print axioms BLMMRPrimitive.Flags.locally_product_of_compact
+#print axioms BLMMRPrimitive.Flags.locus_coordinates
+#print axioms BLMMRPrimitive.Flags.locus_eq
+#print axioms BLMMRPrimitive.Flags.locus_t2
+#print axioms BLMMRPrimitive.Flags.mem_incidence
+#print axioms BLMMRPrimitive.Flags.mem_times
+#print axioms BLMMRPrimitive.Flags.mixed_initial
+#print axioms BLMMRPrimitive.Flags.nearby_presentation
+#print axioms BLMMRPrimitive.Flags.nonsplit_axis
+#print axioms BLMMRPrimitive.Flags.nonsplit_factors
+#print axioms BLMMRPrimitive.Flags.nonsplit_iff_presentation
+#print axioms BLMMRPrimitive.Flags.nonsplit_nonempty_iff
+#print axioms BLMMRPrimitive.Flags.nonsplit_rank_test
+#print axioms BLMMRPrimitive.Flags.nonsplit_t2
+#print axioms BLMMRPrimitive.Flags.offMap_coboundary
+#print axioms BLMMRPrimitive.Flags.offMap_ext
+#print axioms BLMMRPrimitive.Flags.offMap_sub_smul
+#print axioms BLMMRPrimitive.Flags.open_orbitInclusion
+#print axioms BLMMRPrimitive.Flags.open_sides
+#print axioms BLMMRPrimitive.Flags.opposite_eq_nonsplit
+#print axioms BLMMRPrimitive.Flags.orbitEuler_empty
+#print axioms BLMMRPrimitive.Flags.orbitEuler_of_hasEuler
+#print axioms BLMMRPrimitive.Flags.orbitEuler_singleton
+#print axioms BLMMRPrimitive.Flags.orbitInclusion_injective
+#print axioms BLMMRPrimitive.Flags.orbitInclusion_mk
+#print axioms BLMMRPrimitive.Flags.orbit_range_compl
+#print axioms BLMMRPrimitive.Flags.orbit_t2
+#print axioms BLMMRPrimitive.Flags.ordered_exists
+#print axioms BLMMRPrimitive.Flags.ordered_split
+#print axioms BLMMRPrimitive.Flags.paired_apply
+#print axioms BLMMRPrimitive.Flags.paired_eq_zero
+#print axioms BLMMRPrimitive.Flags.paired_kernel_scalar
+#print axioms BLMMRPrimitive.Flags.paired_unit
+#print axioms BLMMRPrimitive.Flags.parameter_exists
+#print axioms BLMMRPrimitive.Flags.parameter_for_slope
+#print axioms BLMMRPrimitive.Flags.perturb
+#print axioms BLMMRPrimitive.Flags.pivot_restriction
+#print axioms BLMMRPrimitive.Flags.positive_before_negative
+#print axioms BLMMRPrimitive.Flags.preimage_range_orbitInclusion
+#print axioms BLMMRPrimitive.Flags.primitive_coefficient_at
+#print axioms BLMMRPrimitive.Flags.primitive_of_bound
+#print axioms BLMMRPrimitive.Flags.primitive_of_charts
+#print axioms BLMMRPrimitive.Flags.primitive_of_charts_at
+#print axioms BLMMRPrimitive.Flags.primitive_of_local_values
+#print axioms BLMMRPrimitive.Flags.primitive_of_restricted
+#print axioms BLMMRPrimitive.Flags.profile_of_subrep
+#print axioms BLMMRPrimitive.Flags.profile_top
+#print axioms BLMMRPrimitive.Flags.profile_weight
+#print axioms BLMMRPrimitive.Flags.profile_zero
+#print axioms BLMMRPrimitive.Flags.projective_eq
+#print axioms BLMMRPrimitive.Flags.projective_product
+#print axioms BLMMRPrimitive.Flags.punctured_euler
+#print axioms BLMMRPrimitive.Flags.pure_first
+#print axioms BLMMRPrimitive.Flags.pure_rate
+#print axioms BLMMRPrimitive.Flags.qr_ordered
+#print axioms BLMMRPrimitive.Flags.quadratic_preserves
+#print axioms BLMMRPrimitive.Flags.quotient_closed_inclusion
+#print axioms BLMMRPrimitive.Flags.quotient_open_inclusion
+#print axioms BLMMRPrimitive.Flags.quotient_test
+#print axioms BLMMRPrimitive.Flags.radial_eq_traversal
+#print axioms BLMMRPrimitive.Flags.radial_succ
+#print axioms BLMMRPrimitive.Flags.rank_test
+#print axioms BLMMRPrimitive.Flags.rate_distinct_sizes
+#print axioms BLMMRPrimitive.Flags.regular_compact
+#print axioms BLMMRPrimitive.Flags.regular_identification
+#print axioms BLMMRPrimitive.Flags.regular_neighbors
+#print axioms BLMMRPrimitive.Flags.regular_parameter
+#print axioms BLMMRPrimitive.Flags.restrictPatch
+#print axioms BLMMRPrimitive.Flags.same_sizes_of_nonzero
+#print axioms BLMMRPrimitive.Flags.same_tests_across
+#print axioms BLMMRPrimitive.Flags.same_tests_clear
+#print axioms BLMMRPrimitive.Flags.saturated_changed
+#print axioms BLMMRPrimitive.Flags.saturated_locus
+#print axioms BLMMRPrimitive.Flags.saturated_side
+#print axioms BLMMRPrimitive.Flags.side_axis
+#print axioms BLMMRPrimitive.Flags.side_cover
+#print axioms BLMMRPrimitive.Flags.side_parameter
+#print axioms BLMMRPrimitive.Flags.side_t2
+#print axioms BLMMRPrimitive.Flags.singleton_list
+#print axioms BLMMRPrimitive.Flags.singleton_order
+#print axioms BLMMRPrimitive.Flags.size_jumps
+#print axioms BLMMRPrimitive.Flags.slice_neighborhood
+#print axioms BLMMRPrimitive.Flags.slopeStable_iso
+#print axioms BLMMRPrimitive.Flags.slope_integral_sum
+#print axioms BLMMRPrimitive.Flags.slope_intermediate
+#print axioms BLMMRPrimitive.Flags.slope_ne_zero
+#print axioms BLMMRPrimitive.Flags.slope_partition_iff
+#print axioms BLMMRPrimitive.Flags.slope_partition_le_iff
+#print axioms BLMMRPrimitive.Flags.slope_turn
+#print axioms BLMMRPrimitive.Flags.slope_union
+#print axioms BLMMRPrimitive.Flags.split_cover
+#print axioms BLMMRPrimitive.Flags.stable_at_endpoint
+#print axioms BLMMRPrimitive.Flags.stable_coboundary_injective
+#print axioms BLMMRPrimitive.Flags.stable_factors_of_unique
+#print axioms BLMMRPrimitive.Flags.stable_iso_iff_kernel
+#print axioms BLMMRPrimitive.Flags.stable_open_of_profiles
+#print axioms BLMMRPrimitive.Flags.stable_scalar
+#print axioms BLMMRPrimitive.Flags.stable_testFamily
+#print axioms BLMMRPrimitive.Flags.starClass_eq
+#print axioms BLMMRPrimitive.Flags.starEmbedding_closed
+#print axioms BLMMRPrimitive.Flags.starEmbedding_range
+#print axioms BLMMRPrimitive.Flags.star_acyclic
+#print axioms BLMMRPrimitive.Flags.star_balanced
+#print axioms BLMMRPrimitive.Flags.strict_parameter_exists
+#print axioms BLMMRPrimitive.Flags.subrep_of_profile
+#print axioms BLMMRPrimitive.Flags.sweep_across
+#print axioms BLMMRPrimitive.Flags.sweep_filter
+#print axioms BLMMRPrimitive.Flags.sweep_order
+#print axioms BLMMRPrimitive.Flags.sweep_start
+#print axioms BLMMRPrimitive.Flags.tangent_splitting
+#print axioms BLMMRPrimitive.Flags.testProfile_of_nonnegative
+#print axioms BLMMRPrimitive.Flags.test_central
+#print axioms BLMMRPrimitive.Flags.test_dim_one
+#print axioms BLMMRPrimitive.Flags.test_iso_iff
+#print axioms BLMMRPrimitive.Flags.test_stable_iff
+#print axioms BLMMRPrimitive.Flags.test_step
+#print axioms BLMMRPrimitive.Flags.tied_coboundary_injective
+#print axioms BLMMRPrimitive.Flags.tied_rank_eq
+#print axioms BLMMRPrimitive.Flags.time_ne
+#print axioms BLMMRPrimitive.Flags.toLines_eq
+#print axioms BLMMRPrimitive.Flags.toLines_prod_quotient
+#print axioms BLMMRPrimitive.Flags.toLines_quotient
+#print axioms BLMMRPrimitive.Flags.traversal_weighted
+#print axioms BLMMRPrimitive.Flags.tube_of_open_orbit
+#print axioms BLMMRPrimitive.Flags.unique_changed_subobject
+#print axioms BLMMRPrimitive.Flags.unique_wall_subobject
+#print axioms BLMMRPrimitive.Flags.unitChange
+#print axioms BLMMRPrimitive.Flags.unitChange_ne
+#print axioms BLMMRPrimitive.Flags.wall_closed_pieces
+#print axioms BLMMRPrimitive.Flags.wall_compact
+#print axioms BLMMRPrimitive.Flags.wall_data_of_values
+#print axioms BLMMRPrimitive.Flags.wall_law
+#print axioms BLMMRPrimitive.Flags.wall_law_of_loci
+#print axioms BLMMRPrimitive.Flags.wall_law_of_regular
+#print axioms BLMMRPrimitive.Flags.wall_orbit_pieces
+#print axioms BLMMRPrimitive.Flags.wall_test_left
+#print axioms BLMMRPrimitive.Flags.wall_test_right
+#print axioms BLMMRPrimitive.Flags.wall_tubes
+#print axioms BLMMRPrimitive.Flags.weight_kernel_image
+#print axioms BLMMRPrimitive.Flags.weight_of_jumps
+#print axioms BLMMRPrimitive.Mutation.Lifted.reflected_target
+#print axioms BLMMRPrimitive.Mutation.Lifted.solution
+#print axioms BLMMRPrimitive.Mutation.Related.high
+#print axioms BLMMRPrimitive.Mutation.Related.low
+#print axioms BLMMRPrimitive.Mutation.coeff_trunc
+#print axioms BLMMRPrimitive.Mutation.conv_add
+#print axioms BLMMRPrimitive.Mutation.conv_cancel
+#print axioms BLMMRPrimitive.Mutation.conv_flip
+#print axioms BLMMRPrimitive.Mutation.conv_head
+#print axioms BLMMRPrimitive.Mutation.conv_poly
+#print axioms BLMMRPrimitive.Mutation.coprime_reflect
+#print axioms BLMMRPrimitive.Mutation.exists_lift
+#print axioms BLMMRPrimitive.Mutation.low_eq
+#print axioms BLMMRPrimitive.Mutation.natDegree_trunc
+#print axioms BLMMRPrimitive.Mutation.negative_degree
+#print axioms BLMMRPrimitive.Mutation.pad_zero
+#print axioms BLMMRPrimitive.Mutation.reflected_delta
+#print axioms BLMMRPrimitive.Mutation.reflected_frame
+#print axioms BLMMRPrimitive.Mutation.related_exists
+#print axioms BLMMRPrimitive.Mutation.reverse_coeff
+#print axioms BLMMRPrimitive.Mutation.reverse_pad
+#print axioms BLMMRPrimitive.Mutation.turn_conv
+#print axioms BLMMRPrimitive.Mutation.unpad_primitive
+#print axioms BLMMRPrimitive.Mutation.unpad_zero
+#print axioms BLMMRPrimitive.Recurrence.Solution.map
+#print axioms BLMMRPrimitive.Recurrence.solve_spec
+#print axioms BLMMRPrimitive.Recurrence.unique
+#print axioms BLMMRPrimitive.ThreeArrows.coefficient_three_four
+#print axioms BLMMRPrimitive.ThreeArrows.small_cases
+#print axioms BLMMRPrimitive.ThreeArrows.through_fifteen
+#print axioms BLMMRPrimitive.axis_nonempty
+#print axioms BLMMRPrimitive.axis_nonempty_of_le
+#print axioms BLMMRPrimitive.axis_nonnegative_norm
+#print axioms BLMMRPrimitive.axis_subsingleton
+#print axioms BLMMRPrimitive.balance
+#print axioms BLMMRPrimitive.boundary_euler
+#print axioms BLMMRPrimitive.canonical_axis
+#print axioms BLMMRPrimitive.canonical_count
+#print axioms BLMMRPrimitive.canonical_count_of_norm
+#print axioms BLMMRPrimitive.canonical_enumeration
+#print axioms BLMMRPrimitive.canonical_frontier
+#print axioms BLMMRPrimitive.canonical_of_norm
+#print axioms BLMMRPrimitive.canonical_primitive
+#print axioms BLMMRPrimitive.coeff_rowShift
+#print axioms BLMMRPrimitive.coefficient_eq_computed
+#print axioms BLMMRPrimitive.coefficient_exchange
+#print axioms BLMMRPrimitive.coefficient_first_core
+#print axioms BLMMRPrimitive.coefficient_first_core_normalized
+#print axioms BLMMRPrimitive.coefficient_multiple
+#print axioms BLMMRPrimitive.coefficient_nonnegative_norm
+#print axioms BLMMRPrimitive.coefficient_one_sink
+#print axioms BLMMRPrimitive.coefficient_one_source
+#print axioms BLMMRPrimitive.coefficient_outside
+#print axioms BLMMRPrimitive.coefficient_outside_sink
+#print axioms BLMMRPrimitive.coefficient_real_root
+#print axioms BLMMRPrimitive.coefficient_reflection
+#print axioms BLMMRPrimitive.compared_exchange
+#print axioms BLMMRPrimitive.compared_first_iff
+#print axioms BLMMRPrimitive.compared_iff_canonical
+#print axioms BLMMRPrimitive.compared_of_core
+#print axioms BLMMRPrimitive.compared_of_enumeration
+#print axioms BLMMRPrimitive.compared_reflection
+#print axioms BLMMRPrimitive.computed_one_sink
+#print axioms BLMMRPrimitive.computed_one_source
+#print axioms BLMMRPrimitive.computed_reflection
+#print axioms BLMMRPrimitive.convolution_mod
+#print axioms BLMMRPrimitive.counting_linear
+#print axioms BLMMRPrimitive.covered_congr
+#print axioms BLMMRPrimitive.directMinus_origin
+#print axioms BLMMRPrimitive.directMinus_zero
+#print axioms BLMMRPrimitive.directPlus_dvd
+#print axioms BLMMRPrimitive.directPlus_origin
+#print axioms BLMMRPrimitive.directPlus_outside
+#print axioms BLMMRPrimitive.directPlus_steep
+#print axioms BLMMRPrimitive.directPlus_zero
+#print axioms BLMMRPrimitive.direct_solution
+#print axioms BLMMRPrimitive.empty_beyond
+#print axioms BLMMRPrimitive.empty_outside
+#print axioms BLMMRPrimitive.empty_outside_sink
+#print axioms BLMMRPrimitive.euler_comparison
+#print axioms BLMMRPrimitive.euler_nonnegative_norm
+#print axioms BLMMRPrimitive.euler_two_three
+#print axioms BLMMRPrimitive.fill_poly
+#print axioms BLMMRPrimitive.finite_enumeration_iff_core
+#print axioms BLMMRPrimitive.finite_enumeration_of_comparison
+#print axioms BLMMRPrimitive.finite_enumeration_of_fundamental
+#print axioms BLMMRPrimitive.finite_norm_criterion
+#print axioms BLMMRPrimitive.freeSet_card
+#print axioms BLMMRPrimitive.freeSet_debt
+#print axioms BLMMRPrimitive.free_extension
+#print axioms BLMMRPrimitive.frontier_iff
+#print axioms BLMMRPrimitive.fundamental_induction
+#print axioms BLMMRPrimitive.lifted_rows
+#print axioms BLMMRPrimitive.mark_edge
+#print axioms BLMMRPrimitive.mem_normCases
+#print axioms BLMMRPrimitive.no_tie
+#print axioms BLMMRPrimitive.norm_core
+#print axioms BLMMRPrimitive.norm_core_eq
+#print axioms BLMMRPrimitive.norm_core_gap
+#print axioms BLMMRPrimitive.norm_exchange
+#print axioms BLMMRPrimitive.norm_outside_sink
+#print axioms BLMMRPrimitive.norm_reflection
+#print axioms BLMMRPrimitive.pairCount_mod
+#print axioms BLMMRPrimitive.pairCount_swap
+#print axioms BLMMRPrimitive.pair_single
+#print axioms BLMMRPrimitive.positive_cut
+#print axioms BLMMRPrimitive.positive_shadow_cost
+#print axioms BLMMRPrimitive.primitive_beyond_one
+#print axioms BLMMRPrimitive.primitive_coefficient
+#print axioms BLMMRPrimitive.primitive_of_first_pair
+#print axioms BLMMRPrimitive.primitive_of_fundamental_homology
+#print axioms BLMMRPrimitive.primitive_of_norm
+#print axioms BLMMRPrimitive.primitive_one_beyond
+#print axioms BLMMRPrimitive.primitive_one_left
+#print axioms BLMMRPrimitive.primitive_one_right
+#print axioms BLMMRPrimitive.primitive_outside
+#print axioms BLMMRPrimitive.primitive_outside_sink
+#print axioms BLMMRPrimitive.rowShift_dvd
+#print axioms BLMMRPrimitive.rowShift_dvd_frame
+#print axioms BLMMRPrimitive.sourceTight_bound
+#print axioms BLMMRPrimitive.sourceTight_positive
+#print axioms BLMMRPrimitive.stable_iff_spans
+#print axioms BLMMRPrimitive.steep_vertical_zero
+#print axioms BLMMRPrimitive.strict_frame
+#print axioms BLMMRPrimitive.three_arrow_values
+#print axioms BLMMRPrimitive.topEuler
+#print axioms BLMMRPrimitive.totalCount_swap
+#print axioms BLMMRPrimitive.two_convolutions
+#print axioms BLMMRPrimitive.weight_dvd
+#print axioms BLMMRPrimitive.weighted_binomial
+#print axioms KroneckerFiniteCoefficientIntegration.finite_enumeration
+#print axioms KroneckerFiniteEnumerationSourceSplit.blmmr_first_coefficient
+#print axioms KroneckerFiniteEnumerationSourceSplit.common_first_coefficient
+
+-- Lemma 2.9. Natural gradings and the greedy map.
+#check KroneckerNaturalPathGradings.hPrecursor_exists_iff
+#print axioms KroneckerNaturalPathGradings.hPrecursor_exists_iff
+#check KroneckerNaturalPathGradings.hPrecursor_unique
+#print axioms KroneckerNaturalPathGradings.hPrecursor_unique
+
+-- Lemma 2.28, Claim 1(b). Proof on page 25.
+#check KroneckerNaturalPathGradings.NEReal_shadow_nodes
+#print axioms KroneckerNaturalPathGradings.NEReal_shadow_nodes
+
+-- Proposition 2.35, Claim 2. Proof on page 36.
+#check KroneckerRWStabilityCriterion.imageSpan_le_iff
+#check KroneckerRWStabilityCriterion.pairStable_iff
+#check KroneckerRWStabilityCriterion.stable_iff
+
+-- Lemma 5.10, Claim 2. Proof on page 83.
+#check KroneckerAsymmetricRunRise.asymmetric_run_rise
+#print axioms KroneckerAsymmetricRunRise.asymmetric_run_rise
+#check KroneckerPeriodRunRise.period_run_rise
+#print axioms KroneckerPeriodRunRise.period_run_rise
+#check KroneckerPeriodMarkerRaise.period_marker_raise
+#print axioms KroneckerPeriodMarkerRaise.period_marker_raise
+
+-- Lemma 7.49, Claim 1. Proof on pages 131 and 132.
+#check KroneckerRetainedVacantSlots.actualSlotLeafEquiv
+#print axioms KroneckerRetainedVacantSlots.actualSlotLeafEquiv
+#check KroneckerReflectionFaithfulness.recoverIso
+#print axioms KroneckerReflectionFaithfulness.recoverIso
+#check KroneckerReflectionNaturality.reflectionIsoEquiv
+#print axioms KroneckerReflectionNaturality.reflectionIsoEquiv
+
+-- Lemma 7.51, Claim 2. Proof on pages 134 and 135.
+#check KroneckerActualPairCountSeries.source_mark_distinct_uniform
+#print axioms KroneckerActualPairCountSeries.source_mark_distinct_uniform
+#check KroneckerTwoMarkRationalSeries.two_mark_cleared_formulas
+#print axioms KroneckerTwoMarkRationalSeries.two_mark_cleared_formulas
+#check KroneckerReflectedPairSlotCounts.reflected_same_slot_count
+#print axioms KroneckerReflectedPairSlotCounts.reflected_same_slot_count
+
+-- Lemma 7.51, Claim 3. Proof on page 136.
+#check KroneckerActualPairCountSeries.source_mark_pair_count
+#print axioms KroneckerActualPairCountSeries.source_mark_pair_count
+#check KroneckerReflectedPairSlotCounts.pair_slot_cardinality
+#print axioms KroneckerReflectedPairSlotCounts.pair_slot_cardinality
+#check KroneckerReflectedPairSlotCounts.reflected_slot_pair_ratio
+#print axioms KroneckerReflectedPairSlotCounts.reflected_slot_pair_ratio
+#check KroneckerReflectedPairSlotCounts.reflected_slot_pair_comparison
+#print axioms KroneckerReflectedPairSlotCounts.reflected_slot_pair_comparison
+
+-- Lemma 7.65, Claim 1. Proof on page 147.
+#check KroneckerActualGluedColorTransport.actualGluedIso
+#print axioms KroneckerActualGluedColorTransport.actualGluedIso
+#check KroneckerDimensionedChainGluing.dimensioned_representative_independence
+#print axioms KroneckerDimensionedChainGluing.dimensioned_representative_independence
+
+-- Lemma 7.72, Claim 1. Construction of the lift on page 155.
+#check KroneckerOrientedTypedTreeLift.liftMap
+#print axioms KroneckerOrientedTypedTreeLift.liftMap
+#check KroneckerOrientedTypedTreeLift.liftVertex_arrow
+#print axioms KroneckerOrientedTypedTreeLift.liftVertex_arrow
+#check KroneckerOrientedTypedTreeLift.liftVertex_parity
+#print axioms KroneckerOrientedTypedTreeLift.liftVertex_parity
+
+-- Lemma 7.79, Claim 1. Translation of stability and orbit spaces on pages 163–164.
+#check KroneckerWeistStableTranslation.translated_stability
+#print axioms KroneckerWeistStableTranslation.translated_stability
+#check KroneckerWeistOrbitTopology.translationHomeomorph
+#print axioms KroneckerWeistOrbitTopology.translationHomeomorph
+#check KroneckerWeistOrbitTopology.embeddingHomeomorph
+#print axioms KroneckerWeistOrbitTopology.embeddingHomeomorph

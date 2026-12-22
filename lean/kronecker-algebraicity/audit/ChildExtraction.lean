@@ -1,0 +1,9 @@
+import KroneckerAlgebraic.ChildExtraction
+
+#print axioms KroneckerAlgebraic.step_extend_iff
+#print axioms KroneckerAlgebraic.extract_closed_prefix
+#print axioms KroneckerAlgebraic.execute_lower_bound
+#print axioms KroneckerAlgebraic.extract_connected_child
+#print axioms KroneckerAlgebraic.connected_prefix_unique
+#print axioms KroneckerAlgebraic.extract_colored_child
+#print axioms KroneckerAlgebraic.colored_connected_prefix_unique

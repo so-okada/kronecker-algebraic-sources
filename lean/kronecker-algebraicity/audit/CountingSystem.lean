@@ -1,0 +1,22 @@
+import KroneckerAlgebraic.CountingSystem
+
+#print axioms KroneckerAlgebraic.partial_iff_build
+#print axioms KroneckerAlgebraic.rootPieces_unique
+#print axioms KroneckerAlgebraic.partial_append_piece_unique
+#print axioms KroneckerAlgebraic.connected_iff_partial_last
+#print axioms KroneckerAlgebraic.partialEquiv
+#print axioms KroneckerAlgebraic.completedEquiv
+#print axioms KroneckerAlgebraic.partialEquivOn
+#print axioms KroneckerAlgebraic.completedEquivOn
+#print axioms KroneckerAlgebraic.rDebtSeries_coeff
+#print axioms KroneckerAlgebraic.rDebtCount_completed
+#print axioms KroneckerAlgebraic.rDebtCount_partial
+#print axioms KroneckerAlgebraic.rDebtSeries_completed
+#print axioms KroneckerAlgebraic.rDebtSeries_partial
+#print axioms KroneckerAlgebraic.countingSystem_satisfies
+#print axioms KroneckerAlgebraic.countingSystem_eq_solution
+#print axioms KroneckerAlgebraic.countingSystem_algebraic
+
+#check KroneckerAlgebraic.countingSystem_satisfies
+#check KroneckerAlgebraic.countingSystem_eq_solution
+#check KroneckerAlgebraic.countingSystem_algebraic

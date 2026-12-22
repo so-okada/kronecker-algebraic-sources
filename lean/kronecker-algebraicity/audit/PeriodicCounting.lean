@@ -1,0 +1,13 @@
+import KroneckerAlgebraic
+
+#print axioms KroneckerAlgebraic.walk_iff_shape
+#print axioms KroneckerAlgebraic.walk_zero_dvd
+#print axioms KroneckerAlgebraic.connectedPathEquiv
+#print axioms KroneckerAlgebraic.rDebtCount_at_endpoint
+#print axioms KroneckerAlgebraic.rDebtCount_closed_periods
+#print axioms KroneckerAlgebraic.closedCycleSeries_eq_expand
+#print axioms KroneckerAlgebraic.canonical_counting_series
+#print axioms KroneckerAlgebraic.rationalEdgeSeries_algebraic
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_noninteger
+
+#check KroneckerAlgebraic.exp_profile_algebraic_noninteger

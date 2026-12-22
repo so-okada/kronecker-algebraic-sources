@@ -1,0 +1,790 @@
+import KroneckerAmbientNodeClaims
+import KroneckerArbitraryCoverLocalization
+import CurrentManuscriptCheck
+import KroneckerLatestPDFClaims
+
+/-! Supporting declarations for the proofs and definitions indexed in `PAPER-CLAIMS-current.json`. -/
+#check KroneckerAdjacentExchangeLemma.ColoredSet
+#print axioms KroneckerAdjacentExchangeLemma.ColoredSet
+#check KroneckerAdjacentExchangeLemma.GradeColor
+#print axioms KroneckerAdjacentExchangeLemma.GradeColor
+#check KroneckerAdjacentExchangeLemma.code
+#print axioms KroneckerAdjacentExchangeLemma.code
+#check KroneckerAdjacentExchangeLemma.edges_fromPalette
+#print axioms KroneckerAdjacentExchangeLemma.edges_fromPalette
+#check KroneckerAdjacentExchangeLemma.exchange
+#print axioms KroneckerAdjacentExchangeLemma.exchange
+#check KroneckerAdjacentExchangeLemma.exchange_core
+#print axioms KroneckerAdjacentExchangeLemma.exchange_core
+#check KroneckerAdjacentExchangeLemma.gradeColor
+#print axioms KroneckerAdjacentExchangeLemma.gradeColor
+#check KroneckerAdjacentExchangeLemma.gradeColor_bound
+#print axioms KroneckerAdjacentExchangeLemma.gradeColor_bound
+#check KroneckerAdjacentExchangeLemma.gradeColor_injective
+#print axioms KroneckerAdjacentExchangeLemma.gradeColor_injective
+#check KroneckerAdjacentExchangeLemma.horizontalData
+#print axioms KroneckerAdjacentExchangeLemma.horizontalData
+#check KroneckerAdjacentExchangeLemma.oneChange_count
+#print axioms KroneckerAdjacentExchangeLemma.oneChange_count
+#check KroneckerAdjacentExchangeLemma.oneChange_map
+#print axioms KroneckerAdjacentExchangeLemma.oneChange_map
+#check KroneckerAdjacentExchangeLemma.operational
+#print axioms KroneckerAdjacentExchangeLemma.operational
+#check KroneckerAdjacentExchangeLemma.source
+#print axioms KroneckerAdjacentExchangeLemma.source
+#check KroneckerAdjacentExchangeLemma.spec
+#print axioms KroneckerAdjacentExchangeLemma.spec
+#check KroneckerAdjacentExchangeLemma.target
+#print axioms KroneckerAdjacentExchangeLemma.target
+#check KroneckerAdjacentExchangeLemma.verticalData
+#print axioms KroneckerAdjacentExchangeLemma.verticalData
+#check KroneckerApproachingDimensionReduction.Reduces
+#print axioms KroneckerApproachingDimensionReduction.Reduces
+#check KroneckerApproachingDimensionReduction.central
+#print axioms KroneckerApproachingDimensionReduction.central
+#check KroneckerApproachingDimensionReduction.central_euler
+#print axioms KroneckerApproachingDimensionReduction.central_euler
+#check KroneckerApproachingDimensionReduction.central_height
+#print axioms KroneckerApproachingDimensionReduction.central_height
+#check KroneckerApproachingDimensionReduction.central_pullback
+#print axioms KroneckerApproachingDimensionReduction.central_pullback
+#check KroneckerApproachingDimensionReduction.central_slope
+#print axioms KroneckerApproachingDimensionReduction.central_slope
+#check KroneckerApproachingDimensionReduction.eu
+#print axioms KroneckerApproachingDimensionReduction.eu
+#check KroneckerApproachingDimensionReduction.exchange_euler
+#print axioms KroneckerApproachingDimensionReduction.exchange_euler
+#check KroneckerApproachingDimensionReduction.exchange_pullback
+#print axioms KroneckerApproachingDimensionReduction.exchange_pullback
+#check KroneckerApproachingDimensionReduction.exchange_ratio
+#print axioms KroneckerApproachingDimensionReduction.exchange_ratio
+#check KroneckerApproachingDimensionReduction.exchange_slope
+#print axioms KroneckerApproachingDimensionReduction.exchange_slope
+#check KroneckerApproachingDimensionReduction.fold
+#print axioms KroneckerApproachingDimensionReduction.fold
+#check KroneckerApproachingDimensionReduction.fold_euler
+#print axioms KroneckerApproachingDimensionReduction.fold_euler
+#check KroneckerApproachingDimensionReduction.fold_height
+#print axioms KroneckerApproachingDimensionReduction.fold_height
+#check KroneckerApproachingDimensionReduction.fold_slope
+#print axioms KroneckerApproachingDimensionReduction.fold_slope
+#check KroneckerApproachingDimensionReduction.fundamental_reduces
+#print axioms KroneckerApproachingDimensionReduction.fundamental_reduces
+#check KroneckerApproachingDimensionReduction.hgt
+#print axioms KroneckerApproachingDimensionReduction.hgt
+#check KroneckerApproachingDimensionReduction.hgt_pos
+#print axioms KroneckerApproachingDimensionReduction.hgt_pos
+#check KroneckerApproachingDimensionReduction.lowerFold
+#print axioms KroneckerApproachingDimensionReduction.lowerFold
+#check KroneckerApproachingDimensionReduction.lower_euler
+#print axioms KroneckerApproachingDimensionReduction.lower_euler
+#check KroneckerApproachingDimensionReduction.lower_ge_one
+#print axioms KroneckerApproachingDimensionReduction.lower_ge_one
+#check KroneckerApproachingDimensionReduction.lower_ratio
+#print axioms KroneckerApproachingDimensionReduction.lower_ratio
+#check KroneckerApproachingDimensionReduction.lower_slope
+#print axioms KroneckerApproachingDimensionReduction.lower_slope
+#check KroneckerApproachingDimensionReduction.orbit_pullback
+#print axioms KroneckerApproachingDimensionReduction.orbit_pullback
+#check KroneckerApproachingDimensionReduction.pullback
+#print axioms KroneckerApproachingDimensionReduction.pullback
+#check KroneckerApproachingDimensionReduction.reflect_euler
+#print axioms KroneckerApproachingDimensionReduction.reflect_euler
+#check KroneckerApproachingDimensionReduction.reflect_ratio
+#print axioms KroneckerApproachingDimensionReduction.reflect_ratio
+#check KroneckerApproachingDimensionReduction.reflect_slope
+#print axioms KroneckerApproachingDimensionReduction.reflect_slope
+#check KroneckerApproachingDimensionReduction.reflection_pullback
+#print axioms KroneckerApproachingDimensionReduction.reflection_pullback
+#check KroneckerApproachingDimensionReduction.slp
+#print axioms KroneckerApproachingDimensionReduction.slp
+#check KroneckerApproachingDimensionReduction.slp_pos
+#print axioms KroneckerApproachingDimensionReduction.slp_pos
+#check KroneckerBinaryFactorLemmas.margin
+#print axioms KroneckerBinaryFactorLemmas.margin
+#check KroneckerBinaryFactorLemmas.margin_pos
+#print axioms KroneckerBinaryFactorLemmas.margin_pos
+#check KroneckerBinaryFactorLemmas.nearby_margins
+#print axioms KroneckerBinaryFactorLemmas.nearby_margins
+#check KroneckerBinaryFactorLemmas.padding
+#print axioms KroneckerBinaryFactorLemmas.padding
+#check KroneckerBinaryFactorLemmas.padding_budget
+#print axioms KroneckerBinaryFactorLemmas.padding_budget
+#check KroneckerBoundaryListComparison.Compared
+#print axioms KroneckerBoundaryListComparison.Compared
+#check KroneckerBoundaryListComparison.execute
+#print axioms KroneckerBoundaryListComparison.execute
+#check KroneckerBoundaryListComparison.execute_append
+#print axioms KroneckerBoundaryListComparison.execute_append
+#check KroneckerBoundaryListComparison.step
+#print axioms KroneckerBoundaryListComparison.step
+#check KroneckerBoundaryListComparison.step_comparison
+#print axioms KroneckerBoundaryListComparison.step_comparison
+#check KroneckerBoundedMechanicalEdits.mechanical_edits
+#print axioms KroneckerBoundedMechanicalEdits.mechanical_edits
+#check KroneckerBoundedMechanicalEdits.uniform_exceptional_subsequence
+#print axioms KroneckerBoundedMechanicalEdits.uniform_exceptional_subsequence
+#check KroneckerBoundedRunEdits.adjust
+#print axioms KroneckerBoundedRunEdits.adjust
+#check KroneckerBoundedRunEdits.append
+#print axioms KroneckerBoundedRunEdits.append
+#check KroneckerBoundedRunEdits.decrease
+#print axioms KroneckerBoundedRunEdits.decrease
+#check KroneckerBoundedRunEdits.increase
+#print axioms KroneckerBoundedRunEdits.increase
+#check KroneckerBoundedRunEdits.paired
+#print axioms KroneckerBoundedRunEdits.paired
+#check KroneckerBoundedRunEdits.paired_sublist
+#print axioms KroneckerBoundedRunEdits.paired_sublist
+#check KroneckerBoundedRunEdits.states
+#print axioms KroneckerBoundedRunEdits.states
+#check KroneckerBoundedRunEdits.states_legal
+#print axioms KroneckerBoundedRunEdits.states_legal
+#check KroneckerBoundedRunEdits.states_length
+#print axioms KroneckerBoundedRunEdits.states_length
+#check KroneckerBoundedRunEdits.sublist
+#print axioms KroneckerBoundedRunEdits.sublist
+#check KroneckerBoundedRunEdits.target_legal
+#print axioms KroneckerBoundedRunEdits.target_legal
+#check KroneckerBranchWeights.sinkWeight
+#print axioms KroneckerBranchWeights.sinkWeight
+#check KroneckerBranchWeights.sourceWeight
+#print axioms KroneckerBranchWeights.sourceWeight
+#check KroneckerColoring.respects_self
+#print axioms KroneckerColoring.respects_self
+#check KroneckerColoring.respects_zero
+#print axioms KroneckerColoring.respects_zero
+#check KroneckerCompositionMap.finiteConnected
+#print axioms KroneckerCompositionMap.finiteConnected
+#check KroneckerCompositionMap.map_of_card_le
+#print axioms KroneckerCompositionMap.map_of_card_le
+#check KroneckerCurrentMechanicalNotation.MechRunSeqFactor_one
+#print axioms KroneckerCurrentMechanicalNotation.MechRunSeqFactor_one
+#check KroneckerCurrentMechanicalNotation.MechRunSeqFactor_steps
+#print axioms KroneckerCurrentMechanicalNotation.MechRunSeqFactor_steps
+#check KroneckerCurrentMechanicalNotation.MechRunSeqFactor_vertical_length
+#print axioms KroneckerCurrentMechanicalNotation.MechRunSeqFactor_vertical_length
+#check KroneckerCurrentMechanicalNotation.RunFactor_horizontal_length
+#print axioms KroneckerCurrentMechanicalNotation.RunFactor_horizontal_length
+#check KroneckerCurrentMechanicalNotation.RunFactor_one
+#print axioms KroneckerCurrentMechanicalNotation.RunFactor_one
+#check KroneckerDeletionColorExists.deletion_color_exists
+#print axioms KroneckerDeletionColorExists.deletion_color_exists
+#check KroneckerDeletionWitness.deleteBy
+#print axioms KroneckerDeletionWitness.deleteBy
+#check KroneckerDeletionWitness.deleteBy_standard
+#print axioms KroneckerDeletionWitness.deleteBy_standard
+#check KroneckerDeletionWitness.index
+#print axioms KroneckerDeletionWitness.index
+#check KroneckerDeletionWitness.index_spec
+#print axioms KroneckerDeletionWitness.index_spec
+#check KroneckerDimensionedSupportClasses.dimensionedSetoid
+#print axioms KroneckerDimensionedSupportClasses.dimensionedSetoid
+#check KroneckerExample25.connected_congr
+#print axioms KroneckerExample25.connected_congr
+#check KroneckerExample25.finite_classification
+#print axioms KroneckerExample25.finite_classification
+#check KroneckerExample25.fixed_sum
+#print axioms KroneckerExample25.fixed_sum
+#check KroneckerExample25.g0
+#print axioms KroneckerExample25.g0
+#check KroneckerExample25.g1
+#print axioms KroneckerExample25.g1
+#check KroneckerExample25.g2
+#print axioms KroneckerExample25.g2
+#check KroneckerExample25.g3
+#print axioms KroneckerExample25.g3
+#check KroneckerExample25.g4
+#print axioms KroneckerExample25.g4
+#check KroneckerExample25.g5
+#print axioms KroneckerExample25.g5
+#check KroneckerExample25.grading_bound
+#print axioms KroneckerExample25.grading_bound
+#check KroneckerExample25.parameters
+#print axioms KroneckerExample25.parameters
+#check KroneckerExample25.represented_word
+#print axioms KroneckerExample25.represented_word
+#check KroneckerExample25.shape
+#print axioms KroneckerExample25.shape
+#check KroneckerExample25.sixCases
+#print axioms KroneckerExample25.sixCases
+#check KroneckerExchangeIntermediateLemma.LowerAt
+#print axioms KroneckerExchangeIntermediateLemma.LowerAt
+#check KroneckerExchangeIntermediateLemma.changeIndex_colored_prefix
+#print axioms KroneckerExchangeIntermediateLemma.changeIndex_colored_prefix
+#check KroneckerExchangeIntermediateLemma.directions
+#print axioms KroneckerExchangeIntermediateLemma.directions
+#check KroneckerExchangeIntermediateLemma.exchange_decrease
+#print axioms KroneckerExchangeIntermediateLemma.exchange_decrease
+#check KroneckerExchangeIntermediateLemma.horizontalGrades
+#print axioms KroneckerExchangeIntermediateLemma.horizontalGrades
+#check KroneckerExchangeIntermediateLemma.left_change_decrease
+#print axioms KroneckerExchangeIntermediateLemma.left_change_decrease
+#check KroneckerExchangeIntermediateLemma.lowerAt_prefix
+#print axioms KroneckerExchangeIntermediateLemma.lowerAt_prefix
+#check KroneckerExchangeIntermediateLemma.lowerAt_properties
+#print axioms KroneckerExchangeIntermediateLemma.lowerAt_properties
+#check KroneckerExchangeIntermediateLemma.lowerAt_suffix
+#print axioms KroneckerExchangeIntermediateLemma.lowerAt_suffix
+#check KroneckerExchangeIntermediateLemma.repair_vertical_decrease
+#print axioms KroneckerExchangeIntermediateLemma.repair_vertical_decrease
+#check KroneckerExchangeIntermediateLemma.right_change_decrease
+#print axioms KroneckerExchangeIntermediateLemma.right_change_decrease
+#check KroneckerExchangeIntermediateLemma.sameDebt_of_horizontal
+#print axioms KroneckerExchangeIntermediateLemma.sameDebt_of_horizontal
+#check KroneckerExchangeIntermediateLemma.verticalCount
+#print axioms KroneckerExchangeIntermediateLemma.verticalCount
+#check KroneckerExchangeIntermediateLemma.verticalCount_sameDebt
+#print axioms KroneckerExchangeIntermediateLemma.verticalCount_sameDebt
+#check KroneckerExchangeIntermediateLemma.verticalCount_take_sameDebt
+#print axioms KroneckerExchangeIntermediateLemma.verticalCount_take_sameDebt
+#check KroneckerExchangeIntermediateLemma.verticalGrades
+#print axioms KroneckerExchangeIntermediateLemma.verticalGrades
+#check KroneckerExchangeIntermediateLemma.verticalGrades_append
+#print axioms KroneckerExchangeIntermediateLemma.verticalGrades_append
+#check KroneckerExchangeIntermediateLemma.verticalGrades_length
+#print axioms KroneckerExchangeIntermediateLemma.verticalGrades_length
+#check KroneckerExplicitShellCorrespondence.gradedWord
+#print axioms KroneckerExplicitShellCorrespondence.gradedWord
+#check KroneckerExplicitShellCorrespondence.gradedWord_length
+#print axioms KroneckerExplicitShellCorrespondence.gradedWord_length
+#check KroneckerExplicitShellCorrespondence.gradedWord_trace
+#print axioms KroneckerExplicitShellCorrespondence.gradedWord_trace
+#check KroneckerFiniteChainInputs.forgetInput
+#print axioms KroneckerFiniteChainInputs.forgetInput
+#check KroneckerFractionalPartEstimates.empty_gap_bound
+#print axioms KroneckerFractionalPartEstimates.empty_gap_bound
+#check KroneckerFractionalPartEstimates.grid_approximated
+#print axioms KroneckerFractionalPartEstimates.grid_approximated
+#check KroneckerFractionalPartEstimates.grid_between
+#print axioms KroneckerFractionalPartEstimates.grid_between
+#check KroneckerFractionalPartEstimates.grid_error
+#print axioms KroneckerFractionalPartEstimates.grid_error
+#check KroneckerFractionalPartEstimates.int_interval_card
+#print axioms KroneckerFractionalPartEstimates.int_interval_card
+#check KroneckerFractionalPartEstimates.interval_count
+#print axioms KroneckerFractionalPartEstimates.interval_count
+#check KroneckerFractionalPartEstimates.latticeIndex
+#print axioms KroneckerFractionalPartEstimates.latticeIndex
+#check KroneckerFractionalPartEstimates.latticeIndex_injective
+#print axioms KroneckerFractionalPartEstimates.latticeIndex_injective
+#check KroneckerFractionalPartEstimates.nearIntegerIndices
+#print axioms KroneckerFractionalPartEstimates.nearIntegerIndices
+#check KroneckerGradedProfileWeights.gradedWeight
+#print axioms KroneckerGradedProfileWeights.gradedWeight
+#check KroneckerHorizontalBacktrace.horizontal_backtrace
+#print axioms KroneckerHorizontalBacktrace.horizontal_backtrace
+#check KroneckerIntermediateLemmas.exchange_repair_formula
+#print axioms KroneckerIntermediateLemmas.exchange_repair_formula
+#check KroneckerManuscriptOuterExtension.Extension.identity
+#print axioms KroneckerManuscriptOuterExtension.Extension.identity
+#check KroneckerManuscriptOuterExtension.Extension.trans
+#print axioms KroneckerManuscriptOuterExtension.Extension.trans
+#check KroneckerManuscriptOuterExtension.balanced_extension_aux
+#print axioms KroneckerManuscriptOuterExtension.balanced_extension_aux
+#check KroneckerManuscriptOuterExtension.leftTwo
+#print axioms KroneckerManuscriptOuterExtension.leftTwo
+#check KroneckerManuscriptOuterExtension.rightTwo
+#print axioms KroneckerManuscriptOuterExtension.rightTwo
+#check KroneckerManuscriptOuterExtension.unary
+#print axioms KroneckerManuscriptOuterExtension.unary
+#check KroneckerManuscriptQuiverDefinitions.ColoredQuiver.ColVacSlot
+#print axioms KroneckerManuscriptQuiverDefinitions.ColoredQuiver.ColVacSlot
+#check KroneckerManuscriptQuiverDefinitions.Graph.IsTree
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.IsTree
+#check KroneckerManuscriptQuiverDefinitions.Graph.iso_endpoints
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.iso_endpoints
+#check KroneckerManuscriptQuiverDefinitions.Graph.ofSimpleGraph
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ofSimpleGraph
+#check KroneckerManuscriptQuiverDefinitions.Graph.ofSimpleGraph_simple
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.ofSimpleGraph_simple
+#check KroneckerManuscriptQuiverDefinitions.Graph.simpleGraph
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.simpleGraph
+#check KroneckerManuscriptQuiverDefinitions.Graph.simpleGraph_ofSimpleGraph
+#print axioms KroneckerManuscriptQuiverDefinitions.Graph.simpleGraph_ofSimpleGraph
+#check KroneckerManuscriptRecolorMaps.edgeCopy
+#print axioms KroneckerManuscriptRecolorMaps.edgeCopy
+#check KroneckerMarkedBaselineRepair.marked_baseline_repair
+#print axioms KroneckerMarkedBaselineRepair.marked_baseline_repair
+#check KroneckerMarkedDebtIndex.markedIndex_invariant
+#print axioms KroneckerMarkedDebtIndex.markedIndex_invariant
+#check KroneckerMechanicalEditsStatement.mechanical_edits_expanded
+#print axioms KroneckerMechanicalEditsStatement.mechanical_edits_expanded
+#check KroneckerMechanicalEditsStatement.source_list
+#print axioms KroneckerMechanicalEditsStatement.source_list
+#check KroneckerNaturalPathGradings.surp_EGrDiff
+#print axioms KroneckerNaturalPathGradings.surp_EGrDiff
+#check KroneckerNaturalPathGradings.whole_path_EGrDiff
+#print axioms KroneckerNaturalPathGradings.whole_path_EGrDiff
+#check KroneckerPaperPaths.RunEdit.IsBinaryStep.complete_length
+#print axioms KroneckerPaperPaths.RunEdit.IsBinaryStep.complete_length
+#check KroneckerPaperPaths.complete_boundary_witness_can_relocate
+#print axioms KroneckerPaperPaths.complete_boundary_witness_can_relocate
+#check KroneckerPaperPaths.complete_equal_output_length
+#print axioms KroneckerPaperPaths.complete_equal_output_length
+#check KroneckerPositiveLeftExchange.positive_left
+#print axioms KroneckerPositiveLeftExchange.positive_left
+#check KroneckerPositiveRightExchange.positive_right
+#print axioms KroneckerPositiveRightExchange.positive_right
+#check KroneckerProtectedRootBacktrace.protected_root_backtrace
+#print axioms KroneckerProtectedRootBacktrace.protected_root_backtrace
+#check KroneckerRecolCollars.Execution
+#print axioms KroneckerRecolCollars.Execution
+#check KroneckerRecolCollars.automatic
+#print axioms KroneckerRecolCollars.automatic
+#check KroneckerRecolCollars.automatic_eq
+#print axioms KroneckerRecolCollars.automatic_eq
+#check KroneckerRecolComposition.Execution
+#print axioms KroneckerRecolComposition.Execution
+#check KroneckerRecolComposition.completeZero
+#print axioms KroneckerRecolComposition.completeZero
+#check KroneckerRecolComposition.completeZero_eq
+#print axioms KroneckerRecolComposition.completeZero_eq
+#check KroneckerRecolConcatenation.Factor
+#print axioms KroneckerRecolConcatenation.Factor
+#check KroneckerRecolConcatenation.colors
+#print axioms KroneckerRecolConcatenation.colors
+#check KroneckerRecolConcatenation.colors_length
+#print axioms KroneckerRecolConcatenation.colors_length
+#check KroneckerRecolConcatenation.concatenate
+#print axioms KroneckerRecolConcatenation.concatenate
+#check KroneckerRecolConcatenation.concatenate_word
+#print axioms KroneckerRecolConcatenation.concatenate_word
+#check KroneckerRecolConcatenation.paletteEquiv
+#print axioms KroneckerRecolConcatenation.paletteEquiv
+#check KroneckerRecolConcatenation.paletteEquiv_apply
+#print axioms KroneckerRecolConcatenation.paletteEquiv_apply
+#check KroneckerRecolConcatenation.steps
+#print axioms KroneckerRecolConcatenation.steps
+#check KroneckerRecolDeleteComposition.Execution
+#print axioms KroneckerRecolDeleteComposition.Execution
+#check KroneckerRecolDeleteComposition.run_standard
+#print axioms KroneckerRecolDeleteComposition.run_standard
+#check KroneckerRecolDeletion.lower_respects
+#print axioms KroneckerRecolDeletion.lower_respects
+#check KroneckerRecolOperations.child_zero
+#print axioms KroneckerRecolOperations.child_zero
+#check KroneckerRecolOperations.complete_copy
+#print axioms KroneckerRecolOperations.complete_copy
+#check KroneckerRecolOperations.complete_new
+#print axioms KroneckerRecolOperations.complete_new
+#check KroneckerRecolOperations.extraPrefix_zero
+#print axioms KroneckerRecolOperations.extraPrefix_zero
+#check KroneckerRecolOperations.prefix_zero
+#print axioms KroneckerRecolOperations.prefix_zero
+#check KroneckerRecolOperations.shell_copy
+#print axioms KroneckerRecolOperations.shell_copy
+#check KroneckerRecolOperations.shell_eq
+#print axioms KroneckerRecolOperations.shell_eq
+#check KroneckerRecolOperations.shell_new
+#print axioms KroneckerRecolOperations.shell_new
+#check KroneckerRecolOperations.suffix_zero
+#print axioms KroneckerRecolOperations.suffix_zero
+#check KroneckerRecolShell.gradedWord_fromPalette
+#print axioms KroneckerRecolShell.gradedWord_fromPalette
+#check KroneckerRecolShell.gradedWord_injective
+#print axioms KroneckerRecolShell.gradedWord_injective
+#check KroneckerRecolShell.shellPalette
+#print axioms KroneckerRecolShell.shellPalette
+#check KroneckerRecolShell.shellPalette_copy
+#print axioms KroneckerRecolShell.shellPalette_copy
+#check KroneckerRecolShell.shellPalette_new
+#print axioms KroneckerRecolShell.shellPalette_new
+#check KroneckerRecolShell.shellPalette_word
+#print axioms KroneckerRecolShell.shellPalette_word
+#check KroneckerRecolShell.tailColors
+#print axioms KroneckerRecolShell.tailColors
+#check KroneckerRecolShell.tail_word
+#print axioms KroneckerRecolShell.tail_word
+#check KroneckerRecolorConstructions.deletionAtPrecursor
+#print axioms KroneckerRecolorConstructions.deletionAtPrecursor
+#check KroneckerRecolorConstructions.fromPalette_connected
+#print axioms KroneckerRecolorConstructions.fromPalette_connected
+#check KroneckerRecolorConstructions.precursor_index
+#print axioms KroneckerRecolorConstructions.precursor_index
+#check KroneckerRecolorConstructions.shell
+#print axioms KroneckerRecolorConstructions.shell
+#check KroneckerRecolorConstructions.shell_grade
+#print axioms KroneckerRecolorConstructions.shell_grade
+#check KroneckerRestrictedIntegerLimits.Alphabet
+#print axioms KroneckerRestrictedIntegerLimits.Alphabet
+#check KroneckerRestrictedIntegerLimits.integer_on_side
+#print axioms KroneckerRestrictedIntegerLimits.integer_on_side
+#check KroneckerRestrictedIntegerLimits.mem_S_m_of_slope
+#print axioms KroneckerRestrictedIntegerLimits.mem_S_m_of_slope
+#check KroneckerRestrictedIntegerLimits.restrictedInput
+#print axioms KroneckerRestrictedIntegerLimits.restrictedInput
+#check KroneckerRestrictedIntegerLimits.restrictedInput_spec
+#print axioms KroneckerRestrictedIntegerLimits.restrictedInput_spec
+#check KroneckerSplitContinuityLemmas.SequentialEntropyLimit
+#print axioms KroneckerSplitContinuityLemmas.SequentialEntropyLimit
+#check KroneckerSplitInteriorPropositions.interiorProfile
+#print axioms KroneckerSplitInteriorPropositions.interiorProfile
+#check KroneckerSplitPeriodicResults.periodicCount
+#print axioms KroneckerSplitPeriodicResults.periodicCount
+#check KroneckerSplitThreePropositions.threeProfile
+#print axioms KroneckerSplitThreePropositions.threeProfile
+#check KroneckerTreeLeafEnumerator.leafProfile
+#print axioms KroneckerTreeLeafEnumerator.leafProfile
+#check KroneckerUnitExecutionBacktrace.execution_backtrace
+#print axioms KroneckerUnitExecutionBacktrace.execution_backtrace
+#check KroneckerUnitLoopDeletion.loop_delete
+#print axioms KroneckerUnitLoopDeletion.loop_delete
+#check KroneckerUnitParentExecution.node_in_parent
+#print axioms KroneckerUnitParentExecution.node_in_parent
+#check KroneckerUnitPreservingLoopShell.loop_shell_node
+#print axioms KroneckerUnitPreservingLoopShell.loop_shell_node
+#check KroneckerUnitRaisedExecution.execute_raised
+#print axioms KroneckerUnitRaisedExecution.execute_raised
+#check KroneckerVerticalBacktrace.vertical_backtrace
+#print axioms KroneckerVerticalBacktrace.vertical_backtrace
+#check KroneckerVerticalDeletionConnected.deletion_shell_connected
+#print axioms KroneckerVerticalDeletionConnected.deletion_shell_connected
+#check KroneckerVerticalDeletionNode.deletion_shell_node
+#print axioms KroneckerVerticalDeletionNode.deletion_shell_node
+#check KroneckerWitnessBufferedMixedCount.buffered_mixed_count
+#print axioms KroneckerWitnessBufferedMixedCount.buffered_mixed_count
+#check KroneckerWitnessDeleteBufferedCount.buffered_delete_count
+#print axioms KroneckerWitnessDeleteBufferedCount.buffered_delete_count
+#check KroneckerWitnessDeleteOriginalProgramRetention.original_program_deleted_bound
+#print axioms KroneckerWitnessDeleteOriginalProgramRetention.original_program_deleted_bound
+#check KroneckerWitnessDeleteOriginalProgramRetention.original_program_retains
+#print axioms KroneckerWitnessDeleteOriginalProgramRetention.original_program_retains
+#check KroneckerWitnessDeletePreparedProgramRecovery.prepared_decode
+#print axioms KroneckerWitnessDeletePreparedProgramRecovery.prepared_decode
+#check KroneckerWitnessDeleteProgramChangeLog.programLog
+#print axioms KroneckerWitnessDeleteProgramChangeLog.programLog
+#check KroneckerWitnessDeleteProgramChangeLog.programLog_bound
+#print axioms KroneckerWitnessDeleteProgramChangeLog.programLog_bound
+#check KroneckerWitnessDeleteProgramExecution.SurplusColorings
+#print axioms KroneckerWitnessDeleteProgramExecution.SurplusColorings
+#check KroneckerWitnessDeleteProgramExecution.runProgram
+#print axioms KroneckerWitnessDeleteProgramExecution.runProgram
+#check KroneckerWitnessDeleteProgramExecution.runProgram_nil
+#print axioms KroneckerWitnessDeleteProgramExecution.runProgram_nil
+#check KroneckerWitnessDeleteProgramRetention.program_retains
+#print axioms KroneckerWitnessDeleteProgramRetention.program_retains
+#check KroneckerWitnessDeleteProgramSurplus.runProgram_surplus
+#print axioms KroneckerWitnessDeleteProgramSurplus.runProgram_surplus
+#check KroneckerWitnessDeleteZeroProgram.zeroProgram
+#print axioms KroneckerWitnessDeleteZeroProgram.zeroProgram
+#check KroneckerWitnessDeleteZeroProgram.zeroProgram_recover
+#print axioms KroneckerWitnessDeleteZeroProgram.zeroProgram_recover
+#check KroneckerWitnessDeleteZeroProgramCount.zero_program_count
+#print axioms KroneckerWitnessDeleteZeroProgramCount.zero_program_count
+#check KroneckerWitnessDeleteZeroProgramCount.zero_program_real
+#print axioms KroneckerWitnessDeleteZeroProgramCount.zero_program_real
+#check KroneckerWitnessDeleteZeroProgramRecovery.zeroProgramSpec
+#print axioms KroneckerWitnessDeleteZeroProgramRecovery.zeroProgramSpec
+#check KroneckerWitnessMixedChangeLog.mixedLog
+#print axioms KroneckerWitnessMixedChangeLog.mixedLog
+#check KroneckerWitnessMixedChangeLog.mixedLog_bound
+#print axioms KroneckerWitnessMixedChangeLog.mixedLog_bound
+#check KroneckerWitnessMixedExecution.runMixed
+#print axioms KroneckerWitnessMixedExecution.runMixed
+#check KroneckerWitnessMixedExecution.runMixed_complete_surplus
+#print axioms KroneckerWitnessMixedExecution.runMixed_complete_surplus
+#check KroneckerWitnessMixedFiber.mixed_code_injective
+#print axioms KroneckerWitnessMixedFiber.mixed_code_injective
+#check KroneckerWitnessMixedRecovery.mixedSpec
+#print axioms KroneckerWitnessMixedRecovery.mixedSpec
+#check KroneckerWitnessMixedRetention.mixed_retains
+#print axioms KroneckerWitnessMixedRetention.mixed_retains
+#check KroneckerWitnessMixedRetention.original_mixed_deleted_bound
+#print axioms KroneckerWitnessMixedRetention.original_mixed_deleted_bound
+#check KroneckerWitnessMixedRetention.original_mixed_retains
+#print axioms KroneckerWitnessMixedRetention.original_mixed_retains
+#check KroneckerWitnessMixedSurplus.runMixed_surplus
+#print axioms KroneckerWitnessMixedSurplus.runMixed_surplus
+#check KroneckerWitnessPreparedMixedRecovery.preparedMixed_decode
+#print axioms KroneckerWitnessPreparedMixedRecovery.preparedMixed_decode
+#check KroneckerWitnessZeroMixed.zeroMixed
+#print axioms KroneckerWitnessZeroMixed.zeroMixed
+#check KroneckerWitnessZeroMixed.zeroMixed_recover
+#print axioms KroneckerWitnessZeroMixed.zeroMixed_recover
+#check KroneckerWitnessZeroMixedCount.zero_mixed_count
+#print axioms KroneckerWitnessZeroMixedCount.zero_mixed_count
+#check KroneckerWitnessZeroMixedCount.zero_mixed_real
+#print axioms KroneckerWitnessZeroMixedCount.zero_mixed_real
+#check KroneckerWitnessZeroMixedRecovery.zeroMixedSpec
+#print axioms KroneckerWitnessZeroMixedRecovery.zeroMixedSpec
+#check KroneckerWitnessZeroMixedRecovery.zeroMixed_decode
+#print axioms KroneckerWitnessZeroMixedRecovery.zeroMixed_decode
+#check KroneckerWrappedExchangeMap.exchangeMap_edges
+#print axioms KroneckerWrappedExchangeMap.exchangeMap_edges
+
+/-! Claims and proof invariants in the 148-page PDF. -/
+#check KroneckerRationalZeroIntercept.floor_eq
+#print axioms KroneckerRationalZeroIntercept.floor_eq
+#check KroneckerChainRecoveredSkeleton.recoveredSkeletonIso
+#print axioms KroneckerChainRecoveredSkeleton.recoveredSkeletonIso
+#check KroneckerShellTraceClaims.copyEntry
+#print axioms KroneckerShellTraceClaims.copyEntry
+#check KroneckerShellTraceClaims.rawStep_unique
+#print axioms KroneckerShellTraceClaims.rawStep_unique
+#check KroneckerShellTraceClaims.rawStep_copy
+#print axioms KroneckerShellTraceClaims.rawStep_copy
+#check KroneckerShellTraceClaims.trace_copy
+#print axioms KroneckerShellTraceClaims.trace_copy
+#check KroneckerShellTraceClaims.copied_precursor
+#print axioms KroneckerShellTraceClaims.copied_precursor
+#check KroneckerShellTraceClaims.connected_copy_boundary
+#print axioms KroneckerShellTraceClaims.connected_copy_boundary
+#check KroneckerRepairCounterInvariant.common_prefix_before_candidate
+#print axioms KroneckerRepairCounterInvariant.common_prefix_before_candidate
+#check KroneckerIntrinsicSkeletonIso.Connector
+#print axioms KroneckerIntrinsicSkeletonIso.Connector
+#check KroneckerIntrinsicSkeletonIso.Component
+#print axioms KroneckerIntrinsicSkeletonIso.Component
+#check KroneckerIntrinsicSkeletonIso.incidence
+#print axioms KroneckerIntrinsicSkeletonIso.incidence
+#check KroneckerIntrinsicSkeletonIso.connectorEquiv
+#print axioms KroneckerIntrinsicSkeletonIso.connectorEquiv
+#check KroneckerIntrinsicSkeletonIso.componentEquiv
+#print axioms KroneckerIntrinsicSkeletonIso.componentEquiv
+#check KroneckerIntrinsicSkeletonIso.incidence_transport
+#print axioms KroneckerIntrinsicSkeletonIso.incidence_transport
+#check KroneckerIntrinsicSkeletonIso.skeletonIso
+#print axioms KroneckerIntrinsicSkeletonIso.skeletonIso
+#check KroneckerIntrinsicSkeletonIso.connector_natural
+#print axioms KroneckerIntrinsicSkeletonIso.connector_natural
+#check KroneckerIntrinsicSkeletonIso.component_natural
+#print axioms KroneckerIntrinsicSkeletonIso.component_natural
+#check KroneckerIntrinsicSkeletonIso.chainComponentEquiv
+#print axioms KroneckerIntrinsicSkeletonIso.chainComponentEquiv
+#check KroneckerIntrinsicSkeletonIso.chain_component_label
+#print axioms KroneckerIntrinsicSkeletonIso.chain_component_label
+#check KroneckerIntrinsicSkeletonIso.chain_incidence
+#print axioms KroneckerIntrinsicSkeletonIso.chain_incidence
+#check KroneckerIntrinsicSkeletonIso.chainIntrinsicIso
+#print axioms KroneckerIntrinsicSkeletonIso.chainIntrinsicIso
+#check KroneckerIntrinsicSkeletonIso.inducedSkeletonIso
+#print axioms KroneckerIntrinsicSkeletonIso.inducedSkeletonIso
+#check KroneckerShellBoundaryClaims.boundary_state
+#print axioms KroneckerShellBoundaryClaims.boundary_state
+#check KroneckerShellBoundaryClaims.boundary_balance
+#print axioms KroneckerShellBoundaryClaims.boundary_balance
+#check KroneckerRepairCounterInvariant.length_of_no_candidate
+#print axioms KroneckerRepairCounterInvariant.length_of_no_candidate
+#check KroneckerRepairCounterInvariant.candidate_of_singleton
+#print axioms KroneckerRepairCounterInvariant.candidate_of_singleton
+#check KroneckerShellTraceClaims.boundary_trace
+#print axioms KroneckerShellTraceClaims.boundary_trace
+#check KroneckerShellTraceClaims.boundary_debt
+#print axioms KroneckerShellTraceClaims.boundary_debt
+#check KroneckerShellBoundaryClaims.boundaryIndex
+#print axioms KroneckerShellBoundaryClaims.boundaryIndex
+#check KroneckerShellBoundaryClaims.shell_prefix
+#print axioms KroneckerShellBoundaryClaims.shell_prefix
+#check KroneckerShellBoundaryClaims.shell_boundary_claims
+#print axioms KroneckerShellBoundaryClaims.shell_boundary_claims
+#check KroneckerReadableMain.semantic_main
+#print axioms KroneckerReadableMain.semantic_main
+#check KroneckerReadableMain.theorem_1_1
+#print axioms KroneckerReadableMain.theorem_1_1
+
+-- Proposition 2.35, Claim 2 (proof on p. 36). Incoming polynomials and the coefficient of t.
+#check KroneckerPublishedEnumerationApplication.incoming_coefficient
+#print axioms KroneckerPublishedEnumerationApplication.incoming_coefficient
+#check KroneckerPublishedEnumerationApplication.incoming_constant
+#print axioms KroneckerPublishedEnumerationApplication.incoming_constant
+#check KroneckerPublishedEnumerationApplication.incoming_degree_cutoff
+#print axioms KroneckerPublishedEnumerationApplication.incoming_degree_cutoff
+#check KroneckerManuscriptFrameDetails.incoming_specialization
+#print axioms KroneckerManuscriptFrameDetails.incoming_specialization
+#check KroneckerPublishedEnumerationApplication.incoming_partition_enumeration
+#print axioms KroneckerPublishedEnumerationApplication.incoming_partition_enumeration
+#check KroneckerManuscriptFrameDetails.weighted_wall_coefficient
+#print axioms KroneckerManuscriptFrameDetails.weighted_wall_coefficient
+
+-- Proposition 2.35. The stability test and the geometric comparison.
+#check KroneckerRWStabilityCriterion.imageSpan_le_iff
+#check KroneckerRWStabilityCriterion.pairStable_iff
+#check KroneckerRWStabilityCriterion.stable_iff
+#check KroneckerFiniteEnumerationSourceSplit.reineke_weist_theorem_12_1
+#check KroneckerFiniteEnumerationSourceSplit.finite_enumeration_from_sources
+#check BLMMRPrimitive.Flags.analytic_chamber_law
+#check BLMMRPrimitive.Flags.Tower.partial_covers
+#check BLMMRPrimitive.Flags.flag_comparison
+#check BLMMRPrimitive.canonical_primitive
+#check BLMMRPrimitive.primitive_coefficient
+#check KroneckerFiniteEnumerationSourceSplit.blmmr_first_coefficient
+#check KroneckerFiniteEnumerationSourceSplit.common_first_coefficient
+#check KroneckerFiniteCoefficientIntegration.finite_enumeration
+
+-- Lemma 7.79. Localization over word-cover translation classes.
+#check KroneckerPublishedInputBoundary.weist_localization
+#check WeistLocalization.canonical_finsum
+
+-- Lemma 2.28, Claim 1(a). Proof on pp. 24–25. Transport the initial grade and locate the first zero.
+#check KroneckerNaturalPathGradings.MaximalHShadowSubpath
+#print axioms KroneckerNaturalPathGradings.MaximalHShadowSubpath
+#check KroneckerNaturalPathGradings.NEReal_grade
+#print axioms KroneckerNaturalPathGradings.NEReal_grade
+#check KroneckerNaturalPathGradings.firstHShadow_NGrDiff_zero
+#print axioms KroneckerNaturalPathGradings.firstHShadow_NGrDiff_zero
+#check KroneckerNaturalPathGradings.firstH_ofBounded_iff
+#print axioms KroneckerNaturalPathGradings.firstH_ofBounded_iff
+#check KroneckerCompatibility.root_iff_first_vertical_return
+#print axioms KroneckerCompatibility.root_iff_first_vertical_return
+#check KroneckerPaperPathGradings.firstShadow_iff_first_vertical_equality
+#print axioms KroneckerPaperPathGradings.firstShadow_iff_first_vertical_equality
+#check KroneckerPaperPathGradings.firstShadow_predecessor_and_root
+#print axioms KroneckerPaperPathGradings.firstShadow_predecessor_and_root
+#check KroneckerNaturalPathGradings.shadow_geometric_nodes
+#print axioms KroneckerNaturalPathGradings.shadow_geometric_nodes
+
+-- Lemma 2.28, Claims 1(b) and 1(d). Proofs on p. 25. The first node spans the realization.
+#check KroneckerNaturalPathGradings.NEReal_shadow_nodes
+#print axioms KroneckerNaturalPathGradings.NEReal_shadow_nodes
+
+-- Lemma 2.28, Claim 1(c). Proof on p. 25. Transport the first closing to the ambient path.
+#check KroneckerNaturalPathGradings.node_first_shadow
+#print axioms KroneckerNaturalPathGradings.node_first_shadow
+#check KroneckerNaturalPathGradings.ordered_interval
+#print axioms KroneckerNaturalPathGradings.ordered_interval
+#check KroneckerNaturalPathGradings.ordered_differences
+#print axioms KroneckerNaturalPathGradings.ordered_differences
+#check KroneckerNaturalPathGradings.ambient_node_endpoint
+#print axioms KroneckerNaturalPathGradings.ambient_node_endpoint
+
+-- Lemma 2.28, Claim 2. Proof on pp. 25–26. Prove both directions of the node balance criterion.
+#check KroneckerNaturalPathGradings.NEReal_shadow_balance_iff
+#print axioms KroneckerNaturalPathGradings.NEReal_shadow_balance_iff
+#check KroneckerNaturalPathGradings.NEReal_shadow_compatible_of_balance
+#print axioms KroneckerNaturalPathGradings.NEReal_shadow_compatible_of_balance
+#check KroneckerNaturalPathGradings.first_crossing_witness
+#print axioms KroneckerNaturalPathGradings.first_crossing_witness
+#check KroneckerNaturalPathGradings.first_failure_no_witness
+#print axioms KroneckerNaturalPathGradings.first_failure_no_witness
+#check KroneckerNaturalPathGradings.NEReal_shadow_balance_of_compatible
+#print axioms KroneckerNaturalPathGradings.NEReal_shadow_balance_of_compatible
+
+-- Lemma 2.28, Claims 3(a) and 3(b). Proofs on p. 26. Zero extension and restriction.
+#check KroneckerNaturalPathGradings.zeroExtension_compatible_iff_connected
+#print axioms KroneckerNaturalPathGradings.zeroExtension_compatible_iff_connected
+#check KroneckerNaturalPathGradings.NEReal_shadow_connected
+#print axioms KroneckerNaturalPathGradings.NEReal_shadow_connected
+
+-- Proposition 2.35, Claim 2. Determine the least target of a source subspace.
+#print axioms KroneckerRWStabilityCriterion.imageSpan_le_iff
+
+-- Proposition 2.35, Claim 2. Use a hyperplane to exclude a proper target for the full source.
+#print axioms KroneckerRWStabilityCriterion.pairStable_iff
+#print axioms KroneckerRWStabilityCriterion.stable_iff
+
+-- Lemma 5.10, Claim 2. Increase the selected run by one.
+#check KroneckerAsymmetricRunRise.asymmetric_run_rise
+#print axioms KroneckerAsymmetricRunRise.asymmetric_run_rise
+
+-- Lemma 5.10, Claim 2. Complete and iterate the period extension.
+#check KroneckerPeriodRunRise.period_run_rise
+#print axioms KroneckerPeriodRunRise.period_run_rise
+#check KroneckerPeriodMarkerRaise.period_marker_raise
+#print axioms KroneckerPeriodMarkerRaise.period_marker_raise
+
+-- Lemma 7.49, Claim 1. Identify deleted leaves with vacant slots.
+#check KroneckerRetainedVacantSlots.actualSlotLeafEquiv
+#print axioms KroneckerRetainedVacantSlots.actualSlotLeafEquiv
+
+-- Lemma 7.49, Claim 1. Extend a retained isomorphism uniquely.
+#check KroneckerReflectionFaithfulness.recoverIso
+#print axioms KroneckerReflectionFaithfulness.recoverIso
+#check KroneckerReflectionNaturality.reflectionIsoEquiv
+#print axioms KroneckerReflectionNaturality.reflectionIsoEquiv
+
+-- Lemma 7.51, Claim 2. Identify the derivatives for distinct colors.
+#check KroneckerActualPairCountSeries.source_mark_distinct_uniform
+#print axioms KroneckerActualPairCountSeries.source_mark_distinct_uniform
+
+-- Lemma 7.51, Claim 2. Solve for the two marked series and count equal colors.
+#check KroneckerTwoMarkRationalSeries.two_mark_cleared_formulas
+#print axioms KroneckerTwoMarkRationalSeries.two_mark_cleared_formulas
+#check KroneckerReflectedPairSlotCounts.reflected_same_slot_count
+#print axioms KroneckerReflectedPairSlotCounts.reflected_same_slot_count
+
+-- Lemma 7.51, Claim 3. Count ordered marks by a derivative coefficient.
+#check KroneckerActualPairCountSeries.source_mark_pair_count
+#print axioms KroneckerActualPairCountSeries.source_mark_pair_count
+
+-- Lemma 7.51, Claim 3. Compare the two slot counts.
+#check KroneckerReflectedPairSlotCounts.pair_slot_cardinality
+#print axioms KroneckerReflectedPairSlotCounts.pair_slot_cardinality
+#check KroneckerReflectedPairSlotCounts.reflected_slot_pair_ratio
+#print axioms KroneckerReflectedPairSlotCounts.reflected_slot_pair_ratio
+#check KroneckerReflectedPairSlotCounts.reflected_slot_pair_comparison
+#print axioms KroneckerReflectedPairSlotCounts.reflected_slot_pair_comparison
+
+-- Lemma 7.65, Claim 1. Glue the isomorphisms for the chosen representatives.
+#check KroneckerActualGluedColorTransport.actualGluedIso
+#print axioms KroneckerActualGluedColorTransport.actualGluedIso
+
+-- Lemma 7.65, Claim 1. Preserve dimensions and identify the support classes.
+#check KroneckerDimensionedChainGluing.dimensioned_representative_independence
+#print axioms KroneckerDimensionedChainGluing.dimensioned_representative_independence
+#check KroneckerManuscriptCountedRepresentatives.SuppClassMap_independent
+#print axioms KroneckerManuscriptCountedRepresentatives.SuppClassMap_independent
+
+-- Lemma 7.72, Claim 1. Construct the lift on vertices and arrows.
+#check KroneckerOrientedTypedTreeLift.liftMap
+#print axioms KroneckerOrientedTypedTreeLift.liftMap
+
+-- Lemma 7.72, Claim 1. Check incidence, sides and colors and fix the root.
+#check KroneckerOrientedTypedTreeLift.liftVertex_arrow
+#print axioms KroneckerOrientedTypedTreeLift.liftVertex_arrow
+#check KroneckerOrientedTypedTreeLift.liftVertex_parity
+#print axioms KroneckerOrientedTypedTreeLift.liftVertex_parity
+#check KroneckerArbitraryCoverTreeEmbedding.unique_embedding
+#print axioms KroneckerArbitraryCoverTreeEmbedding.unique_embedding
+
+-- Lemma 7.79, Claim 1. Transport stability under translation.
+#check KroneckerWeistStableTranslation.translated_stability
+#print axioms KroneckerWeistStableTranslation.translated_stability
+
+-- Lemma 7.79, Claim 1. Identify stable orbit spaces on the support.
+#check KroneckerWeistOrbitTopology.translationHomeomorph
+#print axioms KroneckerWeistOrbitTopology.translationHomeomorph
+#check KroneckerWeistOrbitTopology.embeddingHomeomorph
+#print axioms KroneckerWeistOrbitTopology.embeddingHomeomorph
+#check KroneckerArbitraryCoverLocalization.representativeHomeomorph
+#print axioms KroneckerArbitraryCoverLocalization.representativeHomeomorph
+
+-- Corollary 8.5, Claim 1. Eventual positivity for the sequence with r n = kₙ.
+#check KroneckerScopedDeleteActualCentral.eventually_positive
+#print axioms KroneckerScopedDeleteActualCentral.eventually_positive
+
+-- Corollary 10.14, p. 214. Use the admissible sequence a = n + 1 and b = a + 1.
+#check KroneckerManuscriptCorollaries.adjacentDimension
+#print axioms KroneckerManuscriptCorollaries.adjacentDimension
+#check KroneckerManuscriptCorollaries.adjacentDimension_height
+#print axioms KroneckerManuscriptCorollaries.adjacentDimension_height
+#check KroneckerManuscriptCorollaries.adjacentDimension_slope
+#print axioms KroneckerManuscriptCorollaries.adjacentDimension_slope
+
+-- Lean derives the adjacent limit in Weist, Theorem 6.6, using the finite formula at d = a.
+#check WeistAdjacent.weist_adjacent
+#print axioms WeistAdjacent.weist_adjacent
+#check KroneckerReadableMain.adjacent
+#print axioms KroneckerReadableMain.adjacent
+#check KroneckerAffineBinomialLimit.affine_binomial_limit
+#print axioms KroneckerAffineBinomialLimit.affine_binomial_limit
+
+-- After division by a, the logarithm of the prefactor tends to zero.
+#check KroneckerAdjacentLogIdentity.adjacent_log_identity
+#print axioms KroneckerAdjacentLogIdentity.adjacent_log_identity
+#check KroneckerLogAffineSublinear.log_affine_sublinear
+#print axioms KroneckerLogAffineSublinear.log_affine_sublinear
+
+-- Identify the adjacent limit with the joint limit at slope one.
+#check KroneckerAdjacentParameters.adjacent_parameter_difference
+#print axioms KroneckerAdjacentParameters.adjacent_parameter_difference
+#check KroneckerAdjacentLogLimit.adjacent_log_limit
+#print axioms KroneckerAdjacentLogLimit.adjacent_log_limit
+#check KroneckerScopedPublishedAdjacent.adjacent_limit
+#print axioms KroneckerScopedPublishedAdjacent.adjacent_limit
+#check KroneckerManuscriptCorollaries.profile_central_value
+#print axioms KroneckerManuscriptCorollaries.profile_central_value
+#check KroneckerManuscriptCorollaries.central_joint_limit
+#print axioms KroneckerManuscriptCorollaries.central_joint_limit
+#check KroneckerManuscriptCorollaries.central_value_formula
+#print axioms KroneckerManuscriptCorollaries.central_value_formula

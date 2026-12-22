@@ -1,0 +1,404 @@
+import KroneckerGeometricExampleClaims
+import KroneckerCanonicalClaimDetails
+import KroneckerBoundedMechanicalEdits
+import KroneckerIntermediateLemmas
+import KroneckerManuscriptGluingStability
+import KroneckerGeometricCounts
+import KroneckerManuscriptCurrentExamples
+import KroneckerExampleIrrationalEdits
+import KroneckerExampleEntropyBound
+import KroneckerExampleTree
+import KroneckerExampleTreeFlow
+import KroneckerExampleZeroSum
+import KroneckerExampleCentralDeletion
+import KroneckerExampleRemainingDetails
+
+/-! Kernel axiom audit of concrete proofs for all eleven current examples.
+The fixed Euler and profile bounds use only the standard Lean axioms.
+See audit/example-checks-20261202/examples.json for the assertion inventory. -/
+
+/-! Example 2.5 (`ex:colored-balance`, p. 6). -/
+#check KroneckerManuscriptExamples.balanceColors
+#print axioms KroneckerManuscriptExamples.balanceColors
+#check KroneckerManuscriptExamples.example_boundary_balances
+#print axioms KroneckerManuscriptExamples.example_boundary_balances
+#check KroneckerManuscriptExamples.example_edge_balances
+#print axioms KroneckerManuscriptExamples.example_edge_balances
+#check KroneckerGeometricExampleClaims.balance_input_table
+#print axioms KroneckerGeometricExampleClaims.balance_input_table
+
+/-! Example 2.11 (`ex:horizontal-predecessor`, p. 9). -/
+#check KroneckerManuscriptExamples.example_predecessor_valid
+#print axioms KroneckerManuscriptExamples.example_predecessor_valid
+#check KroneckerManuscriptExamples.example_predecessor_values
+#print axioms KroneckerManuscriptExamples.example_predecessor_values
+#check KroneckerGeometricExampleClaims.precursor_input_table
+#print axioms KroneckerGeometricExampleClaims.precursor_input_table
+
+/-! Example 2.36 (`ex:small-frame`, p. 37). -/
+#check KroneckerExample25.count
+#print axioms KroneckerExample25.count
+#check KroneckerExample25.euler
+#print axioms KroneckerExample25.euler
+#check KroneckerExample25.frame_word
+#print axioms KroneckerExample25.frame_word
+#check KroneckerExample25.geometric_count
+#print axioms KroneckerExample25.geometric_count
+#check KroneckerExample25.grading_classification
+#print axioms KroneckerExample25.grading_classification
+#check KroneckerExample25.node_classification
+#print axioms KroneckerExample25.node_classification
+#check KroneckerExample25.three_arrow_count
+#print axioms KroneckerExample25.three_arrow_count
+#check KroneckerManuscriptCurrentExamples.frame_two_five
+#print axioms KroneckerManuscriptCurrentExamples.frame_two_five
+#check KroneckerManuscriptCurrentExamples.frame_rows_connected
+#print axioms KroneckerManuscriptCurrentExamples.frame_rows_connected
+#check KroneckerExampleRemainingDetails.small_frame_geometry
+#print axioms KroneckerExampleRemainingDetails.small_frame_geometry
+#check KroneckerExampleRemainingDetails.small_frame_euler
+#print axioms KroneckerExampleRemainingDetails.small_frame_euler
+#check KroneckerGeometricExampleClaims.frame_figure
+#print axioms KroneckerGeometricExampleClaims.frame_figure
+#check KroneckerGeometricExampleClaims.frame_binomials
+#print axioms KroneckerGeometricExampleClaims.frame_binomials
+#check KroneckerGeometricExampleClaims.frame_table_rows
+#print axioms KroneckerGeometricExampleClaims.frame_table_rows
+
+/-! Example 3.9 (`ex:shell-preserving-draining`, p. 44). -/
+#check KroneckerManuscriptCurrentExamples.shell_input_connected
+#print axioms KroneckerManuscriptCurrentExamples.shell_input_connected
+#check KroneckerManuscriptCurrentExamples.shell_input_balances
+#print axioms KroneckerManuscriptCurrentExamples.shell_input_balances
+#check KroneckerManuscriptCurrentExamples.shell_grades
+#print axioms KroneckerManuscriptCurrentExamples.shell_grades
+#check KroneckerManuscriptCurrentExamples.shell_preserving_connected
+#print axioms KroneckerManuscriptCurrentExamples.shell_preserving_connected
+#check KroneckerManuscriptCurrentExamples.shell_draining_connected
+#print axioms KroneckerManuscriptCurrentExamples.shell_draining_connected
+#check KroneckerExampleRemainingDetails.shellWord
+#print axioms KroneckerExampleRemainingDetails.shellWord
+#check KroneckerExampleRemainingDetails.shellPrecursor
+#print axioms KroneckerExampleRemainingDetails.shellPrecursor
+#check KroneckerExampleRemainingDetails.shell_precursor_valid
+#print axioms KroneckerExampleRemainingDetails.shell_precursor_valid
+#check KroneckerExampleRemainingDetails.shell_precursor_values
+#print axioms KroneckerExampleRemainingDetails.shell_precursor_values
+#check KroneckerExampleRemainingDetails.shell_node
+#print axioms KroneckerExampleRemainingDetails.shell_node
+#check KroneckerExampleRemainingDetails.shell_edge_balances
+#print axioms KroneckerExampleRemainingDetails.shell_edge_balances
+#check KroneckerExampleRemainingDetails.shell_geometry
+#print axioms KroneckerExampleRemainingDetails.shell_geometry
+#check KroneckerExampleRemainingDetails.shell_node_full
+#print axioms KroneckerExampleRemainingDetails.shell_node_full
+#check KroneckerGeometricExampleClaims.input_arithmetic
+#print axioms KroneckerGeometricExampleClaims.input_arithmetic
+#check KroneckerGeometricExampleClaims.shell_figure_labels
+#print axioms KroneckerGeometricExampleClaims.shell_figure_labels
+
+/-! Example 5.5 (`ex:rational-run-five-thirds`, p. 77). -/
+#check KroneckerManuscriptCurrentNotation.RatRunLen_five_three
+#print axioms KroneckerManuscriptCurrentNotation.RatRunLen_five_three
+#check KroneckerManuscriptCurrentExamples.rational_intercept_table
+#print axioms KroneckerManuscriptCurrentExamples.rational_intercept_table
+#check KroneckerExampleRemainingDetails.rational_slope_range
+#print axioms KroneckerExampleRemainingDetails.rational_slope_range
+#check KroneckerExampleRemainingDetails.rational_rotations
+#print axioms KroneckerExampleRemainingDetails.rational_rotations
+#check KroneckerExampleRemainingDetails.rational_endpoints
+#print axioms KroneckerExampleRemainingDetails.rational_endpoints
+#check KroneckerExampleRemainingDetails.rational_floor_table
+#print axioms KroneckerExampleRemainingDetails.rational_floor_table
+#check KroneckerExampleRemainingDetails.rational_figure_vertices
+#print axioms KroneckerExampleRemainingDetails.rational_figure_vertices
+#check KroneckerExampleRemainingDetails.rational_difference
+#print axioms KroneckerExampleRemainingDetails.rational_difference
+
+/-! Example 6.1 (`ex:irrational-two-run-edits`, p. 86). -/
+#check KroneckerExampleIrrationalEdits.sqrt_prefix
+#print axioms KroneckerExampleIrrationalEdits.sqrt_prefix
+#check KroneckerExampleIrrationalEdits.rational_prefix
+#print axioms KroneckerExampleIrrationalEdits.rational_prefix
+#check KroneckerExampleIrrationalEdits.sqrt_runs
+#print axioms KroneckerExampleIrrationalEdits.sqrt_runs
+#check KroneckerExampleIrrationalEdits.rational_runs
+#print axioms KroneckerExampleIrrationalEdits.rational_runs
+#check KroneckerExampleIrrationalEdits.edit_count
+#print axioms KroneckerExampleIrrationalEdits.edit_count
+#check KroneckerExampleIrrationalEdits.legal_lengths
+#print axioms KroneckerExampleIrrationalEdits.legal_lengths
+#check KroneckerExampleIrrationalEdits.insertion
+#print axioms KroneckerExampleIrrationalEdits.insertion
+#check KroneckerExampleIrrationalEdits.twentieth_vertical
+#print axioms KroneckerExampleIrrationalEdits.twentieth_vertical
+#check KroneckerExampleIrrationalEdits.twentieth_endpoints
+#print axioms KroneckerExampleIrrationalEdits.twentieth_endpoints
+#check KroneckerExampleIrrationalEdits.eighth_run
+#print axioms KroneckerExampleIrrationalEdits.eighth_run
+#check KroneckerExampleIrrationalEdits.deletion
+#print axioms KroneckerExampleIrrationalEdits.deletion
+#check KroneckerExampleIrrationalEdits.endpoints
+#print axioms KroneckerExampleIrrationalEdits.endpoints
+#check KroneckerExampleIrrationalEdits.edit_breakdown
+#print axioms KroneckerExampleIrrationalEdits.edit_breakdown
+#check KroneckerExampleIrrationalEdits.panel_vertices
+#print axioms KroneckerExampleIrrationalEdits.panel_vertices
+#check KroneckerExampleIrrationalEdits.edited_run_table
+#print axioms KroneckerExampleIrrationalEdits.edited_run_table
+
+/-! Example 7.34 (`ex:zero-sum-two-sinks`, p. 113). -/
+#check KroneckerExampleTree.incidence
+#print axioms KroneckerExampleTree.incidence
+#check KroneckerExampleTree.source_degree
+#print axioms KroneckerExampleTree.source_degree
+#check KroneckerExampleTree.sink_degree
+#print axioms KroneckerExampleTree.sink_degree
+#check KroneckerExampleTree.connected
+#print axioms KroneckerExampleTree.connected
+#check KroneckerExampleTree.tree
+#print axioms KroneckerExampleTree.tree
+#check KroneckerExampleZeroSum.color
+#print axioms KroneckerExampleZeroSum.color
+#check KroneckerExampleZeroSum.T
+#print axioms KroneckerExampleZeroSum.T
+#check KroneckerExampleZeroSum.colors
+#print axioms KroneckerExampleZeroSum.colors
+#check KroneckerExampleZeroSum.v
+#print axioms KroneckerExampleZeroSum.v
+#check KroneckerExampleZeroSum.internal_only
+#print axioms KroneckerExampleZeroSum.internal_only
+#check KroneckerExampleZeroSum.arrow
+#print axioms KroneckerExampleZeroSum.arrow
+#check KroneckerExampleZeroSum.arrows_exhaustive
+#print axioms KroneckerExampleZeroSum.arrows_exhaustive
+#check KroneckerExampleZeroSum.arrow_endpoints
+#print axioms KroneckerExampleZeroSum.arrow_endpoints
+#check KroneckerExampleZeroSum.arrow_colors
+#print axioms KroneckerExampleZeroSum.arrow_colors
+#check KroneckerExampleZeroSum.neighborEquiv
+#print axioms KroneckerExampleZeroSum.neighborEquiv
+#check KroneckerExampleZeroSum.point
+#print axioms KroneckerExampleZeroSum.point
+#check KroneckerExampleZeroSum.arrow_maps
+#print axioms KroneckerExampleZeroSum.arrow_maps
+#check KroneckerExampleZeroSum.coordinates
+#print axioms KroneckerExampleZeroSum.coordinates
+#check KroneckerExampleZeroSum.data
+#print axioms KroneckerExampleZeroSum.data
+#check KroneckerExampleZeroSum.source_dimension
+#print axioms KroneckerExampleZeroSum.source_dimension
+#check KroneckerExampleZeroSum.sink_dimension
+#print axioms KroneckerExampleZeroSum.sink_dimension
+#check KroneckerExampleZeroSum.source_dim
+#print axioms KroneckerExampleZeroSum.source_dim
+#check KroneckerExampleZeroSum.sink_dim
+#print axioms KroneckerExampleZeroSum.sink_dim
+#check KroneckerExampleZeroSum.total_dimension
+#print axioms KroneckerExampleZeroSum.total_dimension
+#check KroneckerExampleZeroSum.subrepBlock
+#print axioms KroneckerExampleZeroSum.subrepBlock
+#check KroneckerExampleZeroSum.subrep_source_dim
+#print axioms KroneckerExampleZeroSum.subrep_source_dim
+#check KroneckerExampleZeroSum.subrep_sink_dim
+#print axioms KroneckerExampleZeroSum.subrep_sink_dim
+#check KroneckerExampleZeroSum.stability
+#print axioms KroneckerExampleZeroSum.stability
+#check KroneckerExampleZeroSum.vacant_at_sink
+#print axioms KroneckerExampleZeroSum.vacant_at_sink
+#check KroneckerExampleZeroSum.vacant_slots
+#print axioms KroneckerExampleZeroSum.vacant_slots
+#check KroneckerExampleZeroSum.leaves_and_slots
+#print axioms KroneckerExampleZeroSum.leaves_and_slots
+#check KroneckerExampleZeroSum.tree_figure_counts
+#print axioms KroneckerExampleZeroSum.tree_figure_counts
+#check KroneckerExampleZeroSum.tree_figure_colors
+#print axioms KroneckerExampleZeroSum.tree_figure_colors
+
+/-! Example 7.38 (`ex:tree-flow-cut`, p. 116). -/
+#check KroneckerExampleTreeFlow.alpha
+#print axioms KroneckerExampleTreeFlow.alpha
+#check KroneckerExampleTreeFlow.xi
+#print axioms KroneckerExampleTreeFlow.xi
+#check KroneckerExampleTreeFlow.flow
+#print axioms KroneckerExampleTreeFlow.flow
+#check KroneckerExampleTreeFlow.balance
+#print axioms KroneckerExampleTreeFlow.balance
+#check KroneckerExampleTreeFlow.flow_table
+#print axioms KroneckerExampleTreeFlow.flow_table
+#check KroneckerExampleTreeFlow.flow_equations
+#print axioms KroneckerExampleTreeFlow.flow_equations
+#check KroneckerExampleTreeFlow.flow_positive
+#print axioms KroneckerExampleTreeFlow.flow_positive
+#check KroneckerExampleTreeFlow.unique_flow
+#print axioms KroneckerExampleTreeFlow.unique_flow
+#check KroneckerExampleTreeFlow.flow_is_unique
+#print axioms KroneckerExampleTreeFlow.flow_is_unique
+#check KroneckerExampleTreeFlow.cut_sources
+#print axioms KroneckerExampleTreeFlow.cut_sources
+#check KroneckerExampleTreeFlow.cut_sinks
+#print axioms KroneckerExampleTreeFlow.cut_sinks
+#check KroneckerExampleTreeFlow.source_closed
+#print axioms KroneckerExampleTreeFlow.source_closed
+#check KroneckerExampleTreeFlow.cut_formula
+#print axioms KroneckerExampleTreeFlow.cut_formula
+#check KroneckerExampleTreeFlow.cut_value_and_positive
+#print axioms KroneckerExampleTreeFlow.cut_value_and_positive
+#check KroneckerExampleTreeFlow.flow_arithmetic
+#print axioms KroneckerExampleTreeFlow.flow_arithmetic
+#check KroneckerExampleTreeFlow.flow_figure_labels
+#print axioms KroneckerExampleTreeFlow.flow_figure_labels
+
+/-! Example 8.4 (`ex:central-one-deletion`, p. 169). -/
+#check KroneckerExampleCentralDeletion.parameters
+#print axioms KroneckerExampleCentralDeletion.parameters
+#check KroneckerExampleCentralDeletion.frame_parameters
+#print axioms KroneckerExampleCentralDeletion.frame_parameters
+#check KroneckerExampleCentralDeletion.floor_table
+#print axioms KroneckerExampleCentralDeletion.floor_table
+#check KroneckerExampleCentralDeletion.runs
+#print axioms KroneckerExampleCentralDeletion.runs
+#check KroneckerExampleCentralDeletion.U
+#print axioms KroneckerExampleCentralDeletion.U
+#check KroneckerExampleCentralDeletion.frame_word
+#print axioms KroneckerExampleCentralDeletion.frame_word
+#check KroneckerExampleCentralDeletion.unique_long_run
+#print axioms KroneckerExampleCentralDeletion.unique_long_run
+#check KroneckerExampleCentralDeletion.seventhEdge
+#print axioms KroneckerExampleCentralDeletion.seventhEdge
+#check KroneckerExampleCentralDeletion.seventh_vertical
+#print axioms KroneckerExampleCentralDeletion.seventh_vertical
+#check KroneckerExampleCentralDeletion.seventh_endpoints
+#print axioms KroneckerExampleCentralDeletion.seventh_endpoints
+#check KroneckerExampleCentralDeletion.third_run
+#print axioms KroneckerExampleCentralDeletion.third_run
+#check KroneckerExampleCentralDeletion.deletion
+#print axioms KroneckerExampleCentralDeletion.deletion
+#check KroneckerExampleCentralDeletion.deletion_parameters
+#print axioms KroneckerExampleCentralDeletion.deletion_parameters
+#check KroneckerExampleCentralDeletion.count_bound
+#print axioms KroneckerExampleCentralDeletion.count_bound
+#check KroneckerExampleCentralDeletion.proposition_hypotheses
+#print axioms KroneckerExampleCentralDeletion.proposition_hypotheses
+#check KroneckerExampleCentralDeletion.adjacent_frame
+#print axioms KroneckerExampleCentralDeletion.adjacent_frame
+#check KroneckerExampleCentralDeletion.input_dictionary
+#print axioms KroneckerExampleCentralDeletion.input_dictionary
+#check KroneckerExampleCentralDeletion.target_dictionary
+#print axioms KroneckerExampleCentralDeletion.target_dictionary
+#check KroneckerExampleCentralDeletion.euler_bound
+#print axioms KroneckerExampleCentralDeletion.euler_bound
+#check KroneckerExampleCentralDeletion.adjacent_value
+#print axioms KroneckerExampleCentralDeletion.adjacent_value
+#check KroneckerExampleCentralDeletion.weighted_adjacent_value
+#print axioms KroneckerExampleCentralDeletion.weighted_adjacent_value
+#check KroneckerExampleCentralDeletion.explicit_euler_bound
+#print axioms KroneckerExampleCentralDeletion.explicit_euler_bound
+#check KroneckerExampleCentralDeletion.canonical_frames
+#print axioms KroneckerExampleCentralDeletion.canonical_frames
+#check KroneckerExampleCentralDeletion.deletion_figure_labels
+#print axioms KroneckerExampleCentralDeletion.deletion_figure_labels
+#check KroneckerExampleCentralDeletion.deletion_arithmetic
+#print axioms KroneckerExampleCentralDeletion.deletion_arithmetic
+#check KroneckerExampleCentralDeletion.adjacent_multiplier
+#print axioms KroneckerExampleCentralDeletion.adjacent_multiplier
+
+/-! Example 9.16 (`ex:binary-two-exchanges`, p. 187). -/
+#check KroneckerManuscriptCurrentExamples.binary_run_words
+#print axioms KroneckerManuscriptCurrentExamples.binary_run_words
+#check KroneckerManuscriptCurrentExamples.binary_prefix_discrepancies
+#print axioms KroneckerManuscriptCurrentExamples.binary_prefix_discrepancies
+#check KroneckerManuscriptCurrentExamples.binary_prefix_areas
+#print axioms KroneckerManuscriptCurrentExamples.binary_prefix_areas
+#check KroneckerManuscriptCurrentExamples.binary_two_exchanges
+#print axioms KroneckerManuscriptCurrentExamples.binary_two_exchanges
+#check KroneckerManuscriptCurrentExamples.binary_endpoints
+#print axioms KroneckerManuscriptCurrentExamples.binary_endpoints
+#check KroneckerExampleRemainingDetails.binary_geometric_exchanges
+#print axioms KroneckerExampleRemainingDetails.binary_geometric_exchanges
+#check KroneckerExampleRemainingDetails.binary_lengths
+#print axioms KroneckerExampleRemainingDetails.binary_lengths
+#check KroneckerExampleRemainingDetails.binary_figure_labels
+#print axioms KroneckerExampleRemainingDetails.binary_figure_labels
+
+/-! Example 10.13 (`ex:upper-bound-four-half`, p. 213). -/
+#check KroneckerExampleEntropyBound.roots
+#print axioms KroneckerExampleEntropyBound.roots
+#check KroneckerExampleEntropyBound.half_interior
+#print axioms KroneckerExampleEntropyBound.half_interior
+#check KroneckerExampleEntropyBound.two_interior
+#print axioms KroneckerExampleEntropyBound.two_interior
+#check KroneckerExampleEntropyBound.specified_word
+#print axioms KroneckerExampleEntropyBound.specified_word
+#check KroneckerExampleEntropyBound.principal_slope
+#print axioms KroneckerExampleEntropyBound.principal_slope
+#check KroneckerExampleEntropyBound.scale_value
+#print axioms KroneckerExampleEntropyBound.scale_value
+#check KroneckerExampleEntropyBound.entropy_expansion
+#print axioms KroneckerExampleEntropyBound.entropy_expansion
+#check KroneckerExampleEntropyBound.entropy_value
+#print axioms KroneckerExampleEntropyBound.entropy_value
+#check KroneckerExampleEntropyBound.quadratics
+#print axioms KroneckerExampleEntropyBound.quadratics
+#check KroneckerExampleEntropyBound.normalized_bound_value
+#print axioms KroneckerExampleEntropyBound.normalized_bound_value
+#check KroneckerExampleEntropyBound.profile_upper_bound
+#print axioms KroneckerExampleEntropyBound.profile_upper_bound
+#check KroneckerExampleRemainingDetails.exchange_flag_and_slope
+#print axioms KroneckerExampleRemainingDetails.exchange_flag_and_slope
+#check KroneckerExampleRemainingDetails.endpoint_ratio
+#print axioms KroneckerExampleRemainingDetails.endpoint_ratio
+#check KroneckerExampleRemainingDetails.iteration_threshold
+#print axioms KroneckerExampleRemainingDetails.iteration_threshold
+#check KroneckerExampleRemainingDetails.iteration_count
+#print axioms KroneckerExampleRemainingDetails.iteration_count
+#check KroneckerExampleRemainingDetails.iteration_slope_and_reflection_flag
+#print axioms KroneckerExampleRemainingDetails.iteration_slope_and_reflection_flag
+#check KroneckerExampleRemainingDetails.slope_matrix
+#print axioms KroneckerExampleRemainingDetails.slope_matrix
+#check KroneckerExampleRemainingDetails.matrix_action
+#print axioms KroneckerExampleRemainingDetails.matrix_action
+#check KroneckerExampleRemainingDetails.iteration_arithmetic
+#print axioms KroneckerExampleRemainingDetails.iteration_arithmetic
+#check KroneckerExampleRemainingDetails.matrix_powers
+#print axioms KroneckerExampleRemainingDetails.matrix_powers
+#check KroneckerExampleEntropyBound.entropy_terms
+#print axioms KroneckerExampleEntropyBound.entropy_terms
+#check KroneckerExampleEntropyBound.scaled_profile_chain
+#print axioms KroneckerExampleEntropyBound.scaled_profile_chain
+
+#check KroneckerGeometricExampleClaims.U
+#print axioms KroneckerGeometricExampleClaims.U
+
+#check KroneckerGeometricExampleClaims.g
+#print axioms KroneckerGeometricExampleClaims.g
+
+#check KroneckerGeometricExampleClaims.precursor_example
+#print axioms KroneckerGeometricExampleClaims.precursor_example
+
+#check KroneckerManuscriptCanonicalFrame.frame_2_5
+#print axioms KroneckerManuscriptCanonicalFrame.frame_2_5
+
+#check KroneckerGeometricExampleClaims.X
+#print axioms KroneckerGeometricExampleClaims.X
+
+#check KroneckerGeometricExampleClaims.f
+#print axioms KroneckerGeometricExampleClaims.f
+
+#check KroneckerGeometricExampleClaims.input_connected
+#print axioms KroneckerGeometricExampleClaims.input_connected
+
+#check KroneckerGeometricExampleClaims.input_balances
+#print axioms KroneckerGeometricExampleClaims.input_balances
+
+#check KroneckerGeometricExampleClaims.input_edges
+#print axioms KroneckerGeometricExampleClaims.input_edges
+
+#check KroneckerGeometricExampleClaims.input_node
+#print axioms KroneckerGeometricExampleClaims.input_node
+
+#check KroneckerGeometricExampleClaims.shell_outputs
+#print axioms KroneckerGeometricExampleClaims.shell_outputs
+
+#check KroneckerManuscriptQuiverDefinitions.exchange_prefix_values
+#print axioms KroneckerManuscriptQuiverDefinitions.exchange_prefix_values

@@ -1,0 +1,2 @@
+import KroneckerAlgebraic.NodeCompletion
+#print axioms KroneckerAlgebraic.partial_complete_iff

@@ -1,0 +1,62 @@
+import KroneckerBLMMRPrimitiveChecks
+import KroneckerAnalyticMain
+import KroneckerManuscriptEnvelope
+import KroneckerSharpRationalEuler
+import KroneckerCurrentLimitStatements
+import KroneckerArbitraryCoverLocalization
+import KroneckerManuscriptRepresentativeLocalization
+import KroneckerExplicitFiniteBound
+
+/-! Fixed-family versions of the Euler bounds, localization formulas and
+limit statements used for Theorem 1.1. The coefficient identity and the three versions
+of Theorem 1.1 use only the standard Lean axioms. -/
+#check KroneckerSharpRationalEuler.upper_euler
+#print axioms KroneckerSharpRationalEuler.upper_euler
+#check KroneckerSharpRationalEuler.lower_euler
+#print axioms KroneckerSharpRationalEuler.lower_euler
+#check KroneckerManuscriptLimitStatements.irrational_manuscript
+#print axioms KroneckerManuscriptLimitStatements.irrational_manuscript
+#check KroneckerCurrentLimitStatements.central_lower_finite
+#print axioms KroneckerCurrentLimitStatements.central_lower_finite
+#check KroneckerCurrentLimitStatements.central_finite_comparison
+#print axioms KroneckerCurrentLimitStatements.central_finite_comparison
+#check KroneckerArbitraryCoverLocalization.fixed_localization_sum
+#print axioms KroneckerArbitraryCoverLocalization.fixed_localization_sum
+#check KroneckerArbitraryCoverLocalization.fixed_cover_euler_ge_one
+#print axioms KroneckerArbitraryCoverLocalization.fixed_cover_euler_ge_one
+#check KroneckerExplicitFiniteBound.finite_endpoint
+#print axioms KroneckerExplicitFiniteBound.finite_endpoint
+#check KroneckerManuscriptRepresentativeLocalization.representative_localization
+#print axioms KroneckerManuscriptRepresentativeLocalization.representative_localization
+#check KroneckerManuscriptRepresentativeLocalization.cover_localization_manuscript
+#print axioms KroneckerManuscriptRepresentativeLocalization.cover_localization_manuscript
+
+-- Theorem 1.1, its components and the quantitative corollaries.
+#print axioms KroneckerReadableMain.main
+#print axioms KroneckerReadableMain.semantic_main
+#print axioms KroneckerReadableMain.semantic_properties
+#print axioms KroneckerReadableMain.theorem_1_1
+#print axioms KroneckerManuscriptCorollaries.profile_envelope
+#print axioms KroneckerManuscriptCorollaries.profile_entropy_envelope
+#print axioms KroneckerManuscriptCorollaries.central_value_formula
+
+#print axioms KroneckerReadableMain.theorem_1_1_analytic
+#print axioms KroneckerReadableMain.theorem_1_1_projPoints
+
+-- The flag proof, the public coefficient theorems and the two test values.
+#print axioms BLMMRPrimitive.Flags.flag_comparison
+#print axioms BLMMRPrimitive.canonical_primitive
+#print axioms BLMMRPrimitive.primitive_coefficient
+#print axioms BLMMRPrimitive.canonical_enumeration
+#print axioms BLMMRPrimitive.three_arrow_values
+#print axioms KroneckerFiniteEnumerationSourceSplit.blmmr_first_coefficient
+#print axioms KroneckerFiniteEnumerationSourceSplit.common_first_coefficient
+
+-- Finite enumeration, the canonical counting application and the adjacent formula.
+#print axioms KroneckerReadableMain.counting
+#print axioms KroneckerFiniteCoefficientIntegration.finite_enumeration
+#print axioms WeistAdjacent.weist_adjacent
+#print axioms KroneckerPublishedInputBoundary.weist_adjacent
+
+-- The fixed localization and positivity assertions use only standard axioms.
+#print axioms KroneckerReadableMain.localization

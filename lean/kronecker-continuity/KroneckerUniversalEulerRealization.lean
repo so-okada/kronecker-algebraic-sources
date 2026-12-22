@@ -1,0 +1,36 @@
+import KroneckerBoundedWordEulerRealization
+
+/- Original module: KroneckerUniversalStableRealization -/
+section
+/-! The stable realization for bounded words is in `KroneckerBoundedWordEulerRealization`. -/
+noncomputable section
+set_option autoImplicit false
+namespace KroneckerUniversalStableRealization
+open KroneckerAbelianCover KroneckerThreeArrowBaseQuiver KroneckerDirectSumUniversalSupportEmbedding
+open KroneckerQuiverPullbackComposition KroneckerFiniteSupportDeckRepresentationTransport
+open KroneckerFiniteSupportInducedQuiver KroneckerFiniteSupportStability
+open KroneckerTypedQuiverMaps KroneckerFullImageQuiverEmbedding
+open KroneckerFullSupportRepresentationTransport
+attribute [local instance] Classical.decEq Classical.propDecidable
+
+
+end KroneckerUniversalStableRealization
+end
+end
+
+/- Original module: KroneckerUniversalEulerRealization -/
+section
+/-! The same module supplies the Euler comparison on finite supports. -/
+noncomputable section
+set_option autoImplicit false
+namespace KroneckerUniversalEulerRealization
+open KroneckerAbelianCover KroneckerThreeArrowBaseQuiver KroneckerDirectSumUniversalSupportEmbedding
+open KroneckerQuiverPullbackComposition KroneckerFiniteSupportDeckRepresentationTransport
+open KroneckerFiniteSupportInducedQuiver KroneckerFiniteSupportStability KroneckerFiniteSupportEulerTransport
+open KroneckerFullSupportRepresentationTransport
+attribute [local instance] Classical.decEq Classical.propDecidable
+
+
+end KroneckerUniversalEulerRealization
+end
+end

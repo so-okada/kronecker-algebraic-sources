@@ -1,0 +1,58 @@
+import KroneckerAlgebraic
+
+#print axioms KroneckerAlgebraic.coeff_deltaIter
+#print axioms KroneckerAlgebraic.partial_child
+#print axioms KroneckerAlgebraic.partial_complete
+#print axioms KroneckerAlgebraic.CycleSystem.positive_equation
+#print axioms KroneckerAlgebraic.finite_cycle_algebraicity
+#print axioms KroneckerAlgebraic.radius_to_exponential
+#print axioms KroneckerAlgebraic.uniform_exponent_irrational
+#print axioms KroneckerAlgebraic.centered_product_not_square
+#print axioms KroneckerAlgebraic.centered_exponent_irrational
+#print axioms KroneckerAlgebraic.centered_separation
+#print axioms KroneckerAlgebraic.radius_ge_of_binomial_majorant
+#print axioms KroneckerAlgebraic.zeroBalance_isAlgebraic
+#print axioms KroneckerAlgebraic.finite_cycle_zeroBalance_algebraicity
+#print axioms KroneckerAlgebraic.hasSum_scalar_changeOrigin
+#print axioms KroneckerAlgebraic.no_analytic_extension_at_positive_radius
+#print axioms KroneckerAlgebraic.PositiveRadius.formal_radius
+#print axioms KroneckerAlgebraic.no_analytic_extension_of_positiveRadius
+#print axioms KroneckerAlgebraic.algebraic_radius_proved
+#print axioms KroneckerAlgebraic.positiveRadius_of_log_growth
+#print axioms KroneckerAlgebraic.PositiveRadius.expand
+#print axioms KroneckerAlgebraic.rationalPeriod_edge_length
+#print axioms KroneckerAlgebraic.rationalEdgeSeries_coeff_connected
+#print axioms KroneckerAlgebraic.rationalEdgeSeries_radius
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_of_cycle_counts
+#print axioms KroneckerAlgebraic.exp_profile_one_algebraic
+#print axioms KroneckerAlgebraic.lower_cluster
+#print axioms KroneckerAlgebraic.upper_cluster
+#print axioms KroneckerAlgebraic.endpoint_description
+#print axioms KroneckerAlgebraic.no_endpoint_limits_of_half_algebraicity
+#print axioms KroneckerAlgebraic.no_endpoint_limits_of_noninteger_algebraicity
+
+-- This check deliberately retains the noncentral algebraicity hypothesis.
+#check KroneckerAlgebraic.no_endpoint_limits_of_half_algebraicity
+#check KroneckerAlgebraic.exp_profile_algebraic_of_cycle_counts
+
+#print axioms KroneckerAlgebraic.partial_complete_iff
+
+#print axioms KroneckerAlgebraic.partial_iff_build
+#print axioms KroneckerAlgebraic.partialEquiv
+#print axioms KroneckerAlgebraic.completedEquiv
+#print axioms KroneckerAlgebraic.countingSystem_satisfies
+#print axioms KroneckerAlgebraic.countingSystem_eq_solution
+#print axioms KroneckerAlgebraic.countingSystem_algebraic
+
+#print axioms KroneckerAlgebraic.canonical_counting_series
+#print axioms KroneckerAlgebraic.rationalEdgeSeries_algebraic
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_noninteger
+
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_rational_closed
+#print axioms KroneckerAlgebraic.no_endpoint_limits_proved
+#print axioms KroneckerAlgebraic.endpoint_description_proved
+#print axioms KroneckerAlgebraic.PublishedInputs.notarantonio_yurkevich
+#print axioms KroneckerAlgebraic.PublishedInputs.gelfond_schneider
+
+-- The adjacent formula uses the primitive coefficient through finite enumeration.
+#print axioms KroneckerPublishedInputBoundary.weist_adjacent

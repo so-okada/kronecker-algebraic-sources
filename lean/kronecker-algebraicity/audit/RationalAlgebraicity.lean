@@ -1,0 +1,14 @@
+import KroneckerAlgebraic
+
+#print axioms KroneckerAlgebraic.profile_integer_periodic
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_integer
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_fundamental
+#print axioms KroneckerAlgebraic.exp_profile_word_algebraic_iff
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_rational
+#print axioms KroneckerAlgebraic.exp_profile_algebraic_rational_closed
+#print axioms KroneckerAlgebraic.no_endpoint_limits_proved
+#print axioms KroneckerAlgebraic.endpoint_description_proved
+
+#check KroneckerAlgebraic.exp_profile_algebraic_rational_closed
+#check KroneckerAlgebraic.no_endpoint_limits_proved
+#check KroneckerAlgebraic.endpoint_description_proved
