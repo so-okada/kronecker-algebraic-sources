@@ -37,7 +37,7 @@ The Lean code uses modules from [AxiomMath/Weil](https://github.com/AxiomMath/We
 
 ### TeX
 
-Install LaTeX, `latexmk`, and Git.
+With LaTeX, `latexmk`, and Git installed, run these commands.
 
 ```bash
 git clone https://github.com/so-okada/kronecker-algebraic-sources.git
